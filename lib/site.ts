@@ -8,9 +8,9 @@ export const NAV = [
   { label: "iletişim", href: "/#iletisim", section: "iletisim" },
 ] as const;
 
-/** Placeholder handles: real values pending, see .pipeline/TODO_ASSETS.md. */
+/** Links still holding a [placeholder] show "[yakında]" on the contact stickers (see .pipeline/TODO_ASSETS.md). */
 export const SOCIALS = [
-  { label: "Instagram", href: "https://www.instagram.com/[handle]" },
+  { label: "Instagram", href: "https://www.instagram.com/cybers.atelier" },
   { label: "TikTok", href: "https://www.tiktok.com/@[handle]" },
   { label: "Mail", href: "mailto:[mail-adresi]" },
   { label: "Shopier", href: "https://www.shopier.com/cybersatelier" },

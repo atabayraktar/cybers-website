@@ -247,7 +247,7 @@ export function EventsEditor() {
                 date: "",
                 location: "",
                 description: "",
-                instagramUrl: "https://www.instagram.com/[handle]",
+                instagramUrl: "https://ig.me/m/cybers.atelier",
               },
             ],
           })

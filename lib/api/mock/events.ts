@@ -1,7 +1,7 @@
 import type { EventItem } from "../types";
 
 // Placeholder events. Real handle: see .pipeline/TODO_ASSETS.md.
-const ig = "https://ig.me/m/[handle]";
+const ig = "https://ig.me/m/cybers.atelier";
 export const events: EventItem[] = [
   {
     id: "e1",
