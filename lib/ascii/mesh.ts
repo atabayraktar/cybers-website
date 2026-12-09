@@ -437,10 +437,63 @@ export function slug(): Mesh {
   return finish(a, 0.96);
 }
 
+/** Jug (sürahi): round belly, narrow neck, a pinched spout on -x and a tall loop handle on +x. */
+export function jug(): Mesh {
+  const a = fresh();
+  // spout: the top band is pulled outward and the sides pinched in, around theta = PI
+  const spout = (th: number, y: number) => {
+    let d = Math.abs(th - Math.PI);
+    d = Math.min(d, Math.PI * 2 - d);
+    const t = Math.max(0, (y - 0.45) / 0.45);
+    return 1 + t * t * (0.55 * Math.exp(-((d / 0.4) ** 2)) - 0.12 * Math.exp(-(((d - 0.75) / 0.3) ** 2)));
+  };
+  lathe(
+    a,
+    smooth(
+      [
+        [0, -0.9],
+        [0.42, -0.9],
+        [0.47, -0.84],
+        [0.62, -0.45],
+        [0.6, -0.05],
+        [0.4, 0.35],
+        [0.36, 0.6],
+        [0.44, 0.9],
+        [0.38, 0.9],
+        [0.3, 0.62],
+        [0.3, 0.4],
+      ],
+      2,
+    ),
+    spout,
+  );
+  // handle from the neck down to the belly, standing off the wall
+  tube(
+    a,
+    (u) => {
+      const ang = Math.PI * 0.55 - u * Math.PI * 1.05;
+      return [0.42 + Math.cos(ang) * 0.32, 0.12 + Math.sin(ang) * 0.5, 0];
+    },
+    () => 0.075,
+  );
+  return finish(a);
+}
+
 let cache: Mesh[] | null = null;
-/** Hero set, in HERO_MODELS index order: mug, bowl, plate, tall mug, vase, slug (wrinkled cup kept for reuse). */
+/** Hero set, in MESH index order. */
 export function meshes(): Mesh[] {
-  if (!cache) cache = [mug(), bowl(), plate(), tallMug(), vase(), slug(), wrinkledCup(), ashtray()];
+  if (!cache)
+    cache = [mug(), bowl(), plate(), tallMug(), vase(), slug(), wrinkledCup(), ashtray(), jug()];
   return cache;
 }
-export const MESH = { mug: 0, bowl: 1, plate: 2, tallMug: 3, vase: 4, slug: 5 } as const;
+export const MESH = {
+  mug: 0,
+  bowl: 1,
+  plate: 2,
+  tallMug: 3,
+  vase: 4,
+  slug: 5,
+  wrinkledCup: 6,
+  ashtray: 7,
+  jug: 8,
+} as const;

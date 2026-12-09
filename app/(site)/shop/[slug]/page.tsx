@@ -52,7 +52,7 @@ export default async function Page({ params }: Params) {
     },
   };
   return (
-    <div className="lane-pad relative overflow-hidden pb-28 pt-24 lg:pb-16">
+    <div className="lane-pad relative overflow-x-clip pb-28 pt-24 lg:pb-16">
       <Scatter
         spots={[
           { s: Burst, at: "right-[3%] top-20 lg:top-28", size: 84, angle: 7 },
@@ -71,8 +71,9 @@ export default async function Page({ params }: Params) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <MobileGallery product={p} />
-      <div className="grid gap-8 pt-6 lg:grid-cols-[1fr_1.3fr_1fr] lg:gap-10">
-        <section className="flex flex-col gap-4 lg:sticky lg:top-28 lg:h-fit">
+      {/* like nightkidz: the side columns are viewport-tall sticky boxes with their content centred, so only the middle image column scrolls */}
+      <div className="grid gap-8 pt-6 lg:grid-cols-[1fr_1.3fr_1fr] lg:items-start lg:gap-10">
+        <section className="flex flex-col gap-4 lg:sticky lg:top-(--infobar-h) lg:h-[calc(100dvh-var(--infobar-h))] lg:justify-center">
           <nav aria-label="Konum" className="font-mono text-xs">
             <Link href="/shop" className="underline-offset-4 hover:underline">
               shop
@@ -96,7 +97,7 @@ export default async function Page({ params }: Params) {
           </p>
         </section>
         <DesktopImages product={p} />
-        <section className="flex flex-col gap-4 lg:sticky lg:top-28 lg:h-fit">
+        <section className="flex flex-col gap-4 lg:sticky lg:top-(--infobar-h) lg:h-[calc(100dvh-var(--infobar-h))] lg:justify-center">
           <p className="font-mono text-2xl">
             <ScrambleText text={p.stock === 0 ? "tükendi" : formatTL(p.price)} trigger="inView" />
           </p>

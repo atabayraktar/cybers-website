@@ -20,16 +20,17 @@ export function computeTheme(seed: number, pool: ThemeEntry[]): Record<string, s
     order[i] = order[j];
     order[j] = tmp;
   }
-  const names = ["infobar", "hero", "showcase", "contact", "events", "footer"];
+  // only the info bar (slot 0) and hero (slot 1) are seeded; showcase, contact, events and footer stay
+  // the fixed cream set in globals.css (client, 2026-12-09). All slots keep pool colours for other uses.
   const vars: Record<string, string> = {};
   order.forEach((p, n) => {
     vars["--c-" + n] = pool[p].bg;
     vars["--c-" + n + "-on"] = pool[p].on;
   });
-  names.forEach((name, n) => {
-    vars["--c-" + name] = "var(--c-" + n + ")";
-    vars["--c-" + name + "-on"] = "var(--c-" + n + "-on)";
-  });
+  vars["--c-infobar"] = "var(--c-0)";
+  vars["--c-infobar-on"] = "var(--c-0-on)";
+  vars["--c-hero"] = "var(--c-1)";
+  vars["--c-hero-on"] = "var(--c-1-on)";
   for (let k = 0; k < 16; k++) vars["--r-" + k] = String(rand());
   return vars;
 }

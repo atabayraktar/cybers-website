@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export default async function Page() {
   const [products, categories] = await Promise.all([api.getProducts(), api.getCategories()]);
   return (
-    <div className="lane-pad relative overflow-hidden py-16 pt-24">
+    <div className="lane-pad relative overflow-x-clip py-16 pt-24">
       <Scatter
         spots={[
           { s: Star, at: "right-[6%] top-20", size: 96, angle: 5 },

@@ -3,7 +3,8 @@ import rows from "./products.data.json";
 
 /**
  * Real catalogue imported from shopier.com/cybersatelier (120 listings, Dec 2026): names, prices,
- * stock, sizes and every product photo (converted to webp under /public/products/<slug>/).
+ * stock, sizes and every product photo, cut out of its studio backdrop as a transparent PNG under
+ * /public/products/<slug>/ so the site's own slot colours sit behind the product.
  * Shopier lists newest first; createdAt keeps that order.
  */
 type Row = {
@@ -38,7 +39,7 @@ export const products: Product[] = (rows as Row[]).map((r, i) => {
     images: r.images.map((src, k) => ({
       src,
       alt: k === 0 ? `${plain}, el yapımı seramik` : `${plain}, ${k + 1}. görsel`,
-      transparent: false,
+      transparent: true,
     })),
     createdAt: new Date(Date.UTC(2026, 11, 9) - i * 36e5 * 18).toISOString(),
     published: true,

@@ -1,14 +1,21 @@
 "use client";
 import { useEffect, useRef } from "react";
+import { ScrambleText } from "@/components/ui/ScrambleText";
 import { useAuth } from "@/lib/store/auth";
 import { useAuthUi } from "@/lib/store/authUi";
 import { ProfilePanel } from "./ProfilePanel";
 
 /**
- * Profile icon plus the panel anchored under it (a dropdown, only a little bigger). Below sm the
+ * Profile tape-label button plus the panel anchored under it (a dropdown, only a little bigger). Below sm the
  * same panel becomes a full-height sheet that slides up. Stays mounted so it can animate out.
  */
-export function ProfileMenu({ btnClass }: { btnClass: string }) {
+export function ProfileMenu({
+  btnClass,
+  style,
+}: {
+  btnClass: string;
+  style?: React.CSSProperties;
+}) {
   const user = useAuth((s) => s.user);
   const open = useAuthUi((s) => s.profile !== null);
   const root = useRef<HTMLDivElement>(null);
@@ -48,6 +55,7 @@ export function ProfileMenu({ btnClass }: { btnClass: string }) {
         aria-expanded={user ? open : undefined}
         aria-controls={user ? "profile-panel" : undefined}
         className={btnClass}
+        style={style}
         onClick={() => {
           const ui = useAuthUi.getState();
           if (!user) ui.openAuth();
@@ -55,17 +63,11 @@ export function ProfileMenu({ btnClass }: { btnClass: string }) {
           else ui.openProfile();
         }}
       >
-        <svg
-          viewBox="0 0 24 24"
-          className="size-6"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-        >
-          <circle cx="12" cy="8" r="4" />
-          <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
-        </svg>
+        <ScrambleText
+          key={user ? "in" : "out"}
+          text={user ? "hesabım" : "giriş yap"}
+          trigger="hover"
+        />
       </button>
       <div
         id="profile-panel"

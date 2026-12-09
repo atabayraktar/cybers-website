@@ -14,12 +14,31 @@ const LIGHT = (() => {
   return [v[0] / l, v[1] / l, v[2] / l];
 })();
 
-/** Hero objects (MESH indices): handled cup, bowl, plate, second handled cup, vase, two small slugs. */
-const HERO = [MESH.mug, MESH.bowl, MESH.plate, MESH.tallMug, MESH.vase, MESH.slug, MESH.slug];
-const HERO_MOBILE = [MESH.mug, MESH.bowl, MESH.tallMug, MESH.vase, MESH.slug];
-const SIZE: Record<number, number> = { [MESH.slug]: 0.72, [MESH.plate]: 1.05 };
-/** Resting camera pitch per model: plates and bowls tip further so their face reads. */
-const PITCH: Record<number, number> = { [MESH.plate]: 0.8, [MESH.bowl]: 0.5 };
+/**
+ * Hero objects (MESH indices): handled cup, bowl, plate, second handled cup, vase, crumpled cup,
+ * ashtray, jug and two small slugs.
+ */
+const HERO = [
+  MESH.mug,
+  MESH.bowl,
+  MESH.plate,
+  MESH.tallMug,
+  MESH.vase,
+  MESH.wrinkledCup,
+  MESH.ashtray,
+  MESH.jug,
+  MESH.slug,
+  MESH.slug,
+];
+const HERO_MOBILE = [MESH.mug, MESH.bowl, MESH.wrinkledCup, MESH.vase, MESH.jug, MESH.slug];
+const SIZE: Record<number, number> = {
+  [MESH.slug]: 0.72,
+  [MESH.plate]: 1.05,
+  [MESH.ashtray]: 0.85,
+  [MESH.wrinkledCup]: 0.9,
+};
+/** Resting camera pitch per model: plates, ashtrays and bowls tip further so their face reads. */
+const PITCH: Record<number, number> = { [MESH.plate]: 0.8, [MESH.ashtray]: 0.75, [MESH.bowl]: 0.5 };
 
 export type Frame = { cols: number; rows: number; z: Float32Array; ch: Uint8Array };
 
@@ -177,7 +196,7 @@ export function createEngine(
     const set = w < 640 ? HERO_MOBILE : HERO;
     bodies = createBodies(opts.seed, set.length, w, h);
     // fixed composition, larger objects (more cells = readable forms); slugs small but in profile
-    const R = Math.min(w, h) * (w < 640 ? 0.2 : 0.17);
+    const R = Math.min(w, h) * (w < 640 ? 0.19 : 0.15);
     bodies.forEach((b, i) => {
       b.model = set[i];
       b.r = R * (SIZE[b.model] ?? 1);

@@ -1,7 +1,6 @@
 import type { Category } from "@/lib/api/types";
-
-const item =
-  "inline-flex min-h-11 items-center rounded-(--r) border-2 border-ink px-4 font-mono text-sm transition-colors duration-200 hover:bg-c2";
+import { POOL_SIZE } from "@/lib/theme/palette";
+import { chip, chipOn, chipRest, slotStyle } from "./Popover";
 
 export function CategoryList({
   categories,
@@ -16,15 +15,16 @@ export function CategoryList({
   return (
     <nav
       aria-label="Kategoriler"
-      className="flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible"
+      className="flex gap-1 overflow-x-auto pb-1 lg:flex-col lg:items-start lg:overflow-visible"
     >
-      {all.map((c) => (
+      {all.map((c, i) => (
         <button
           key={c.slug ?? "all"}
           type="button"
           aria-current={active === c.slug ? "true" : undefined}
           onClick={() => onSelect(c.slug)}
-          className={`${item} shrink-0 whitespace-nowrap lg:justify-start ${active === c.slug ? "bg-ink text-page hover:bg-ink" : ""}`}
+          style={slotStyle((i * 3 + 2) % POOL_SIZE)}
+          className={`${chip} shrink-0 lg:justify-start ${active === c.slug ? chipOn : chipRest}`}
         >
           {c.name}
         </button>

@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/Button";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { Tilt } from "@/components/ui/Tilt";
 import type { Product } from "@/lib/api/types";
-import { formatTL } from "@/lib/cart/calc";
+import { CardMeta } from "@/components/shop/CardMeta";
 import { hoverSlot, productSlot, SLOT } from "@/lib/theme/slots";
 
 export function Showcase({ products }: { products: Product[] }) {
@@ -36,9 +36,11 @@ export function Showcase({ products }: { products: Product[] }) {
       <ul className="relative z-10 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
         {products.map((p) => {
           const slot = productSlot(p.id);
+          const hover = hoverSlot(slot, [SLOT.showcase]);
           const style = {
             "--rest": `var(--c-${slot})`,
-            "--hover": `var(--c-${hoverSlot(slot, [SLOT.showcase])})`,
+            "--hover": `var(--c-${hover})`,
+            "--hover-on": `var(--c-${hover}-on)`,
             "--on": `var(--c-${slot}-on)`,
           } as React.CSSProperties;
           return (
@@ -47,7 +49,7 @@ export function Showcase({ products }: { products: Product[] }) {
                 <Link
                   href={`/shop/${p.slug}`}
                   style={style}
-                  className="block rounded-(--r) bg-(--rest) text-(--on) transition-[background-color,scale] duration-200 hover:bg-(--hover) active:scale-[0.97]"
+                  className="block rounded-(--r) bg-(--rest) text-(--on) transition-[background-color,color,scale] duration-200 hover:bg-(--hover) hover:text-(--hover-on) active:scale-[0.97]"
                 >
                   <ViewTransition name={`product-${p.id}`} share="morph" default="none">
                     <div className="relative aspect-[4/5]" data-vt>
@@ -67,12 +69,7 @@ export function Showcase({ products }: { products: Product[] }) {
                       </div>
                     </div>
                   </ViewTransition>
-                  <p className="flex justify-between gap-2 p-3 font-mono text-sm">
-                    <span className="truncate">{p.name}</span>
-                    <span>
-                      <ScrambleText text={formatTL(p.price)} trigger="inView" />
-                    </span>
-                  </p>
+                  <CardMeta name={p.name} price={p.price} />
                 </Link>
               </Tilt>
             </li>

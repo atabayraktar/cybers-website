@@ -29,7 +29,7 @@ export function FavoriteButton({
           ? useFavorites.getState().toggle(id)
           : useAuthUi.getState().openAuth("login", () => useFavorites.getState().add(id))
       }
-      className={`relative grid size-11 place-items-center rounded-(--r) bg-page text-ink transition-colors duration-200 hover:bg-ink hover:text-page ${className}`}
+      className={`${/\b(absolute|fixed)\b/.test(className) ? "" : "relative"} grid size-11 place-items-center rounded-(--r) bg-page text-ink transition-colors duration-200 hover:bg-ink hover:text-page ${className}`}
     >
       <svg
         viewBox="0 0 24 24"

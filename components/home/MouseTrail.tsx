@@ -107,7 +107,7 @@ export default function MouseTrail({ images }: { images: Img[] }) {
       return (
         <div
           key={i}
-          className="trail-tile absolute hidden aspect-square w-[clamp(110px,13vw,230px)] -translate-x-1/2 -translate-y-1/2 pointer-coarse:w-[30vw]"
+          className="trail-tile absolute hidden aspect-square w-[clamp(88px,10.5vw,184px)] -translate-x-1/2 -translate-y-1/2 pointer-coarse:w-[24vw]"
           style={{ scale: 1 }}
         >
           <Image
@@ -115,7 +115,7 @@ export default function MouseTrail({ images }: { images: Img[] }) {
             alt={hidden ? "" : img.alt}
             fill
             loading="eager"
-            sizes="(pointer: coarse) 30vw, 13vw"
+            sizes="(pointer: coarse) 24vw, 10.5vw"
             className="object-cover"
             draggable={false}
           />

@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { makeFrame, RAMP, renderMesh } from "./engine";
 import { meshes } from "./mesh";
 
-const NAMES = ["mug", "bowl", "plate", "tallMug", "vase", "slug", "wrinkledCup", "ashtray"];
+const NAMES = ["mug", "bowl", "plate", "tallMug", "vase", "slug", "wrinkledCup", "ashtray", "jug"];
 
 const toText = (f: ReturnType<typeof makeFrame>) =>
   Array.from({ length: f.rows }, (_, y) =>

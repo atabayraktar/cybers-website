@@ -65,12 +65,12 @@ export function EventBox({
     </h3>
   );
   return (
+    // cream ground like the rest of the home page; colour stays in the image and the title strip
     <li
-      style={{ background: `var(--c-${slot})`, color: `var(--c-${slot}-on)` }}
-      className={`relative flex min-w-0 flex-1 overflow-hidden p-8 lg:min-w-[20rem] ${first ? "lg:pl-[calc(var(--lane)+2rem)]" : ""} ${past ? "opacity-60 grayscale" : ""}`}
+      className={`relative flex min-w-0 flex-1 overflow-hidden border-t-2 border-ink p-8 text-ink lg:border-t-0 lg:border-l-2 lg:first:border-l-0 lg:min-w-[20rem] ${first ? "lg:pl-[calc(var(--lane)+2rem)]" : ""} ${past ? "opacity-60 grayscale" : ""}`}
     >
       {past && (
-        <span className="absolute right-4 top-4 z-20 rotate-6 rounded-full border-2 border-current bg-white px-3 py-1 font-mono text-xs text-black">
+        <span className="absolute right-4 top-4 z-20 rotate-6 bg-ink px-2.5 py-1.5 font-mono text-xs text-white">
           <ScrambleText text="geçti" trigger="inView" />
         </span>
       )}

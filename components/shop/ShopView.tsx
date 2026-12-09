@@ -1,6 +1,6 @@
 "use client";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useMemo } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import type { Category, Product } from "@/lib/api/types";
 import { filterProducts, parseQuery } from "@/lib/shop/query";
 import { useFavorites } from "@/lib/store/favorites";
@@ -32,23 +32,44 @@ export function ShopView({
     [products, query, favIds, categories],
   );
 
-  const setParam = (key: string, value?: string) => {
-    const next = new URLSearchParams(sp.toString());
-    if (value) next.set(key, value);
-    else next.delete(key);
+  const bounds = useMemo((): [number, number] => {
+    const prices = products.map((p) => p.price);
+    if (!prices.length) return [0, 1000];
+    return [Math.floor(Math.min(...prices) / 50) * 50, Math.ceil(Math.max(...prices) / 50) * 50];
+  }, [products]);
+
+  // router.replace lands a moment later; quick successive changes must build on each other
+  const latest = useRef(sp.toString());
+  useEffect(() => {
+    latest.current = sp.toString();
+  }, [sp]);
+
+  const setParams = (patch: Record<string, string | undefined>) => {
+    const next = new URLSearchParams(latest.current);
+    for (const [key, value] of Object.entries(patch)) {
+      if (value) next.set(key, value);
+      else next.delete(key);
+    }
     const qs = next.toString();
+    if (qs === latest.current) return;
+    latest.current = qs;
     router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
   };
 
   return (
+    // sticky offsets sit just under the info bar, level with the fixed header icons
     <div className="grid gap-6 lg:grid-cols-[13rem_1fr] lg:gap-10">
-      <CategoryList
-        categories={categories}
-        active={query.kategori}
-        onSelect={(slug) => setParam("kategori", slug)}
-      />
-      <div className="flex flex-col gap-6">
-        <FilterBar query={query} onChange={setParam} />
+      <div className="lg:sticky lg:top-[calc(var(--infobar-h)+0.75rem)] lg:self-start">
+        <CategoryList
+          categories={categories}
+          active={query.kategori}
+          onSelect={(slug) => setParams({ kategori: slug })}
+        />
+      </div>
+      <div className="flex flex-col gap-4">
+        <div className="z-20 bg-page lg:sticky lg:top-(--infobar-h) lg:-mx-2 lg:px-2 lg:pt-3 lg:pb-3">
+          <FilterBar query={query} onChange={setParams} bounds={bounds} count={list.length} />
+        </div>
         <ProductGrid
           products={list}
           emptyText={

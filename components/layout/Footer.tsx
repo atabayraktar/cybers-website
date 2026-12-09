@@ -15,7 +15,7 @@ export function Footer() {
   return (
     <footer
       data-surface-on="var(--c-footer-on)"
-      className="relative overflow-hidden bg-footer px-[clamp(1.25rem,4vw,5rem)] py-10 text-footer-on"
+      className="relative overflow-hidden border-t-2 border-ink bg-footer px-[clamp(1.25rem,4vw,5rem)] py-10 text-footer-on"
     >
       <Scatter
         surface={SLOT.footer}

@@ -1,79 +1,178 @@
-import type { ShopQuery } from "@/lib/shop/query";
+"use client";
+import { useCallback } from "react";
+import { SORTS, type ShopQuery, type SortKey } from "@/lib/shop/query";
 import { useAuth } from "@/lib/store/auth";
 import { useAuthUi } from "@/lib/store/authUi";
+import { chip, chipOn, chipRest, Popover, slotStyle } from "./Popover";
+import { PriceRange } from "./PriceRange";
 
-const field = "min-h-11 rounded-(--r) border-2 border-ink bg-page px-3 font-mono text-sm";
+const SORT_LABEL: Record<SortKey, string> = {
+  yeni: "yeni önce",
+  eski: "eski önce",
+  "fiyat-artan": "fiyat artan",
+  "fiyat-azalan": "fiyat azalan",
+};
+const STOCK: { value?: ShopQuery["stok"]; label: string }[] = [
+  { label: "tümü" },
+  { value: "stokta", label: "stokta" },
+  { value: "tukendi", label: "tükendi" },
+];
 
-type Props = { query: ShopQuery; onChange: (key: string, value?: string) => void };
+type Props = {
+  query: ShopQuery;
+  onChange: (patch: Record<string, string | undefined>) => void;
+  /** Price bounds of the catalogue, rounded to the slider step. */
+  bounds: [number, number];
+  count: number;
+};
 
-export function FilterBar({ query, onChange }: Props) {
+const option =
+  "flex min-h-10 w-full items-center justify-between gap-6 px-3 text-left font-mono text-sm transition-colors duration-200";
+
+export function FilterBar({ query, onChange, bounds, count }: Props) {
+  const filters =
+    (query.stok ? 1 : 0) + (query.min !== undefined || query.max !== undefined ? 1 : 0);
+  // focus the selected sort option when the list opens, so arrow keys start from it
+  const focusSelected = useCallback(
+    (panel: HTMLDivElement) =>
+      requestAnimationFrame(() =>
+        panel.querySelector<HTMLElement>('[aria-selected="true"]')?.focus(),
+      ),
+    [],
+  );
+
   return (
     <div className="flex flex-wrap items-center gap-2">
       <button
         type="button"
         aria-pressed={query.favoriler}
         onClick={() => {
-          if (query.favoriler) return onChange("favoriler", undefined);
-          if (useAuth.getState().user) return onChange("favoriler", "1");
-          useAuthUi.getState().openAuth("login", () => onChange("favoriler", "1"));
+          if (query.favoriler) return onChange({ favoriler: undefined });
+          if (useAuth.getState().user) return onChange({ favoriler: "1" });
+          useAuthUi.getState().openAuth("login", () => onChange({ favoriler: "1" }));
         }}
-        className={`${field} font-bold transition-colors duration-200 ${query.favoriler ? "bg-c7" : "hover:bg-c7"}`}
+        style={slotStyle(7)}
+        className={`${chip} ${query.favoriler ? chipOn : chipRest}`}
       >
-        Favorilerim
+        <svg viewBox="0 0 24 24" aria-hidden className="size-4">
+          <path
+            d="M12 20.5 4.2 12.9a4.9 4.9 0 0 1 6.9-6.9l.9.9.9-.9a4.9 4.9 0 0 1 6.9 6.9Z"
+            fill={query.favoriler ? "currentColor" : "none"}
+            stroke="currentColor"
+            strokeWidth="2"
+          />
+        </svg>
+        favorilerim
       </button>
-      <label className="sr-only" htmlFor="f-stok">
-        Stok
-      </label>
-      <select
-        id="f-stok"
-        className={field}
-        value={query.stok ?? ""}
-        onChange={(e) => onChange("stok", e.target.value || undefined)}
+
+      <Popover
+        style={slotStyle(10)}
+        active={filters > 0}
+        label={
+          <>
+            filtre
+            {filters > 0 && (
+              <span className="grid size-5 place-items-center bg-ink text-xs text-white">
+                {filters}
+              </span>
+            )}
+          </>
+        }
       >
-        <option value="">Tüm stok</option>
-        <option value="stokta">Stokta</option>
-        <option value="tukendi">Tükendi</option>
-      </select>
-      <label className="sr-only" htmlFor="f-min">
-        En düşük fiyat
-      </label>
-      <input
-        id="f-min"
-        type="number"
-        min={0}
-        inputMode="numeric"
-        placeholder="min TL"
-        className={`${field} w-28`}
-        value={query.min ?? ""}
-        onChange={(e) => onChange("min", e.target.value || undefined)}
-      />
-      <label className="sr-only" htmlFor="f-max">
-        En yüksek fiyat
-      </label>
-      <input
-        id="f-max"
-        type="number"
-        min={0}
-        inputMode="numeric"
-        placeholder="max TL"
-        className={`${field} w-28`}
-        value={query.max ?? ""}
-        onChange={(e) => onChange("max", e.target.value || undefined)}
-      />
-      <label className="sr-only" htmlFor="f-sort">
-        Sırala
-      </label>
-      <select
-        id="f-sort"
-        className={field}
-        value={query.sirala}
-        onChange={(e) => onChange("sirala", e.target.value)}
-      >
-        <option value="yeni">Yeni önce</option>
-        <option value="eski">Eski önce</option>
-        <option value="fiyat-artan">Fiyat artan</option>
-        <option value="fiyat-azalan">Fiyat azalan</option>
-      </select>
+        {(close) => (
+          <div className="flex w-[min(20rem,calc(100vw-2rem))] flex-col gap-5 p-4">
+            <fieldset className="flex flex-col gap-2">
+              <legend className="mb-2 font-mono text-xs opacity-60">stok</legend>
+              <div className="grid grid-cols-3 gap-1.5">
+                {STOCK.map((s) => {
+                  const on = query.stok === s.value;
+                  return (
+                    <button
+                      key={s.label}
+                      type="button"
+                      aria-pressed={on}
+                      onClick={() => onChange({ stok: s.value })}
+                      style={slotStyle(5)}
+                      className={`${chip} min-h-10 justify-center px-2 ${on ? chipOn : chipRest}`}
+                    >
+                      {s.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </fieldset>
+            <fieldset className="flex flex-col">
+              <legend className="mb-2 font-mono text-xs opacity-60">fiyat</legend>
+              <PriceRange
+                lo={bounds[0]}
+                hi={bounds[1]}
+                min={query.min}
+                max={query.max}
+                onCommit={(min, max) => onChange({ min: min?.toString(), max: max?.toString() })}
+              />
+            </fieldset>
+            <div className="flex items-center justify-between gap-3 border-t-2 border-ink/10 pt-4">
+              <button
+                type="button"
+                disabled={filters === 0}
+                onClick={() => onChange({ stok: undefined, min: undefined, max: undefined })}
+                className="min-h-10 px-2 font-mono text-sm transition-colors duration-200 hover:bg-c2 disabled:opacity-40 disabled:hover:bg-transparent"
+              >
+                sıfırla
+              </button>
+              <button type="button" onClick={close} className={`${chip} min-h-10 ${chipOn}`}>
+                {count} ürünü gör
+              </button>
+            </div>
+          </div>
+        )}
+      </Popover>
+
+      <Popover style={slotStyle(13)} label={SORT_LABEL[query.sirala]} onOpen={focusSelected}>
+        {(close) => (
+          <div
+            role="listbox"
+            aria-label="Sırala"
+            className="flex w-52 flex-col gap-0.5 p-1.5"
+            onKeyDown={(e) => {
+              if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+              e.preventDefault();
+              const items = [...e.currentTarget.querySelectorAll<HTMLElement>('[role="option"]')];
+              const i = items.indexOf(document.activeElement as HTMLElement);
+              items[(i + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length]?.focus();
+            }}
+          >
+            {SORTS.map((s) => {
+              const on = query.sirala === s;
+              return (
+                <button
+                  key={s}
+                  type="button"
+                  role="option"
+                  aria-selected={on}
+                  onClick={() => {
+                    onChange({ sirala: s === "yeni" ? undefined : s });
+                    close();
+                  }}
+                  className={`${option} ${on ? "bg-ink text-page" : "hover:bg-c2 focus-visible:bg-c2"}`}
+                >
+                  {SORT_LABEL[s]}
+                  {on && (
+                    <svg viewBox="0 0 12 12" aria-hidden className="size-3">
+                      <path
+                        d="m2 6.5 2.5 2.5L10 3.5"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      />
+                    </svg>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        )}
+      </Popover>
     </div>
   );
 }

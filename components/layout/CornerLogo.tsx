@@ -6,7 +6,7 @@ import { Logo } from "./Logo";
 
 /**
  * Corner logo for all pages. Takes the -on color of whichever [data-surface-on] section is under it
- * (the header is fixed on lg+), ink otherwise. Hover glitch only, no idle animation.
+ * (the header is fixed on lg+), ink otherwise. On hover the < > brackets open outward and spring back; no idle animation.
  */
 export function CornerLogo() {
   const ref = useRef<HTMLAnchorElement>(null);
@@ -45,7 +45,7 @@ export function CornerLogo() {
       href="/"
       data-corner-logo
       aria-label="cyber's, ana sayfa"
-      className="glitch-hover block w-[clamp(7rem,10vw,10rem)] py-2 -my-2 text-ink transition-[width] duration-200 motion-reduce:hover:animate-none max-lg:group-data-[shrunk=true]/hdr:w-[4.75rem]"
+      className="logo-open block w-[clamp(7rem,10vw,10rem)] py-2 -my-2 text-ink transition-[width] duration-200 max-lg:group-data-[shrunk=true]/hdr:w-[4.75rem]"
     >
       <Logo className="h-auto w-full" />
     </Link>

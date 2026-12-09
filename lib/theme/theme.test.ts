@@ -48,12 +48,12 @@ describe("shuffle", () => {
     expect(computeTheme(42, pool)["--c-0"] + computeTheme(43, pool)["--c-1"]).toBeTruthy();
     expect(computeTheme(1, pool)).not.toEqual(computeTheme(2, pool));
   });
-  it("slot vars point at distinct adjacent slots", () => {
+  it("seeds only the info bar and hero; the cream surfaces are left to globals.css", () => {
     const v = computeTheme(5, pool);
-    const slots = ["infobar", "hero", "showcase", "contact", "events", "footer"].map(
-      (s) => v[`--c-${s}`],
-    );
-    expect(new Set(slots).size).toBe(slots.length);
+    expect(v["--c-infobar"]).toBe("var(--c-0)");
+    expect(v["--c-hero"]).toBe("var(--c-1)");
+    for (const s of ["showcase", "contact", "events", "footer"])
+      expect(v[`--c-${s}`]).toBeUndefined();
   });
   it("inline script is self-contained and runs", () => {
     const root = { style: { setProperty() {} }, dataset: {} as Record<string, string> };

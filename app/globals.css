@@ -38,14 +38,15 @@
   --c-infobar-on: var(--c-0-on);
   --c-hero: var(--c-1);
   --c-hero-on: var(--c-1-on);
-  --c-showcase: var(--c-2);
-  --c-showcase-on: var(--c-2-on);
-  --c-contact: var(--c-3);
-  --c-contact-on: var(--c-3-on);
-  --c-events: var(--c-4);
-  --c-events-on: var(--c-4-on);
-  --c-footer: var(--c-5);
-  --c-footer-on: var(--c-5-on);
+  /* colour lives in the info bar, hero and about; every other surface is one fixed cream (client, 2026-12-09) */
+  --c-showcase: var(--page-bg);
+  --c-showcase-on: var(--ink);
+  --c-contact: var(--page-bg);
+  --c-contact-on: var(--ink);
+  --c-events: var(--page-bg);
+  --c-events-on: var(--ink);
+  --c-footer: var(--page-bg);
+  --c-footer-on: var(--ink);
   --r-0: 0.2;
   --r-1: 0.8;
   --r-2: 0.4;
@@ -66,7 +67,8 @@
   --ink: #111;
   --brand-blue: #0001fc;
   --infobar-h: 30px;
-  --r: 6px;
+  /* square corners everywhere: the header tape-block look is the site standard */
+  --r: 0px;
   --lane: clamp(11rem, 12vw, 15rem);
   --gutter: clamp(1.25rem, 4vw, 5rem);
 }
@@ -166,7 +168,7 @@ body {
 :focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 /* Custom cursor: class is added by CursorDot only while it is active. */
@@ -403,8 +405,28 @@ html.cursor-dot-on select {
   scale: 1.08;
   animation: wobble 500ms ease-in-out;
 }
-.glitch-hover:hover {
-  animation: glitch 300ms steps(2, end);
+/* Corner logo hover: the < > brackets open outward and spring back (one small overshoot).
+   Offsets are in logo viewBox units (2883 wide), about 5px at corner-logo size. */
+.logo-open svg {
+  overflow: visible;
+}
+.logo-open .logo-br-l,
+.logo-open .logo-br-r {
+  transition: translate 520ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.logo-open:hover .logo-br-l,
+.logo-open:focus-visible .logo-br-l {
+  translate: -110px 0;
+}
+.logo-open:hover .logo-br-r,
+.logo-open:focus-visible .logo-br-r {
+  translate: 110px 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-open .logo-br-l,
+  .logo-open .logo-br-r {
+    transition: none;
+  }
 }
 @keyframes glitch {
   0% {
@@ -489,4 +511,78 @@ html[data-landed] [data-side-nav] {
     drop-shadow(0 -4px 0 #fff) drop-shadow(3px 3px 0 #fff) drop-shadow(-3px -3px 0 #fff)
     drop-shadow(3px -3px 0 #fff) drop-shadow(-3px 3px 0 #fff)
     drop-shadow(0 10px 14px rgb(0 0 0 / 0.3));
+}
+
+/* Dual-thumb price slider (components/shop/PriceRange.tsx): two stacked native ranges, only the
+   square thumbs take pointer events. */
+.range-dual {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  appearance: none;
+  background: none;
+  pointer-events: none;
+}
+.range-dual::-webkit-slider-runnable-track {
+  height: 100%;
+  background: none;
+}
+.range-dual::-moz-range-track {
+  height: 100%;
+  background: none;
+}
+.range-dual::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r);
+  background: var(--page-bg);
+  cursor: grab;
+  pointer-events: auto;
+  transition:
+    background-color 200ms,
+    scale 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.range-dual::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  box-sizing: border-box;
+  border: 2px solid var(--ink);
+  border-radius: var(--r);
+  background: var(--page-bg);
+  cursor: grab;
+  pointer-events: auto;
+  transition:
+    background-color 200ms,
+    scale 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.range-dual:hover::-webkit-slider-thumb,
+.range-dual:active::-webkit-slider-thumb {
+  background: var(--c-2);
+}
+.range-dual:hover::-moz-range-thumb,
+.range-dual:active::-moz-range-thumb {
+  background: var(--c-2);
+}
+.range-dual:active::-webkit-slider-thumb {
+  cursor: grabbing;
+  scale: 1.1;
+}
+.range-dual:active::-moz-range-thumb {
+  cursor: grabbing;
+  scale: 1.1;
+}
+.range-dual:focus-visible {
+  outline: none;
+}
+.range-dual:focus-visible::-webkit-slider-thumb {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+.range-dual:focus-visible::-moz-range-thumb {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
 }
