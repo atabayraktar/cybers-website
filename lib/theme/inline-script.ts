@@ -1,0 +1,7 @@
+import { PASTELS } from "./palette";
+import { computeTheme } from "./seed";
+
+/** Runs before first paint: picks a seed, writes --c-* vars on :root, stores dataset.seed. */
+export const themeScript = `(function(){try{var s=Math.floor(Math.random()*4294967295);var v=(${computeTheme.toString()})(s,${JSON.stringify(
+  PASTELS.map(({ bg, on }) => ({ bg, on })),
+)});var r=document.documentElement;for(var k in v)r.style.setProperty(k,v[k]);r.dataset.seed=String(s);}catch(e){}})();`;

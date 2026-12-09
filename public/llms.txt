@@ -1,0 +1,9 @@
+# cyber's atelier
+
+> ceramic.exe: Ata ve Ekin Ece'nin el yapımı seramik atölyesi. Her parça tek ve farklıdır.
+
+Sitemiz Türkçe. Ana sayfa, shop, ürün detayları ve yasal metinler (mesafeli satış sözleşmesi, ön bilgilendirme formu, KVKK aydınlatma metni, iade ve cayma) bu sitede yer alır.
+
+- Site: https://cybers.studio
+- Sitemap: https://cybers.studio/sitemap.xml
+- Ürünler: https://cybers.studio/shop

@@ -1,0 +1,51 @@
+import Image from "next/image";
+import { ViewTransition } from "react";
+import { productSlot } from "@/lib/theme/slots";
+import { deliveryFee, formatTL, subtotal, type DeliveryMethod } from "@/lib/cart/calc";
+import type { Product } from "@/lib/api/types";
+
+/** TODO polish: images slide in as steps complete. */
+export function OrderSummary({
+  products,
+  method,
+}: {
+  products: Product[];
+  method: DeliveryMethod;
+}) {
+  const sub = subtotal(products.map((p) => p.price));
+  const fee = deliveryFee(sub, method);
+  return (
+    <aside
+      aria-label="Sipariş özeti"
+      className="rounded-(--r) border-2 border-ink bg-page p-5 lg:sticky lg:top-24"
+    >
+      <h2 className="mb-4 font-display text-2xl">özet</h2>
+      <ul className="flex flex-col gap-3">
+        {products.map((p) => (
+          <li key={p.id} className="flex items-center gap-3 font-mono text-sm">
+            <ViewTransition name={`product-${p.id}`} share="morph" default="none">
+              <Image
+                src={p.images[0]?.src ?? "/placeholders/product.svg"}
+                alt={p.images[0]?.alt ?? p.name}
+                width={56}
+                height={70}
+                style={{ background: `var(--c-${productSlot(p.id)})` }}
+                className={`aspect-4/5 w-14 rounded-(--r) ${p.images[0]?.transparent === false ? "object-cover" : "object-contain"}`}
+              />
+            </ViewTransition>
+            <span className="flex-1">{p.name}</span>
+            <span>{formatTL(p.price)}</span>
+          </li>
+        ))}
+      </ul>
+      <dl className="mt-5 grid grid-cols-[1fr_auto] gap-y-1 border-t-2 border-ink pt-4 font-mono text-sm">
+        <dt>ara toplam</dt>
+        <dd>{formatTL(sub)}</dd>
+        <dt>kargo</dt>
+        <dd>{fee === 0 ? "ücretsiz" : formatTL(fee)}</dd>
+        <dt className="font-bold">toplam</dt>
+        <dd className="font-bold">{formatTL(sub + fee)}</dd>
+      </dl>
+    </aside>
+  );
+}

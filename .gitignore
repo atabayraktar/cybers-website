@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.DS_Store
+
+# Claude / pipeline working files (local only)
+.pipeline/
+AGENTS.md
+CLAUDE.md
+.claude/
+
+# test output
+.vitest/
+coverage

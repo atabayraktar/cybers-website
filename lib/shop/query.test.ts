@@ -1,0 +1,34 @@
+import { describe, expect, it } from "vitest";
+import { categories } from "@/lib/api/mock/categories";
+import { products } from "@/lib/api/mock/products";
+import { filterProducts, parseQuery } from "./query";
+
+const run = (sp: Record<string, string>, favs: string[] = []) =>
+  filterProducts(products, parseQuery(sp), favs, categories);
+
+describe("shop query", () => {
+  it("parses and ignores junk", () => {
+    expect(parseQuery({ sirala: "x", stok: "y", min: "abc" })).toMatchObject({
+      sirala: "yeni",
+      stok: undefined,
+      min: undefined,
+    });
+    expect(parseQuery({ favoriler: "1" }).favoriler).toBe(true);
+  });
+  it("filters by category and stock", () => {
+    expect(run({ kategori: "slugs" }).every((p) => p.categoryId === "slugs")).toBe(true);
+    expect(run({ stok: "tukendi" }).every((p) => p.stock === 0)).toBe(true);
+    expect(run({ stok: "stokta" }).every((p) => p.stock > 0)).toBe(true);
+  });
+  it("filters price range and sorts", () => {
+    const r = run({ min: "500", max: "600", sirala: "fiyat-artan" });
+    expect(r.every((p) => p.price >= 500 && p.price <= 600)).toBe(true);
+    expect(r.map((p) => p.price)).toEqual([...r.map((p) => p.price)].sort((a, b) => a - b));
+    const d = run({ sirala: "fiyat-azalan" });
+    expect(d[0].price).toBeGreaterThanOrEqual(d[d.length - 1].price);
+  });
+  it("shows only favorites", () => {
+    expect(run({ favoriler: "1" }, [products[2].id]).map((p) => p.id)).toEqual([products[2].id]);
+    expect(run({ favoriler: "1" })).toEqual([]);
+  });
+});

@@ -1,0 +1,115 @@
+import Image from "next/image";
+import { ScrambleText } from "@/components/ui/ScrambleText";
+import { Button } from "@/components/ui/Button";
+import type { EventItem } from "@/lib/api/types";
+import { pickSlot } from "@/lib/theme/slots";
+
+/** Stand-ins for events saved without a photo. */
+const FALLBACK = [
+  "trail-1-cup",
+  "trail-4-vase",
+  "trail-3-bowl",
+  "trail-2-mug",
+  "trail-5-plate",
+  "trail-6-slug",
+].map((n) => `/placeholders/trail/${n}.jpg`);
+
+type Variant = {
+  /** Image mask + placement. */
+  mask: string;
+  /** Title overlaps the image instead of sitting under it. */
+  overlap?: boolean;
+  /** Date as a vertical mono strip along the left edge. */
+  strip?: boolean;
+};
+const VARIANTS: Variant[] = [
+  { mask: "ml-auto aspect-square w-[min(62%,15rem)] rounded-full" },
+  { mask: "mr-auto aspect-[4/3] w-[78%] rotate-[4deg] rounded-(--r)", overlap: true },
+  { mask: "ml-auto h-60 w-40 rounded-[50%]", strip: true },
+  { mask: "mr-auto aspect-square w-[min(70%,16rem)] rounded-[62%_38%_55%_45%/48%_58%_42%_52%]" },
+  { mask: "ml-auto aspect-[5/4] w-[86%] -rotate-[3deg] rounded-(--r)", overlap: true, strip: true },
+  { mask: "mx-auto h-56 w-[70%] rounded-[50%]", overlap: true },
+];
+
+export function EventBox({
+  event: e,
+  index,
+  slot,
+  past,
+  first,
+}: {
+  event: EventItem;
+  index: number;
+  slot: number;
+  past: boolean;
+  first: boolean;
+}) {
+  const v = VARIANTS[index % VARIANTS.length];
+  const hl = pickSlot(slot + 3 + (index % 4), [slot, 4]);
+  const date = new Date(`${e.date}T00:00:00`).toLocaleDateString("tr-TR", {
+    day: "numeric",
+    month: "long",
+  });
+  const when = e.time ? `${date} · ${e.time}` : date;
+  const title = (
+    <h3
+      style={{ rotate: `${index % 2 ? 1.5 : -1.5}deg` }}
+      className={`relative z-10 font-display text-3xl leading-[1.25] ${v.overlap ? "-mt-8 mb-1" : "mt-5"}`}
+    >
+      <span
+        style={{ background: `var(--c-${hl})`, color: `var(--c-${hl}-on)` }}
+        className="box-decoration-clone px-2"
+      >
+        {e.title}
+      </span>
+    </h3>
+  );
+  return (
+    <li
+      style={{ background: `var(--c-${slot})`, color: `var(--c-${slot}-on)` }}
+      className={`relative flex min-w-0 flex-1 overflow-hidden p-8 lg:min-w-[20rem] ${first ? "lg:pl-[calc(var(--lane)+2rem)]" : ""} ${past ? "opacity-60 grayscale" : ""}`}
+    >
+      {past && (
+        <span className="absolute right-4 top-4 z-20 rotate-6 rounded-full border-2 border-current bg-white px-3 py-1 font-mono text-xs text-black">
+          <ScrambleText text="geçti" trigger="inView" />
+        </span>
+      )}
+      {v.strip && (
+        <p
+          aria-hidden
+          className="mr-5 shrink-0 self-stretch border-r-2 border-current pr-3 font-mono text-xs font-bold uppercase tracking-[0.2em] [writing-mode:vertical-rl]"
+        >
+          <ScrambleText text={when} trigger="inView" />
+        </p>
+      )}
+      <div className="flex min-h-80 min-w-0 flex-1 flex-col font-mono text-sm">
+        <div
+          className={`relative overflow-hidden border-4 border-white shadow-[0_6px_0_rgb(0_0_0/0.18)] ${v.mask}`}
+        >
+          <Image
+            src={e.image ?? FALLBACK[index % FALLBACK.length]}
+            alt={e.title}
+            fill
+            sizes="(min-width:1024px) 22vw, 70vw"
+            className="object-cover"
+          />
+        </div>
+        {title}
+        <p className={`mt-3 font-bold ${v.strip ? "sr-only" : ""}`}>
+          <ScrambleText text={when} trigger="inView" />
+        </p>
+        <p className="mt-1">{e.location}</p>
+        <p className="mt-2 max-w-prose">{e.description}</p>
+        {!past && (
+          <Button
+            label="Katıl"
+            href={e.instagramUrl}
+            variant="ghost"
+            pastel={slot}
+            className="mt-6 self-start"
+          />
+        )}
+      </div>
+    </li>
+  );
+}

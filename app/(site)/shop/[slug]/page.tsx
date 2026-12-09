@@ -1,0 +1,115 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Burst } from "@/components/stickers/Burst";
+import { CatPaw } from "@/components/stickers/CatPaw";
+import { PixelHeart } from "@/components/stickers/PixelHeart";
+import { Scatter } from "@/components/stickers/Scatter";
+import { AddToCart } from "@/components/product/AddToCart";
+import { BottomBar } from "@/components/product/BottomBar";
+import { DesktopImages, MobileGallery } from "@/components/product/ProductImages";
+import { FavoriteButton } from "@/components/shop/FavoriteButton";
+import { ScrambleText } from "@/components/ui/ScrambleText";
+import { api } from "@/lib/api";
+import { formatTL } from "@/lib/cart/calc";
+import { SITE_URL } from "@/lib/site";
+
+type Params = { params: Promise<{ slug: string }> };
+
+export async function generateStaticParams() {
+  return (await api.getProducts()).map((p) => ({ slug: p.slug }));
+}
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const p = await api.getProduct((await params).slug);
+  if (!p) return {};
+  const url = `/shop/${p.slug}`;
+  return {
+    title: p.name,
+    description: `${p.name}: ${p.description}`,
+    alternates: { canonical: url },
+    openGraph: { images: ["/opengraph-image"], url },
+  };
+}
+
+export default async function Page({ params }: Params) {
+  const { slug } = await params;
+  const [p, categories] = await Promise.all([api.getProduct(slug), api.getCategories()]);
+  if (!p) notFound();
+  const cat = categories.find((c) => c.id === p.categoryId);
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: p.name,
+    description: p.description,
+    image: p.images.map((i) => `${SITE_URL}${i.src}`),
+    offers: {
+      "@type": "Offer",
+      url: `${SITE_URL}/shop/${p.slug}`,
+      priceCurrency: "TRY",
+      price: p.price,
+      availability: `https://schema.org/${p.stock > 0 ? "InStock" : "OutOfStock"}`,
+    },
+  };
+  return (
+    <div className="lane-pad relative overflow-hidden pb-28 pt-24 lg:pb-16">
+      <Scatter
+        spots={[
+          { s: Burst, at: "right-[3%] top-20 lg:top-28", size: 84, angle: 7 },
+          {
+            s: PixelHeart,
+            at: "right-[4%] bottom-40 lg:bottom-24",
+            size: 64,
+            angle: 12,
+            desktop: true,
+          },
+          { s: CatPaw, at: "left-[2%] top-40 lg:hidden", size: 48, angle: 3 },
+        ]}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+      />
+      <MobileGallery product={p} />
+      <div className="grid gap-8 pt-6 lg:grid-cols-[1fr_1.3fr_1fr] lg:gap-10">
+        <section className="flex flex-col gap-4 lg:sticky lg:top-28 lg:h-fit">
+          <nav aria-label="Konum" className="font-mono text-xs">
+            <Link href="/shop" className="underline-offset-4 hover:underline">
+              shop
+            </Link>{" "}
+            /{" "}
+            {cat && (
+              <Link
+                href={`/shop?kategori=${cat.slug}`}
+                className="underline-offset-4 hover:underline"
+              >
+                {cat.name.toLowerCase()}
+              </Link>
+            )}
+          </nav>
+          <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] leading-none">
+            <ScrambleText text={p.name} />
+          </h1>
+          <p className="max-w-prose font-mono text-sm">{p.description}</p>
+          <p className="font-mono text-sm">
+            <ScrambleText text={p.sizeText} trigger="inView" />
+          </p>
+        </section>
+        <DesktopImages product={p} />
+        <section className="flex flex-col gap-4 lg:sticky lg:top-28 lg:h-fit">
+          <p className="font-mono text-2xl">
+            <ScrambleText text={p.stock === 0 ? "tükendi" : formatTL(p.price)} trigger="inView" />
+          </p>
+          <p className="font-mono text-xs">KDV dahil</p>
+          <div className="flex items-center gap-2">
+            <div className="hidden flex-1 lg:block">
+              <AddToCart product={p} />
+            </div>
+            <FavoriteButton id={p.id} name={p.name} className="border-2 border-ink" />
+          </div>
+        </section>
+      </div>
+      <BottomBar product={p} />
+    </div>
+  );
+}

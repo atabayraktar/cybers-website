@@ -1,0 +1,492 @@
+@import "tailwindcss";
+
+/* No-JS fallback. The blocking head script overrides these before first paint. */
+:root {
+  --c-0: #bdf5d8;
+  --c-0-on: #000;
+  --c-1: #ff8a8a;
+  --c-1-on: #000;
+  --c-2: #fff06b;
+  --c-2-on: #000;
+  --c-3: #c9b6ff;
+  --c-3-on: #000;
+  --c-4: #a8d8ff;
+  --c-4-on: #000;
+  --c-5: #ffc59e;
+  --c-5-on: #000;
+  --c-6: #f2ead3;
+  --c-6-on: #000;
+  --c-7: #ffb3e6;
+  --c-7-on: #000;
+  --c-8: #14374b;
+  --c-8-on: #fff;
+  --c-9: #e85300;
+  --c-9-on: #000;
+  --c-10: #4f6aa1;
+  --c-10-on: #fff;
+  --c-11: #792c36;
+  --c-11-on: #fff;
+  --c-12: #736d39;
+  --c-12-on: #fff;
+  --c-13: #af7977;
+  --c-13-on: #000;
+  --c-14: #1b3840;
+  --c-14-on: #fff;
+  --c-15: #be6900;
+  --c-15-on: #000;
+  --c-infobar: var(--c-0);
+  --c-infobar-on: var(--c-0-on);
+  --c-hero: var(--c-1);
+  --c-hero-on: var(--c-1-on);
+  --c-showcase: var(--c-2);
+  --c-showcase-on: var(--c-2-on);
+  --c-contact: var(--c-3);
+  --c-contact-on: var(--c-3-on);
+  --c-events: var(--c-4);
+  --c-events-on: var(--c-4-on);
+  --c-footer: var(--c-5);
+  --c-footer-on: var(--c-5-on);
+  --r-0: 0.2;
+  --r-1: 0.8;
+  --r-2: 0.4;
+  --r-3: 0.65;
+  --r-4: 0.1;
+  --r-5: 0.9;
+  --r-6: 0.35;
+  --r-7: 0.7;
+  --r-8: 0.55;
+  --r-9: 0.25;
+  --r-10: 0.85;
+  --r-11: 0.15;
+  --r-12: 0.6;
+  --r-13: 0.45;
+  --r-14: 0.75;
+  --r-15: 0.3;
+  --page-bg: #faf8f2;
+  --ink: #111;
+  --brand-blue: #0001fc;
+  --infobar-h: 30px;
+  --r: 6px;
+  --lane: clamp(11rem, 12vw, 15rem);
+  --gutter: clamp(1.25rem, 4vw, 5rem);
+}
+
+@theme inline {
+  --font-display: var(--font-display-face), ui-serif, Georgia, serif;
+  --font-sans: var(--font-sans-face), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono-face), ui-monospace, monospace;
+  --color-page: var(--page-bg);
+  --color-ink: var(--ink);
+  --color-brand: var(--brand-blue);
+  --color-c0: var(--c-0);
+  --color-c0-on: var(--c-0-on);
+  --color-c1: var(--c-1);
+  --color-c1-on: var(--c-1-on);
+  --color-c2: var(--c-2);
+  --color-c2-on: var(--c-2-on);
+  --color-c3: var(--c-3);
+  --color-c3-on: var(--c-3-on);
+  --color-c4: var(--c-4);
+  --color-c4-on: var(--c-4-on);
+  --color-c5: var(--c-5);
+  --color-c5-on: var(--c-5-on);
+  --color-c6: var(--c-6);
+  --color-c6-on: var(--c-6-on);
+  --color-c7: var(--c-7);
+  --color-c7-on: var(--c-7-on);
+  --color-c8: var(--c-8);
+  --color-c8-on: var(--c-8-on);
+  --color-c9: var(--c-9);
+  --color-c9-on: var(--c-9-on);
+  --color-c10: var(--c-10);
+  --color-c10-on: var(--c-10-on);
+  --color-c11: var(--c-11);
+  --color-c11-on: var(--c-11-on);
+  --color-c12: var(--c-12);
+  --color-c12-on: var(--c-12-on);
+  --color-c13: var(--c-13);
+  --color-c13-on: var(--c-13-on);
+  --color-c14: var(--c-14);
+  --color-c14-on: var(--c-14-on);
+  --color-c15: var(--c-15);
+  --color-c15-on: var(--c-15-on);
+  --color-infobar: var(--c-infobar);
+  --color-infobar-on: var(--c-infobar-on);
+  --color-hero: var(--c-hero);
+  --color-hero-on: var(--c-hero-on);
+  --color-showcase: var(--c-showcase);
+  --color-showcase-on: var(--c-showcase-on);
+  --color-contact: var(--c-contact);
+  --color-contact-on: var(--c-contact-on);
+  --color-events: var(--c-events);
+  --color-events-on: var(--c-events-on);
+  --color-footer: var(--c-footer);
+  --color-footer-on: var(--c-footer-on);
+}
+
+* {
+  font-style: normal;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--ink);
+  font-family: var(--font-sans-face), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-weight: 900;
+  font-variation-settings:
+    "SOFT" 100,
+    "WONK" 0;
+}
+
+/* Mobile home: the big hero logo is the only logo until the hero has scrolled away. */
+@media (width < 64rem) {
+  [data-home="true"][data-past-hero="false"] [data-corner-logo] {
+    display: none;
+  }
+}
+
+/* Content clears the fixed nav lane on lg+; the section background behind it stays full-bleed. */
+.lane-pad {
+  padding-inline: var(--gutter);
+}
+@media (width >= 64rem) {
+  .lane-pad {
+    padding-inline-start: calc(var(--lane) + var(--gutter));
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Custom cursor: class is added by CursorDot only while it is active. */
+html.cursor-dot-on,
+html.cursor-dot-on * {
+  cursor: none !important;
+}
+html.cursor-dot-on input,
+html.cursor-dot-on textarea,
+html.cursor-dot-on select {
+  cursor: text !important;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@keyframes float-wave {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+@keyframes wobble {
+  0%,
+  100% {
+    rotate: 0deg;
+  }
+  25% {
+    rotate: -6deg;
+  }
+  75% {
+    rotate: 6deg;
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+::view-transition-old(root) {
+  animation: 160ms ease both fade-out;
+}
+::view-transition-new(root) {
+  animation:
+    240ms ease both fade-in,
+    320ms steps(2, end) both vt-glitch;
+}
+@keyframes vt-glitch {
+  0% {
+    clip-path: inset(0 0 70% 0);
+    translate: -4px 0;
+  }
+  30% {
+    clip-path: inset(45% 0 10% 0);
+    translate: 4px 1px;
+  }
+  60% {
+    clip-path: inset(10% 0 40% 0);
+    translate: -2px 0;
+  }
+  100% {
+    clip-path: inset(0);
+    translate: 0 0;
+  }
+}
+
+/* Shared product image: pulled toward the screen centre, grown, then settles into its slot. */
+::view-transition-group(.morph) {
+  animation-duration: 700ms;
+  animation-timing-function: cubic-bezier(0.65, 0, 0.25, 1);
+  z-index: 10;
+}
+::view-transition-image-pair(.morph) {
+  animation: 700ms cubic-bezier(0.65, 0, 0.25, 1) both vt-detour;
+}
+@keyframes vt-detour {
+  40% {
+    translate: calc(var(--vt-dx, 0px) * 0.45) calc(var(--vt-dy, 0px) * 0.45);
+    scale: 1.45;
+  }
+  100% {
+    translate: 0 0;
+    scale: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(.morph),
+  ::view-transition-image-pair(.morph),
+  ::view-transition-new(root) {
+    animation-duration: 0.01ms;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .marquee-track {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/* Favorite heart: spring fill + sticker burst pop. */
+.fav-fill {
+  transform-box: fill-box;
+  transform-origin: center;
+  scale: 0;
+  transition: scale 120ms ease-in;
+}
+.fav-fill-on {
+  scale: 1;
+  transition: scale 460ms cubic-bezier(0.34, 2.2, 0.55, 1);
+}
+.fav-burst {
+  animation: fav-burst 700ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes fav-burst {
+  0% {
+    scale: 0.1;
+    opacity: 0;
+    translate: 0 4px;
+  }
+  35% {
+    scale: 1.25;
+    opacity: 1;
+    translate: 0 -14px;
+  }
+  75% {
+    scale: 1;
+    opacity: 1;
+    translate: 0 -18px;
+  }
+  100% {
+    scale: 0.6;
+    opacity: 0;
+    translate: 0 -26px;
+  }
+}
+
+/* Celebration stickers keep moving (Thanks). Speed and phase come from each sticker seeded --r. */
+.stickers-alive .sticker {
+  animation: sticker-bob calc(2.2s + var(--r, 0.5) * 1.6s) ease-in-out infinite alternate;
+  animation-delay: calc(var(--r, 0.5) * -2s);
+}
+@keyframes sticker-bob {
+  from {
+    translate: 0 -6px;
+    rotate: calc((var(--r, 0.5) - 0.5) * 24deg - 6deg);
+  }
+  to {
+    translate: 0 8px;
+    rotate: calc((var(--r, 0.5) - 0.5) * 24deg + 8deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fav-burst {
+    display: none;
+  }
+  .stickers-alive .sticker {
+    animation: none;
+  }
+}
+
+/* Modal: spring pop in, fast out. Dialog stays mounted so it can animate out. */
+.modal {
+  opacity: 0;
+  scale: 0.9;
+  transition:
+    opacity 160ms ease,
+    scale 160ms ease;
+}
+.modal::backdrop {
+  background: rgb(0 0 0 / 0);
+  backdrop-filter: blur(0);
+  transition:
+    background 160ms ease,
+    backdrop-filter 160ms ease;
+}
+.modal[data-open="true"] {
+  opacity: 1;
+  scale: 1;
+  transition:
+    opacity 220ms ease,
+    scale 380ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.modal[data-open="true"]::backdrop {
+  background: rgb(0 0 0 / 0.35);
+  backdrop-filter: blur(8px);
+  transition-duration: 220ms;
+}
+@starting-style {
+  .modal[data-open="true"] {
+    opacity: 0;
+    scale: 0.9;
+  }
+  .modal[data-open="true"]::backdrop {
+    background: rgb(0 0 0 / 0);
+    backdrop-filter: blur(0);
+  }
+}
+
+/* Stickers: white outline + soft shadow, seeded angle from --r-N (set by the head script). */
+.sticker {
+  display: inline-block;
+  rotate: calc((var(--r, 0.5) - 0.5) * 24deg);
+  filter: drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff)
+    drop-shadow(0 -2px 0 #fff) drop-shadow(0 4px 5px rgb(0 0 0 / 0.22));
+  transition: scale 200ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.sticker:hover {
+  scale: 1.08;
+  animation: wobble 500ms ease-in-out;
+}
+.glitch-hover:hover {
+  animation: glitch 300ms steps(2, end);
+}
+@keyframes glitch {
+  0% {
+    transform: translate(0);
+    clip-path: inset(0 0 60% 0);
+  }
+  25% {
+    transform: translate(-3px, 1px);
+    clip-path: inset(40% 0 0 0);
+  }
+  50% {
+    transform: translate(3px, -1px);
+    clip-path: inset(10% 0 40% 0);
+  }
+  75% {
+    transform: translate(-2px, 0);
+    clip-path: inset(0 0 20% 0);
+  }
+  100% {
+    transform: translate(0);
+    clip-path: inset(0);
+  }
+}
+
+/* Hero: big logo + negative-logo mask. JS (HeroLogoFlip) sets data-flip and --logo-x/y/w in px on lg+. */
+.hero {
+  --logo-w: clamp(15rem, 58vw, 72rem);
+}
+.hero-logo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--logo-w);
+  translate: -50% -50%;
+}
+.hero-negative {
+  filter: invert(1);
+  mask-image: url(/brand/cybers-logo.svg);
+  mask-repeat: no-repeat;
+  mask-size: var(--logo-w) auto;
+  mask-position: 50% 50%;
+}
+.hero[data-flip] .hero-logo {
+  left: var(--logo-x);
+  top: var(--logo-y);
+  translate: none;
+}
+.hero[data-flip] .hero-negative {
+  mask-position: var(--logo-x) var(--logo-y);
+}
+.hero[data-landed] :is(.hero-logo, .hero-negative) {
+  opacity: 0;
+}
+html[data-landed] [data-side-nav] {
+  animation: glitch 300ms steps(2, end);
+}
+[data-corner-logo] {
+  transition: color 200ms ease;
+}
+
+.trail-tile {
+  will-change: transform;
+}
+@media (max-width: 640px) {
+  .trail-tile {
+    scale: 0.72;
+  }
+}
+
+/* paper grain for note cards: fine noise over the card colour */
+.paper {
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+    linear-gradient(to bottom, rgb(0 0 0 / 0.1) 0 2.4rem, transparent 2.4rem);
+}
+
+/* Cut-out photo silhouettes: thick white die-cut border + soft shadow. */
+.cutout {
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff) drop-shadow(0 4px 0 #fff)
+    drop-shadow(0 -4px 0 #fff) drop-shadow(3px 3px 0 #fff) drop-shadow(-3px -3px 0 #fff)
+    drop-shadow(3px -3px 0 #fff) drop-shadow(-3px 3px 0 #fff)
+    drop-shadow(0 10px 14px rgb(0 0 0 / 0.3));
+}
