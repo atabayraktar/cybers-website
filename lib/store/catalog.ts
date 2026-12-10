@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useSyncExternalStore } from "react";
 import { create } from "zustand";
 import { api } from "@/lib/api";
 import type { Product } from "@/lib/api/types";
@@ -33,21 +33,34 @@ export function useCartProducts(): Product[] {
 }
 
 let hydration: Promise<unknown> | null = null;
-/** Rehydrates persisted stores once; returns true after the first client render finished loading them. */
+let hydrated = false;
+const listeners = new Set<() => void>();
+function startHydration() {
+  hydration ??= Promise.all([
+    useCart.persist.rehydrate(),
+    useFavorites.persist.rehydrate(),
+    useAuth.persist.rehydrate(),
+    useAccount.persist.rehydrate(),
+  ]).then(() => {
+    hydrated = true;
+    listeners.forEach((l) => l());
+  });
+}
+function subscribe(l: () => void) {
+  listeners.add(l);
+  startHydration();
+  return () => listeners.delete(l);
+}
+
+/**
+ * Rehydrates persisted stores once. The first (server-matching) render is false; after that,
+ * pages opened by client navigation read true on their very first render, so cart thumbnails are
+ * already in the DOM when the view transition snapshots and can morph (cart -> checkout etc.).
+ */
 export function useHydrated(): boolean {
-  const [ok, setOk] = useState(false);
-  useEffect(() => {
-    let on = true;
-    hydration ??= Promise.all([
-      useCart.persist.rehydrate(),
-      useFavorites.persist.rehydrate(),
-      useAuth.persist.rehydrate(),
-      useAccount.persist.rehydrate(),
-    ]);
-    void hydration.then(() => on && setOk(true));
-    return () => {
-      on = false;
-    };
-  }, []);
-  return ok;
+  return useSyncExternalStore(
+    subscribe,
+    () => hydrated,
+    () => false,
+  );
 }

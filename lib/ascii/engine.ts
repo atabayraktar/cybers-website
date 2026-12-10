@@ -1,12 +1,14 @@
+import { createGLRenderer, rotation, type GLBody } from "./glRenderer";
 import { MESH, meshes, type Mesh } from "./mesh";
-import { trailRects } from "./trailRects";
 import { createBodies, stepBodies, type Body, type Pointer } from "./scene";
+import { triMeshes } from "./tri";
+import { trailRects } from "./trailRects";
 
 export type Engine = { destroy: () => void };
 
 const FONT = '"Geist Mono", ui-monospace, monospace';
-/** Brand-letter ramp, sparse -> dense (like donut-studio's "-_itsudno0"). Every surface cell gets a glyph. */
-export const RAMP = "-:ircsyteabm";
+/** Ramp, sparse -> dense, ordered by measured ink coverage in Geist Mono 600 (2..27 % of the cell) so tones step evenly. */
+export const RAMP = ".-:;+rcsoaedg0&M";
 /** Light from upper left, slightly toward the viewer (camera looks down -z). */
 const LIGHT = (() => {
   const v = [-0.5, 0.62, 0.6];
@@ -32,7 +34,7 @@ const HERO = [
 ];
 const HERO_MOBILE = [MESH.mug, MESH.bowl, MESH.wrinkledCup, MESH.vase, MESH.jug, MESH.slug];
 const SIZE: Record<number, number> = {
-  [MESH.slug]: 0.72,
+  [MESH.slug]: 1.15,
   [MESH.plate]: 1.05,
   [MESH.ashtray]: 0.85,
   [MESH.wrinkledCup]: 0.9,
@@ -127,7 +129,11 @@ export function renderMesh(
   }
 }
 
-/** Canvas 2D ASCII scene: small monospace brand letters, one fillText per row. Runs only while visible. */
+/**
+ * Hero ASCII scene. Every frame the bodies are rendered as real lit meshes by WebGL2 at one cell per
+ * character (glRenderer.ts, donut-studio's technique), then drawn as monospace brand letters, one
+ * fillText per row. Falls back to the point renderer above when WebGL2 is missing. Runs only while visible.
+ */
 export function createEngine(
   canvas: HTMLCanvasElement,
   opts: { reduced: boolean; seed: number; overlay?: HTMLCanvasElement | null },
@@ -136,7 +142,8 @@ export function createEngine(
   // overlay sits above the trail photos with mix-blend-mode: difference; white glyphs there = negative
   const ov = opts.overlay?.getContext("2d", { alpha: true }) ?? null;
   let ovDirty = false;
-  const M = meshes();
+  const gl = createGLRenderer(triMeshes(), RAMP.length);
+  const M = gl ? [] : meshes();
   let w = 0,
     h = 0,
     dpr = 1,
@@ -145,10 +152,14 @@ export function createEngine(
     fontPx = 9,
     color = "",
     invert = false,
-    tick = 0;
+    tick = 0,
+    cols = 0,
+    rows = 0;
   let bodies: Body[] = [];
+  let glBodies: GLBody[] = [];
   let frames: Frame[] = [];
-  let lines: string[][] = [];
+  let grid = new Uint8Array(0);
+  const lines: { x: number; s: string }[] = [];
   let pointer: Pointer = null;
   let raf = 0,
     last = 0,
@@ -160,14 +171,14 @@ export function createEngine(
   };
 
   const setFont = () => {
-    ctx.font = `${fontPx * dpr}px ${FONT}`;
+    ctx.font = `600 ${fontPx * dpr}px ${FONT}`;
     ctx.textBaseline = "top";
     if (ov) {
       ov.font = ctx.font;
       ov.textBaseline = "top";
     }
     cw = ctx.measureText("m").width;
-    chh = Math.round(fontPx * 1.18 * dpr);
+    chh = Math.round(fontPx * 1.08 * dpr);
   };
 
   const restyle = () => {
@@ -193,65 +204,107 @@ export function createEngine(
     setFont();
     color = "";
     restyle();
+    cols = Math.floor(canvas.width / cw);
+    rows = Math.floor(canvas.height / chh);
+    grid = new Uint8Array(cols * rows);
     const set = w < 640 ? HERO_MOBILE : HERO;
     bodies = createBodies(opts.seed, set.length, w, h);
-    // fixed composition, larger objects (more cells = readable forms); slugs small but in profile
     const R = Math.min(w, h) * (w < 640 ? 0.19 : 0.15);
     bodies.forEach((b, i) => {
       b.model = set[i];
       b.r = R * (SIZE[b.model] ?? 1);
     });
-    frames = bodies.map((b) => {
-      const size = b.r * 2.1 * dpr;
-      return makeFrame(Math.max(16, Math.round(size / cw)), Math.max(8, Math.round(size / chh)));
-    });
-    lines = frames.map((f) => Array.from({ length: f.rows }, () => ""));
-    for (let i = 0; i < bodies.length; i++) shade(i);
+    glBodies = bodies.map((b) => ({ mesh: b.model, x: 0, y: 0, r: b.r, rot: new Float32Array(9) }));
+    frames = gl
+      ? []
+      : bodies.map((b) => {
+          const size = b.r * 2.1 * dpr;
+          return makeFrame(Math.max(16, Math.round(size / cw)), Math.max(8, Math.round(size / chh)));
+        });
+    shadeAll();
     paint();
   };
 
   const angles = (b: Body, i: number) => {
     if (b.model === MESH.slug) {
-      // always near profile so body, stalks and spikes read; the two slugs face opposite ways
-      const yaw = Math.sin(b.phase * 0.35) * 0.45 + (i % 2 ? Math.PI : 0);
-      return [0.12 + Math.sin(b.phase * 0.5) * 0.05, Math.sin(b.phase * 0.8) * 0.06, yaw] as const;
+      // seen from above at three-quarters so the flat body, horns and eye all read;
+      // swings between profile and three-quarter, the two slugs face opposite ways
+      const yaw = (i % 2 ? Math.PI + 0.55 : -0.55) + Math.sin(b.phase * 0.3) * 0.75;
+      return [0.62 + Math.sin(b.phase * 0.5) * 0.08, Math.sin(b.phase * 0.8) * 0.06, yaw] as const;
     }
-    // upright like a product shot, tipped toward the camera so the rim/opening shows (9-31 deg),
-    // slow spin about the vertical axis (handle, crinkles and spikes travel around) and a gentle rock
-    const pitch = (PITCH[b.model] ?? 0.35) + Math.sin(b.phase * 0.3) * 0.18;
+    // upright like a product shot, tipped toward the camera so the rim/opening shows,
+    // slow spin about the vertical axis (handle, crinkles travel around) and a gentle rock
+    const pitch = (PITCH[b.model] ?? 0.45) + Math.sin(b.phase * 0.3) * 0.18;
     const rock = b.roll * 0.4 + Math.sin(b.phase * 0.21) * 0.16;
     return [pitch, rock, b.yaw] as const;
   };
 
-  const shade = (i: number) => {
-    const b = bodies[i];
-    const f = frames[i];
-    const [a, bb, c] = angles(b, i);
-    renderMesh(M[b.model % M.length], a, bb, c, f, cw / chh, invert);
-    const L = lines[i];
-    for (let y = 0; y < f.rows; y++) {
+  const bob = (b: Body) => b.y + Math.sin(b.phase * 0.9) * b.r * 0.05;
+
+  /** Fills `grid` with ramp index + 1 per cell (0 = empty), then rebuilds the row strings. */
+  const shadeAll = () => {
+    const n = RAMP.length;
+    if (gl) {
+      bodies.forEach((b, i) => {
+        const g = glBodies[i];
+        const [pitch, roll, yaw] = angles(b, i);
+        rotation(g.rot, pitch, roll, yaw);
+        g.x = b.x;
+        g.y = bob(b);
+      });
+      // the grid covers cols * cw device px; bodies are placed in CSS px
+      const levels = gl.render(glBodies, cols, rows, (cols * cw) / dpr, (rows * chh) / dpr);
+      // level 1..n = dark..bright; light ink: bright = dense glyph, dark ink: bright = sparse
+      for (let k = 0; k < grid.length; k++) {
+        const l = levels[k];
+        grid[k] = l ? (invert ? n - l : l - 1) + 1 : 0;
+      }
+    } else {
+      grid.fill(0);
+      bodies.forEach((b, i) => {
+        const f = frames[i];
+        const [a, bb, c] = angles(b, i);
+        renderMesh(M[b.model % M.length], a, bb, c, f, cw / chh, invert);
+        const ox = Math.round((b.x * dpr) / cw - f.cols / 2);
+        const oy = Math.round((bob(b) * dpr) / chh - f.rows / 2);
+        for (let y = 0; y < f.rows; y++) {
+          const gy = oy + y;
+          if (gy < 0 || gy >= rows) continue;
+          for (let x = 0; x < f.cols; x++) {
+            const gx = ox + x;
+            const v = f.ch[y * f.cols + x];
+            if (v && gx >= 0 && gx < cols) grid[gy * cols + gx] = v;
+          }
+        }
+      });
+    }
+    lines.length = rows;
+    for (let y = 0; y < rows; y++) {
+      const row = y * cols;
+      let a = 0,
+        e = cols - 1;
+      while (a < cols && !grid[row + a]) a++;
+      while (e > a && !grid[row + e]) e--;
       let s = "";
-      let end = -1;
-      for (let x = 0; x < f.cols; x++) if (f.ch[y * f.cols + x]) end = x;
-      for (let x = 0; x <= end; x++) {
-        const v = f.ch[y * f.cols + x];
+      for (let x = a; x <= e; x++) {
+        const v = grid[row + x];
         s += v ? RAMP[v - 1] : " ";
       }
-      L[y] = s;
+      lines[y] = { x: a, s: a < cols ? s : "" };
+    }
+  };
+
+  const drawRows = (c: CanvasRenderingContext2D) => {
+    for (let y = 0; y < rows; y++) {
+      const L = lines[y];
+      if (L?.s) c.fillText(L.s, L.x * cw, y * chh);
     }
   };
 
   const paint = () => {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     ctx.fillStyle = color;
-    for (let i = 0; i < bodies.length; i++) {
-      const b = bodies[i];
-      const f = frames[i];
-      const ox = Math.round(b.x * dpr - (f.cols * cw) / 2);
-      const oy = Math.round((b.y + Math.sin(b.phase * 0.9) * b.r * 0.05) * dpr - (f.rows * chh) / 2);
-      const L = lines[i];
-      for (let y = 0; y < f.rows; y++) if (L[y]) ctx.fillText(L[y], ox, oy + y * chh);
-    }
+    drawRows(ctx);
     if (!ov) return;
     if (!trailRects.size) {
       if (ovDirty) ov.clearRect(0, 0, canvas.width, canvas.height);
@@ -265,14 +318,7 @@ export function createEngine(
       ov.rect((r.x - r.s / 2) * dpr, (r.y - r.s / 2) * dpr, r.s * dpr, r.s * dpr);
     ov.clip();
     ov.fillStyle = "#fff";
-    for (let i = 0; i < bodies.length; i++) {
-      const b = bodies[i];
-      const f = frames[i];
-      const ox = Math.round(b.x * dpr - (f.cols * cw) / 2);
-      const oy = Math.round((b.y + Math.sin(b.phase * 0.9) * b.r * 0.05) * dpr - (f.rows * chh) / 2);
-      const L = lines[i];
-      for (let y = 0; y < f.rows; y++) if (L[y]) ov.fillText(L[y], ox, oy + y * chh);
-    }
+    drawRows(ov);
     ov.restore();
     ovDirty = true;
   };
@@ -282,8 +328,7 @@ export function createEngine(
     last = now;
     stepBodies(bodies, dt, w, h, pointer);
     if (++tick % 30 === 0) restyle();
-    // reshade half of the bodies per frame (each body updates at 30 fps), repaint all at 60
-    for (let i = tick & 1; i < bodies.length; i += 2) shade(i);
+    shadeAll();
     paint();
     raf = requestAnimationFrame(frame);
   };
@@ -346,6 +391,7 @@ export function createEngine(
       raf = 0;
       io.disconnect();
       ro.disconnect();
+      gl?.destroy();
       document.removeEventListener("visibilitychange", run);
       removeEventListener("scroll", invalidate);
       removeEventListener("pointermove", move);

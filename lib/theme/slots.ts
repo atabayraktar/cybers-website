@@ -3,6 +3,9 @@ import { POOL_SIZE } from "./palette";
 /** Pool slots taken by the section surfaces (infobar, hero, showcase, contact, events, footer). */
 export const SLOT = { infobar: 0, hero: 1, showcase: 2, contact: 3, events: 4, footer: 5 } as const;
 
+/** computeTheme always parks the cream pastel (close to the page ground) in the last slot. */
+export const CREAM_SLOT = POOL_SIZE - 1;
+
 /** First slot at or after `preferred` (wrapping) that is not in `avoid`. */
 export function pickSlot(
   preferred: number,

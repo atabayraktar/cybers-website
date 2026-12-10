@@ -1,6 +1,6 @@
 import Image from "next/image";
-import Link from "next/link";
 import { ViewTransition } from "react";
+import { ProductLink } from "@/components/product/ProductLink";
 import { Burst } from "@/components/stickers/Burst";
 import { CatPaw } from "@/components/stickers/CatPaw";
 import { Scatter } from "@/components/stickers/Scatter";
@@ -46,8 +46,9 @@ export function Showcase({ products }: { products: Product[] }) {
           return (
             <li key={p.id}>
               <Tilt>
-                <Link
+                <ProductLink
                   href={`/shop/${p.slug}`}
+                  imageSrc={p.images[0].src}
                   style={style}
                   className="block rounded-(--r) bg-(--rest) text-(--on) transition-[background-color,color,scale] duration-200 hover:bg-(--hover) hover:text-(--hover-on) active:scale-[0.97]"
                 >
@@ -70,7 +71,7 @@ export function Showcase({ products }: { products: Product[] }) {
                     </div>
                   </ViewTransition>
                   <CardMeta name={p.name} price={p.price} />
-                </Link>
+                </ProductLink>
               </Tilt>
             </li>
           );

@@ -6,7 +6,7 @@ import { Star } from "@/components/stickers/Star";
 import { SocialIcon } from "@/components/ui/SocialIcon";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { SOCIALS } from "@/lib/site";
-import { pickSlots, SLOT } from "@/lib/theme/slots";
+import { CREAM_SLOT, pickSlots, SLOT } from "@/lib/theme/slots";
 
 /** One shape per link so the row reads as a sheet of die-cut stickers, not a button bar. */
 const SHAPES = [
@@ -25,7 +25,7 @@ const SPOTS: Spot[] = [
 ];
 
 export function Contact() {
-  const slots = pickSlots(SOCIALS.length, { start: 1, step: 5, avoid: [SLOT.contact] });
+  const slots = pickSlots(SOCIALS.length, { start: 1, step: 5, avoid: [SLOT.contact, CREAM_SLOT] });
   return (
     <section
       id="iletisim"
@@ -42,21 +42,28 @@ export function Contact() {
           <li key={s.label} className={i % 2 ? "sm:mt-12" : ""}>
             <a
               href={s.href}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(s.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               style={{
                 background: `var(--c-${slots[i]})`,
                 color: `var(--c-${slots[i]}-on)`,
                 rotate: `${TILTS[i]}deg`,
               }}
-              className={`group flex size-[min(42vw,13rem)] flex-col items-center justify-center gap-2 border-[5px] border-white font-mono text-base shadow-[0_8px_0_rgb(0_0_0/0.2)] transition-[translate,rotate,box-shadow,scale] duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:-translate-y-3 hover:rotate-0 hover:scale-105 hover:shadow-[0_18px_0_rgb(0_0_0/0.2)] sm:size-52 ${SHAPES[i]}`}
+              className={`group relative flex size-[min(42vw,13rem)] flex-col items-center justify-center gap-1.5 border-[6px] border-white font-mono text-base shadow-[0_3px_0_rgb(0_0_0/0.08),0_10px_0_rgb(0_0_0/0.16)] transition-[translate,rotate,box-shadow,scale] duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:-translate-y-3 hover:rotate-0 hover:scale-105 hover:shadow-[0_3px_0_rgb(0_0_0/0.08),0_20px_0_rgb(0_0_0/0.16)] sm:size-52 ${SHAPES[i]}`}
             >
-              <SocialIcon
-                name={s.label}
-                className="size-16 transition-transform duration-300 group-hover:rotate-[-8deg] sm:size-20"
-              />
-              <span className="font-bold">{s.label}</span>
-              {s.href.includes("[") && <span className="text-xs">[yakında]</span>}
+              <span
+                style={{ rotate: `${-TILTS[i] * 1.6}deg` }}
+                className="grid size-[4.5rem] place-items-center rounded-[1.4rem] bg-white shadow-[0_4px_0_rgb(0_0_0/0.15)] transition-[rotate,scale] duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:rotate-[-10deg]! group-hover:scale-110 sm:size-24 sm:rounded-[1.8rem]"
+              >
+                <SocialIcon name={s.label} className="size-11 sm:size-14" />
+              </span>
+              <span className="mt-1.5 font-bold">{s.label}</span>
+              <span className="max-w-[86%] text-center text-[0.6rem] leading-tight opacity-75 sm:text-[0.7rem]">
+                {s.handle.split("\n").map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </span>
             </a>
           </li>
         ))}

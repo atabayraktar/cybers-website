@@ -2,6 +2,7 @@
 import Image from "next/image";
 import { useSyncExternalStore, ViewTransition } from "react";
 import type { Product } from "@/lib/api/types";
+import { DETAIL_SIZES } from "@/lib/product/detailImage";
 import { pickSlot, productSlot } from "@/lib/theme/slots";
 
 const LG = "(min-width: 64rem)";
@@ -42,7 +43,7 @@ function Frame({
         alt={img.alt}
         fill
         priority={priority}
-        sizes="(min-width:1024px) 40vw, 100vw"
+        sizes={DETAIL_SIZES}
         className={img.transparent ? "object-contain p-[10%]" : "object-cover"}
       />
     </div>

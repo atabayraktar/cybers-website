@@ -8,12 +8,11 @@ export const NAV = [
   { label: "iletişim", href: "/#iletisim", section: "iletisim" },
 ] as const;
 
-/** Links still holding a [placeholder] show "[yakında]" on the contact stickers (see .pipeline/TODO_ASSETS.md). */
 export const SOCIALS = [
-  { label: "Instagram", href: "https://www.instagram.com/cybers.atelier" },
-  { label: "TikTok", href: "https://www.tiktok.com/@[handle]" },
-  { label: "Mail", href: "mailto:[mail-adresi]" },
-  { label: "Shopier", href: "https://www.shopier.com/cybersatelier" },
+  { label: "Instagram", handle: "@cybers.atelier", href: "https://www.instagram.com/cybers.atelier" },
+  { label: "TikTok", handle: "@cybers.atelier", href: "https://www.tiktok.com/@cybers.atelier" },
+  { label: "Mail", handle: "cybersatelier\n@gmail.com", href: "mailto:cybersatelier@gmail.com" },
+  { label: "Shopier", handle: "/cybersatelier", href: "https://www.shopier.com/cybersatelier" },
 ] as const;
 
 export const LEGAL = [

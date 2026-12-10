@@ -507,10 +507,8 @@ html[data-landed] [data-side-nav] {
 .cutout {
   display: block;
   overflow: visible;
-  filter: drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff) drop-shadow(0 4px 0 #fff)
-    drop-shadow(0 -4px 0 #fff) drop-shadow(3px 3px 0 #fff) drop-shadow(-3px -3px 0 #fff)
-    drop-shadow(3px -3px 0 #fff) drop-shadow(-3px 3px 0 #fff)
-    drop-shadow(0 10px 14px rgb(0 0 0 / 0.3));
+  /* the white outline is drawn in the SVG (Cutout.tsx Outline); only the soft shadow stays a filter */
+  filter: drop-shadow(0 10px 14px rgb(0 0 0 / 0.3));
 }
 
 /* Dual-thumb price slider (components/shop/PriceRange.tsx): two stacked native ranges, only the

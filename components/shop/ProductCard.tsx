@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
-import Link from "next/link";
 import { ViewTransition } from "react";
+import { ProductLink } from "@/components/product/ProductLink";
 import type { Product } from "@/lib/api/types";
 import { hoverSlot, productSlot } from "@/lib/theme/slots";
 import { ScrambleText } from "@/components/ui/ScrambleText";
@@ -22,8 +22,9 @@ export function ProductCard({ product: p }: { product: Product }) {
   return (
     <li className="relative">
       <Tilt>
-        <Link
+        <ProductLink
           href={`/shop/${p.slug}`}
+          imageSrc={p.images[0].src}
           style={style}
           className={`group block rounded-(--r) bg-(--rest) text-(--on) transition-[background-color,color,scale,opacity] duration-200 hover:bg-(--hover) hover:text-(--hover-on) active:scale-[0.97] ${soldOut ? "opacity-60" : ""}`}
         >
@@ -44,7 +45,7 @@ export function ProductCard({ product: p }: { product: Product }) {
             </div>
           </ViewTransition>
           <CardMeta name={p.name} price={p.price} />
-        </Link>
+        </ProductLink>
       </Tilt>
       {soldOut && (
         <span className="pointer-events-none absolute top-3 left-3 z-10 -rotate-6 bg-ink px-2.5 py-1.5 text-white font-mono text-xs">

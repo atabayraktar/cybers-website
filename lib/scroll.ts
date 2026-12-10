@@ -16,3 +16,12 @@ export function scrollToSection(id: string) {
       behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
     });
 }
+
+/**
+ * Stops any smooth-scroll momentum and syncs Lenis to the page. Call before a client navigation, or
+ * Lenis keeps easing toward its old target after Next has scrolled the new page to the top, and the
+ * page opens halfway down.
+ */
+export function stopSmoothScroll() {
+  lenis?.reset();
+}

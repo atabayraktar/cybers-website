@@ -8,16 +8,16 @@ import { Star } from "@/components/stickers/Star";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import type { EventItem } from "@/lib/api/types";
 import { isPast, sortEvents } from "@/lib/events/sort";
-import { pickSlots, SLOT } from "@/lib/theme/slots";
+import { CREAM_SLOT, pickSlots, SLOT } from "@/lib/theme/slots";
 import { EventBox } from "./EventBox";
 
 export function Events({ events }: { events: EventItem[] }) {
   const list = sortEvents(events);
-  /* Boxes never match the title band above (events), the contact section above that, or the footer below. */
+  /* Each box gets its own colour; neighbours differ and none is the cream pastel, too close to the section ground. */
   const slots = pickSlots(list.length, {
     start: 6,
     step: 5,
-    avoid: [SLOT.events, SLOT.contact, SLOT.footer],
+    avoid: [SLOT.events, SLOT.contact, SLOT.footer, CREAM_SLOT],
   });
   return (
     <section
@@ -60,6 +60,7 @@ export function Events({ events }: { events: EventItem[] }) {
               event={e}
               index={i}
               slot={slots[i]}
+              near={[slots[i - 1], slots[i + 1]].filter((n) => n !== undefined)}
               past={isPast(e)}
               first={i === 0}
             />

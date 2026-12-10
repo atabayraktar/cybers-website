@@ -20,6 +20,32 @@ export function computeTheme(seed: number, pool: ThemeEntry[]): Record<string, s
     order[i] = order[j];
     order[j] = tmp;
   }
+  // the cream pastel is near the page ground, so it always sits in the last slot (CREAM_SLOT in slots.ts)
+  // where colour-on-cream surfaces such as the event boxes can skip it
+  const cream = pool.findIndex((e) => e.bg.toLowerCase() === "#f2ead3");
+  if (cream >= 0) {
+    const at = order.indexOf(cream);
+    order[at] = order[order.length - 1];
+    order[order.length - 1] = cream;
+  }
+  // the hero (slot 1) only gets a light pastel (client, 2026-12-10): swap one in when the shuffle put a
+  // dark or saturated colour there. Cream is too close to the page ground to count. Other slots stay random.
+  const lum = (hex: string) => {
+    const c = [1, 3, 5].map((i) => {
+      const v = parseInt(hex.slice(i, i + 2), 16) / 255;
+      return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+    });
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  };
+  const light = (p: number) => p !== cream && lum(pool[p].bg) > 0.35;
+  if (!light(order[1])) {
+    const k = order.findIndex((p, i) => i > 1 && i < order.length - 1 && light(p));
+    if (k > 1) {
+      const tmp = order[1];
+      order[1] = order[k];
+      order[k] = tmp;
+    }
+  }
   // only the info bar (slot 0) and hero (slot 1) are seeded; showcase, contact, events and footer stay
   // the fixed cream set in globals.css (client, 2026-12-09). All slots keep pool colours for other uses.
   const vars: Record<string, string> = {};

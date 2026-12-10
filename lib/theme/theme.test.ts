@@ -43,6 +43,16 @@ describe("shuffle", () => {
       row.forEach((c, i) => expect(c).not.toBe(row[(i + 1) % row.length]));
     }
   });
+  it("gives the hero (slot 1) only light pastels, never cream (1000 seeds)", () => {
+    const light = ["#BDF5D8", "#FF8A8A", "#FFF06B", "#C9B6FF", "#A8D8FF", "#FFC59E", "#FFB3E6"];
+    const seen = new Set<string>();
+    for (let seed = 0; seed < 1000; seed++) {
+      const c = computeTheme(seed * 7919, pool)["--c-1"].toUpperCase();
+      expect(light).toContain(c);
+      seen.add(c);
+    }
+    expect(seen.size).toBe(light.length);
+  });
   it("is deterministic per seed and differs between seeds", () => {
     expect(computeTheme(42, pool)).toEqual(computeTheme(42, pool));
     expect(computeTheme(42, pool)["--c-0"] + computeTheme(43, pool)["--c-1"]).toBeTruthy();

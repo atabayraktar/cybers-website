@@ -18,8 +18,10 @@ export function CartDropdown() {
   const remove = useCart((s) => s.remove);
   const pathname = usePathname();
   const [paused, setPaused] = useState(false);
-  /* Pages that already show this product own the name; the dropdown only takes it elsewhere. */
-  const own = pathname === "/" || pathname.startsWith("/shop");
+  /* Pages that already show this product (home, shop, cart, checkout) own the name; the dropdown only
+     takes it elsewhere. Cart and checkout matter: on "Sepete git" the dropdown is still open in the
+     commit that mounts /sepet, and two equal names would cancel the morph. */
+  const own = pathname === "/" || /^\/(shop|sepet|odeme)(\/|$)/.test(pathname);
   const sub = subtotal(items.map((p) => p.price));
 
   useEffect(() => {
