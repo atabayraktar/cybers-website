@@ -19,6 +19,14 @@ export function useScramble(
   );
   const raf = useRef(0);
   const inView = useInViewOnce(ref);
+  // a text swap (tab title, price) shows the new text at once, then only a quick scramble
+  const [prevText, setPrevText] = useState(text);
+  const [swapped, setSwapped] = useState(false);
+  if (text !== prevText) {
+    setPrevText(text);
+    setDisplay(text);
+    setSwapped(true);
+  }
 
   const play = useCallback(
     (duration: number) => {
@@ -37,9 +45,9 @@ export function useScramble(
 
   useEffect(() => {
     if (!reduced && (trigger === "mount" || (trigger === "inView" && inView)))
-      play(scrambleDuration(text.length));
+      play(swapped ? 250 : scrambleDuration(text.length));
     return () => cancelAnimationFrame(raf.current);
-  }, [trigger, inView, reduced, text, play]);
+  }, [trigger, inView, reduced, text, play, swapped]);
 
   useEffect(() => {
     if (!hover || reduced) return;

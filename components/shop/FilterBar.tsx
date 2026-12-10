@@ -42,7 +42,8 @@ export function FilterBar({ query, onChange, bounds, count }: Props) {
   );
 
   return (
-    <div className="flex flex-wrap items-center gap-2">
+    // one row: on phones the three triggers (direct children only, not panel buttons) get compact
+    <div className="flex items-center gap-1.5 sm:gap-2 max-sm:[&>button]:gap-1.5 max-sm:[&>button]:px-2.5 max-sm:[&>button]:text-xs max-sm:[&>div>button]:gap-1.5 max-sm:[&>div>button]:px-2.5 max-sm:[&>div>button]:text-xs">
       <button
         type="button"
         aria-pressed={query.favoriler}
@@ -62,7 +63,7 @@ export function FilterBar({ query, onChange, bounds, count }: Props) {
             strokeWidth="2"
           />
         </svg>
-        favorilerim
+        <span className="max-sm:sr-only">favorilerim</span>
       </button>
 
       <Popover
@@ -128,7 +129,12 @@ export function FilterBar({ query, onChange, bounds, count }: Props) {
         )}
       </Popover>
 
-      <Popover style={slotStyle(13)} label={SORT_LABEL[query.sirala]} onOpen={focusSelected}>
+      <Popover
+        style={slotStyle(13)}
+        align="right"
+        label={SORT_LABEL[query.sirala]}
+        onOpen={focusSelected}
+      >
         {(close) => (
           <div
             role="listbox"

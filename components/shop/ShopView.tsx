@@ -59,14 +59,15 @@ export function ShopView({
   return (
     // sticky offsets sit just under the info bar, level with the fixed header icons
     <div className="grid gap-6 lg:grid-cols-[13rem_1fr] lg:gap-10">
-      <div className="lg:sticky lg:top-[calc(var(--infobar-h)+0.75rem)] lg:self-start">
+      {/* min-w-0: grid items default to min-content width, so the category row would stretch the page */}
+      <div className="min-w-0 lg:sticky lg:top-[calc(var(--infobar-h)+0.75rem)] lg:self-start">
         <CategoryList
           categories={categories}
           active={query.kategori}
           onSelect={(slug) => setParams({ kategori: slug })}
         />
       </div>
-      <div className="flex flex-col gap-4">
+      <div className="flex min-w-0 flex-col gap-4">
         <div className="z-20 bg-page lg:sticky lg:top-(--infobar-h) lg:-mx-2 lg:px-2 lg:pt-3 lg:pb-3">
           <FilterBar query={query} onChange={setParams} bounds={bounds} count={list.length} />
         </div>

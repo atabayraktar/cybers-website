@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/Button";
 import type { EventItem } from "@/lib/api/types";
 import { CREAM_SLOT as CREAM, hoverSlot, pickSlot } from "@/lib/theme/slots";
 
-
 /** Stand-ins for events saved without a photo. */
 const FALLBACK = [
   "trail-1-cup",
@@ -79,7 +78,7 @@ export function EventBox({
         } as React.CSSProperties
       }
       /* past events: no hover at all (no `group`, so the inner group-hover motion stays off too), just faded */
-      className={`relative flex min-w-0 flex-1 overflow-hidden border-t-2 border-ink bg-(--bg) p-8 text-(--fg) lg:border-t-0 lg:border-l-2 lg:first:border-l-0 lg:min-w-[20rem] ${first ? "lg:pl-[calc(var(--lane)+2rem)]" : ""} ${past ? "opacity-50 grayscale" : "group transition-[background-color,color] duration-300 hover:bg-(--bg-h) hover:text-(--fg-h)"}`}
+      className={`relative flex min-w-0 flex-1 overflow-hidden border-t-2 border-ink max-lg:w-full max-lg:shrink-0 max-lg:snap-start max-lg:snap-always max-lg:border-b-2 bg-(--bg) p-8 text-(--fg) lg:border-t-0 lg:border-l-2 lg:first:border-l-0 lg:min-w-[20rem] ${first ? "lg:pl-[calc(var(--lane)+2rem)]" : ""} ${past ? "opacity-50 grayscale" : "group transition-[background-color,color] duration-300 hover:bg-(--bg-h) hover:text-(--fg-h)"}`}
     >
       {past && (
         <span className="absolute right-4 top-4 z-20 rotate-6 bg-ink px-2.5 py-1.5 font-mono text-xs text-white">

@@ -17,7 +17,7 @@ export function FooterLogo() {
         history.replaceState(null, "", "/");
         scrollToSection("hero");
       }}
-      className="logo-open block w-[clamp(9rem,16vw,18rem)]"
+      className="logo-open block w-[clamp(6.5rem,16vw,18rem)]"
     >
       <Logo className="h-auto w-full" />
     </Link>

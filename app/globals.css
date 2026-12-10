@@ -455,6 +455,12 @@ html.cursor-dot-on select {
 .hero {
   --logo-w: clamp(15rem, 58vw, 72rem);
 }
+/* phones: the wordmark fills most of the width */
+@media (max-width: 40rem) {
+  .hero {
+    --logo-w: 84vw;
+  }
+}
 .hero-logo {
   position: absolute;
   left: 50%;

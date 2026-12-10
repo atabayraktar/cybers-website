@@ -38,8 +38,34 @@ const SAFE = Array.from({ length: POOL_SIZE }, (_, i) => i).filter((i) => i !== 
  * never jumps color. Never equals the showcase section slot, so a tile can't blend into its section.
  */
 export function productSlot(id: string): number {
+  return gridAssigned.get(id) ?? baseSlot(id);
+}
+
+function baseSlot(id: string): number {
   const n = Number(id.replace(/\D/g, "")) || [...id].reduce((a, c) => a + c.charCodeAt(0), 0);
   return SAFE[(n * 7) % SAFE.length];
+}
+
+/** Colours the shop grid last handed out, so the detail page and cart reuse a card's colour. */
+const gridAssigned = new Map<string, number>();
+
+/**
+ * Slots for a product grid in display order: each card differs from the one before it and from the
+ * cards above it at 2, 4 and 5 columns (i-2, i-4, i-5), so no two neighbours share a colour.
+ */
+export function gridSlots(ids: readonly string[]): number[] {
+  const out: number[] = [];
+  ids.forEach((id, i) => {
+    const avoid = [1, 2, 4, 5].map((d) => out[i - d]).filter((s) => s !== undefined);
+    const base = SAFE.indexOf(baseSlot(id));
+    let slot = SAFE[base];
+    for (let k = 0; k < SAFE.length && avoid.includes(slot); k++)
+      slot = SAFE[(base + 7 * (k + 1)) % SAFE.length];
+    out.push(slot);
+    // client only: on the server the map would outlive the request and break hydration
+    if (typeof window !== "undefined") gridAssigned.set(id, slot);
+  });
+  return out;
 }
 
 /** Hover slot: differs from the rest slot and from the surfaces around it. */

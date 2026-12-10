@@ -10,6 +10,7 @@ import type { EventItem } from "@/lib/api/types";
 import { isPast, sortEvents } from "@/lib/events/sort";
 import { CREAM_SLOT, pickSlots, SLOT } from "@/lib/theme/slots";
 import { EventBox } from "./EventBox";
+import { EventSwiper } from "./EventSwiper";
 
 export function Events({ events }: { events: EventItem[] }) {
   const list = sortEvents(events);
@@ -53,7 +54,7 @@ export function Events({ events }: { events: EventItem[] }) {
           </p>
         </div>
       ) : (
-        <ul className="relative z-10 flex flex-col lg:flex-row lg:flex-wrap">
+        <EventSwiper count={list.length}>
           {list.map((e, i) => (
             <EventBox
               key={e.id}
@@ -65,7 +66,7 @@ export function Events({ events }: { events: EventItem[] }) {
               first={i === 0}
             />
           ))}
-        </ul>
+        </EventSwiper>
       )}
     </section>
   );

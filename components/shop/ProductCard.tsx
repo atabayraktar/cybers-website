@@ -9,8 +9,13 @@ import { Tilt } from "@/components/ui/Tilt";
 import { CardMeta } from "./CardMeta";
 import { FavoriteButton } from "./FavoriteButton";
 
-export function ProductCard({ product: p }: { product: Product }) {
-  const slot = productSlot(p.id);
+export function ProductCard({
+  product: p,
+  slot = productSlot(p.id),
+}: {
+  product: Product;
+  slot?: number;
+}) {
   const hover = hoverSlot(slot);
   const style = {
     "--rest": `var(--c-${slot})`,

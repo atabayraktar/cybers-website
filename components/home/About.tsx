@@ -12,6 +12,7 @@ import type { SiteContent } from "@/lib/api/types";
 import { pickSlots } from "@/lib/theme/slots";
 import { NoteCard } from "./NoteCard";
 import { Parallax } from "./Parallax";
+import { Postcard } from "./Postcard";
 
 /** [left %, top %, width %] of the collage stage, phone then lg+. Stage heights differ per breakpoint. */
 type Box = readonly [number, number, number];
@@ -27,6 +28,15 @@ const PIECES: Piece[] = [
   { id: "minike", m: [78, 78, 19], d: [84, 80, 11], speed: -0.15, spin: 2, z: 30 },
   // shared note: under Ata and Ekin
   { id: "note2", m: [10, 86, 58], d: [39, 80, 22], speed: 0.06, spin: -2, z: 40 },
+  // atelier postcards: top right, and left under the cat
+  { id: "card0", m: [57, 13, 40], d: [66, 7, 21], speed: 0.1, spin: 2, z: 25 },
+  { id: "card1", m: [2, 59, 38], d: [3, 74, 20], speed: -0.12, spin: -2, z: 25 },
+];
+
+/** Atelier photos: set `src` (e.g. "/about/atolye-1.jpg" in public/) when they arrive. */
+const ATELIER: { src?: string; alt: string; caption: string; tilt: number }[] = [
+  { alt: "Atölyeden bir kare", caption: "[atölyeden selamlar]", tilt: 4 },
+  { alt: "Atölyede çalışırken", caption: "[çamur, fırın, kahve]", tilt: -5 },
 ];
 const NOTE_STICKERS: ComponentType<{
   size?: number;
@@ -103,6 +113,11 @@ export function About({ notes }: { notes: SiteContent["aboutNotes"] }) {
           <Slot p={piece("minike")}>
             <CatCutout cat="minike" />
           </Slot>
+          {ATELIER.map((c, i) => (
+            <Slot key={c.caption} p={piece(`card${i}`)}>
+              <Postcard {...c} slot={[s4, s3][i]} />
+            </Slot>
+          ))}
           {notes.slice(0, 3).map((n, i) => (
             <Slot key={n.who} p={piece(`note${i}`)}>
               <NoteCard
