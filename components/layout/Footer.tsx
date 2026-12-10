@@ -37,7 +37,8 @@ export function Footer() {
               key={s.label}
               href={s.href}
               className={link}
-              {...(s.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <SocialIcon name={s.label} mono className="mr-2 size-[1.15rem]" />
               {s.label}

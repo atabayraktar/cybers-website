@@ -11,9 +11,11 @@ import { useAccount } from "@/lib/store/account";
 import { useAuth } from "@/lib/store/auth";
 import { useAuthUi } from "@/lib/store/authUi";
 import { useHydrated } from "@/lib/store/catalog";
+import { useIyzicoResult } from "./useIyzicoResult";
 
-export function Thanks({ orderId }: { orderId?: string }) {
+export function Thanks({ orderId, paymentToken }: { orderId?: string; paymentToken?: string }) {
   const hydrated = useHydrated();
+  const payment = useIyzicoResult(orderId ? undefined : paymentToken);
   const order = useAccount((s) => s.orders.find((o) => o.id === orderId));
   const user = useAuth((s) => s.user);
   return (
@@ -32,10 +34,19 @@ export function Thanks({ orderId }: { orderId?: string }) {
       </div>
       <Glitch>
         <h1 className="font-display text-[clamp(2.5rem,9vw,8rem)] leading-none">
-          <ScrambleText text="teşekkürler!" />
+          <ScrambleText text={payment.status === "failed" ? "olmadı :(" : "teşekkürler!"} />
         </h1>
       </Glitch>
-      {!hydrated ? null : order ? (
+      {payment.status === "checking" ? (
+        <p className="font-mono text-sm">ödeme doğrulanıyor…</p>
+      ) : payment.status === "failed" ? (
+        <div className="flex flex-col items-start gap-4 font-mono text-sm">
+          <p role="alert" className="text-[#d92d20]">
+            ödeme tamamlanmadı: {payment.message} sepetin duruyor, tekrar deneyebilirsin.
+          </p>
+          <Button label="ödemeye dön" href="/odeme" pastel={2} />
+        </div>
+      ) : !hydrated ? null : order ? (
         <div className="flex max-w-prose flex-col gap-3 font-mono text-sm">
           <p>
             sipariş numaran: <strong>{order.number}</strong>

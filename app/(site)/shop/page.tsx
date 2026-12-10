@@ -9,7 +9,7 @@ import { ScrambleText } from "@/components/ui/ScrambleText";
 import { api } from "@/lib/api";
 
 export const metadata: Metadata = {
-  title: "Shop",
+  title: "shop",
   description: "Elde şekillendirilmiş, tek parça seramik bardaklar, kaseler ve slug'lar.",
   alternates: { canonical: "/shop" },
   openGraph: { images: ["/opengraph-image"], url: "/shop" },

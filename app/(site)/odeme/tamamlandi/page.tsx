@@ -1,7 +1,7 @@
 import { Thanks } from "@/components/checkout/Thanks";
 
 export const metadata = {
-  title: "Teşekkürler",
+  title: "teşekkürler",
   robots: { index: false },
   alternates: { canonical: "/odeme/tamamlandi" },
   openGraph: { images: ["/opengraph-image"], url: "/odeme/tamamlandi" },
@@ -10,8 +10,8 @@ export const metadata = {
 export default async function Page({
   searchParams,
 }: {
-  searchParams: Promise<{ siparis?: string }>;
+  searchParams: Promise<{ siparis?: string; odeme?: string }>;
 }) {
-  const { siparis } = await searchParams;
-  return <Thanks orderId={siparis} />;
+  const { siparis, odeme } = await searchParams;
+  return <Thanks orderId={siparis} paymentToken={odeme} />;
 }

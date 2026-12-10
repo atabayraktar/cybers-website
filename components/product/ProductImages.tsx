@@ -3,7 +3,7 @@ import Image from "next/image";
 import { useSyncExternalStore, ViewTransition } from "react";
 import type { Product } from "@/lib/api/types";
 import { DETAIL_SIZES } from "@/lib/product/detailImage";
-import { pickSlot, productSlot } from "@/lib/theme/slots";
+import { productSlot } from "@/lib/theme/slots";
 
 const LG = "(min-width: 64rem)";
 /** Desktop column and mobile swiper are both mounted; only the visible one may own the shared morph name. */
@@ -33,9 +33,8 @@ function Frame({
   const img = product.images[i];
   const frame = (
     <div
-      style={{
-        background: `var(--c-${i === 0 ? productSlot(product.id) : pickSlot(productSlot(product.id) + i * 3, [productSlot(product.id), 2])})`,
-      }}
+      // every photo sits on the product's colour (shuffled per visit, same as its card)
+      style={{ background: `var(--c-${productSlot(product.id)})` }}
       className={`relative aspect-[4/5] ${product.stock === 0 ? "opacity-50 grayscale" : ""}`}
     >
       <Image

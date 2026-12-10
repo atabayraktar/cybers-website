@@ -1,98 +1,93 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
-import { Field } from "@/components/ui/Field";
-import type { SavedCard } from "@/lib/api/types";
-import { toRetained, validateCard, type CardErrors, type CardInput } from "@/lib/checkout/card";
-import { useAccount } from "@/lib/store/account";
-import { useAuth } from "@/lib/store/auth";
+import type { DeliveryMethod } from "@/lib/cart/calc";
+import { savePending } from "@/lib/checkout/pending";
+import type { AddressInput } from "@/lib/checkout/validate";
 
-export type Retained = Omit<SavedCard, "id">;
-const blank: CardInput = { number: "", holder: "", expiry: "", cvc: "" };
+type Init =
+  | { mode: "loading" }
+  | { mode: "iyzico"; content: string }
+  | { mode: "demo" }
+  | { mode: "error"; message: string };
 
-/** Raw card fields live in local state only; just brand + last4 go up (G13). Mock: nothing is charged. */
-export function PaymentStep({ onDone }: { onDone: (c: Retained) => void }) {
-  const user = useAuth((s) => s.user);
-  const cards = useAccount((s) => s.cards);
-  const [pick, setPick] = useState<string>(cards[0]?.id ?? "new");
-  const [v, setV] = useState(blank);
-  const [errors, setErrors] = useState<CardErrors>({});
-  const set = (k: keyof CardInput) => (e: React.ChangeEvent<HTMLInputElement>) =>
-    setV({ ...v, [k]: e.target.value });
-  const saved = user ? cards.find((c) => c.id === pick) : undefined;
+/**
+ * Payment is iyzico's own Checkout Form (their fields, their 3-D Secure); we never see the card.
+ * The server starts the form, we mount iyzico's script into #iyzipay-checkout-form, and iyzico
+ * redirects to /api/odeme/iyzico/callback when the shopper is done.
+ * Without iyzico keys the step runs in demo mode so the flow stays testable.
+ */
+export function PaymentStep({
+  ids,
+  address,
+  method,
+  onDemoPay,
+}: {
+  ids: string[];
+  address: AddressInput;
+  method: DeliveryMethod;
+  onDemoPay: () => void;
+}) {
+  const [init, setInit] = useState<Init>({ mode: "loading" });
+  const host = useRef<HTMLDivElement>(null);
 
-  function submit(e: React.FormEvent) {
-    e.preventDefault();
-    if (saved) return onDone({ brand: saved.brand, last4: saved.last4, holder: saved.holder });
-    const er = validateCard(v);
-    setErrors(er);
-    if (Object.keys(er).length) return;
-    onDone(toRetained(v));
-    setV(blank);
-  }
-  return (
-    <form noValidate onSubmit={submit} className="flex flex-col gap-4">
-      {user && cards.length > 0 && (
-        <fieldset className="flex flex-col gap-2">
-          <legend className="mb-1 font-mono text-xs">kayıtlı kartların</legend>
-          {[
-            ...cards.map((c) => ({ id: c.id, text: `${c.brand} •••• ${c.last4}` })),
-            { id: "new", text: "yeni kart" },
-          ].map((o) => (
-            <label
-              key={o.id}
-              className="flex min-h-11 items-center gap-3 rounded-(--r) border-2 border-ink px-3 font-mono text-sm"
-            >
-              <input
-                type="radio"
-                name="card"
-                checked={pick === o.id}
-                onChange={() => setPick(o.id)}
-                className="size-4 accent-black"
-              />
-              {o.text}
-            </label>
-          ))}
-        </fieldset>
-      )}
-      {!saved && (
-        <div className="grid gap-4 sm:grid-cols-2">
-          <Field
-            label="kart numarası"
-            inputMode="numeric"
-            autoComplete="cc-number"
-            value={v.number}
-            onChange={set("number")}
-            error={errors.number}
-          />
-          <Field
-            label="kart üzerindeki ad"
-            autoComplete="cc-name"
-            value={v.holder}
-            onChange={set("holder")}
-            error={errors.holder}
-          />
-          <Field
-            label="son kullanma (AA/YY)"
-            autoComplete="cc-exp"
-            value={v.expiry}
-            onChange={set("expiry")}
-            error={errors.expiry}
-          />
-          <Field
-            label="cvc"
-            inputMode="numeric"
-            autoComplete="cc-csc"
-            value={v.cvc}
-            onChange={set("cvc")}
-            error={errors.cvc}
-          />
-        </div>
-      )}
-      <p className="font-mono text-xs">
-        Demo ödeme: gerçek tahsilat yapılmaz, sadece kart markası ve son 4 hane tutulur.
+  useEffect(() => {
+    const ctrl = new AbortController();
+    const basketId = `B${Date.now().toString(36)}`;
+    savePending({ basketId, ids, address, method });
+    fetch("/api/odeme/iyzico", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ids, address, method, basketId }),
+      signal: ctrl.signal,
+    })
+      .then((r) => r.json() as Promise<Init>)
+      .then(setInit)
+      .catch((e) => {
+        if (!ctrl.signal.aborted)
+          setInit({ mode: "error", message: e instanceof Error ? e.message : "Bağlantı hatası." });
+      });
+    return () => ctrl.abort();
+  }, [ids, address, method]);
+
+  useEffect(() => {
+    if (init.mode !== "iyzico" || !host.current) return;
+    // iyzico's snippet only boots once per page (`if (typeof iyziInit == 'undefined')`); reset it
+    const w = window as unknown as Record<string, unknown>;
+    w.iyziInit = undefined;
+    w.iyziUcsInit = undefined;
+    const tpl = document.createElement("template");
+    tpl.innerHTML = init.content;
+    const added: HTMLScriptElement[] = [];
+    tpl.content.querySelectorAll("script").forEach((old) => {
+      // scripts set through innerHTML never run; recreate them so the browser executes them
+      const s = document.createElement("script");
+      if (old.src) s.src = old.src;
+      s.text = old.text;
+      document.body.appendChild(s);
+      added.push(s);
+    });
+    return () => added.forEach((s) => s.remove());
+  }, [init]);
+
+  if (init.mode === "loading")
+    return <p className="font-mono text-sm">ödeme formu açılıyor…</p>;
+  if (init.mode === "error")
+    return (
+      <p role="alert" className="font-mono text-sm text-[#d92d20]">
+        {init.message}
       </p>
-      <Button type="submit" label="devam et" pastel={3} className="self-start" />
-    </form>
-  );
+    );
+  if (init.mode === "demo")
+    return (
+      <div className="flex flex-col gap-4 rounded-(--r) border-2 border-dashed border-ink p-5 font-mono text-sm">
+        <p>
+          Kart bilgileri iyzico&apos;nun güvenli ödeme formunda girilir. iyzico anahtarları
+          eklendiğinde form tam burada açılır.
+        </p>
+        <p className="text-xs">Demo mod: gerçek tahsilat yapılmaz.</p>
+        <Button type="button" label="demo ödemeyi tamamla" pastel={3} className="self-start" onClick={onDemoPay} />
+      </div>
+    );
+  return <div ref={host} id="iyzipay-checkout-form" className="responsive min-h-96" />;
 }

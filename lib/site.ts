@@ -4,8 +4,8 @@ export const NAV = [
   { label: "ana sayfa", href: "/", section: "hero" },
   { label: "shop", href: "/shop", section: null },
   { label: "hakkımızda", href: "/#hakkimizda", section: "hakkimizda" },
-  { label: "etkinlikler", href: "/#etkinlikler", section: "etkinlikler" },
   { label: "iletişim", href: "/#iletisim", section: "iletisim" },
+  { label: "etkinlikler", href: "/#etkinlikler", section: "etkinlikler" },
 ] as const;
 
 export const SOCIALS = [

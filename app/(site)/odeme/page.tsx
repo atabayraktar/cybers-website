@@ -5,7 +5,7 @@ import { Checkout } from "@/components/checkout/Checkout";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 
 export const metadata = {
-  title: "Ödeme",
+  title: "ödeme",
   robots: { index: false },
   alternates: { canonical: "/odeme" },
   openGraph: { images: ["/opengraph-image"], url: "/odeme" },

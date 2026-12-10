@@ -6,7 +6,7 @@ import { CartView } from "@/components/cart/CartView";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 
 export const metadata: Metadata = {
-  title: "Sepet",
+  title: "sepet",
   robots: { index: false },
   alternates: { canonical: "/sepet" },
   openGraph: { images: ["/opengraph-image"], url: "/sepet" },

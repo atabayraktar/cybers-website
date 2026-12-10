@@ -3,20 +3,17 @@ import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { useAuthUi } from "@/lib/store/authUi";
 import type { AddressInput } from "@/lib/checkout/validate";
-import type { Retained } from "./PaymentStep";
 
 const link = "underline underline-offset-4";
 
 export function FinalStep({
   address,
-  card,
   method,
-  onPlace,
+  onNext,
 }: {
   address: AddressInput;
-  card: Retained;
   method: string;
-  onPlace: () => void;
+  onNext: () => void;
 }) {
   const [ok, setOk] = useState(false);
   const openLegal = useAuthUi((s) => s.openLegal);
@@ -26,7 +23,7 @@ export function FinalStep({
         <strong>{address.fullName}</strong>, {address.line}, {address.district} / {address.city}{" "}
         {address.postalCode}
         <br />
-        {method} · {card.brand} •••• {card.last4}
+        {method}
       </p>
       <label className="flex items-start gap-3">
         <input
@@ -56,11 +53,11 @@ export function FinalStep({
       </label>
       <Button
         type="button"
-        label="Siparişi tamamla"
+        label="ödemeye geç"
         pastel={3}
         disabled={!ok}
         className="self-start"
-        onClick={onPlace}
+        onClick={onNext}
       />
     </div>
   );

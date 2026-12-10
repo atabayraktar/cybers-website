@@ -34,5 +34,6 @@ export const content: SiteContent = {
   aboutNotes: [
     { who: "Ata", text: "[not metni]" },
     { who: "Ekin", text: "[not metni]" },
+    { who: "Ata & Ekin", text: "[ortak not metni]" },
   ],
 };

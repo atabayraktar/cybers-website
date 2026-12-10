@@ -7,6 +7,7 @@ import { PixelHeart } from "@/components/stickers/PixelHeart";
 import { Scatter } from "@/components/stickers/Scatter";
 import { AddToCart } from "@/components/product/AddToCart";
 import { BottomBar } from "@/components/product/BottomBar";
+import { StockNote } from "@/components/product/StockNote";
 import { DesktopImages, MobileGallery } from "@/components/product/ProductImages";
 import { FavoriteButton } from "@/components/shop/FavoriteButton";
 import { ScrambleText } from "@/components/ui/ScrambleText";
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!p) return {};
   const url = `/shop/${p.slug}`;
   return {
-    title: p.name,
+    title: p.name.toLocaleLowerCase("tr"),
     description: `${p.name}: ${p.description}`,
     alternates: { canonical: url },
     openGraph: { images: ["/opengraph-image"], url },
@@ -91,17 +92,22 @@ export default async function Page({ params }: Params) {
           <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] leading-none">
             <ScrambleText text={p.name} />
           </h1>
-          <p className="max-w-prose font-mono text-sm">{p.description}</p>
           <p className="font-mono text-sm">
             <ScrambleText text={p.sizeText} trigger="inView" />
           </p>
+          <p className="max-w-prose font-mono text-sm">{p.description}</p>
         </section>
         <DesktopImages product={p} />
         <section className="flex flex-col gap-4 lg:sticky lg:top-(--infobar-h) lg:h-[calc(100dvh-var(--infobar-h))] lg:justify-center">
-          <p className="font-mono text-2xl">
-            <ScrambleText text={p.stock === 0 ? "tükendi" : formatTL(p.price)} trigger="inView" />
-          </p>
-          <p className="font-mono text-xs">KDV dahil</p>
+          <div className="flex items-end justify-between gap-4">
+            <div>
+              <p className="font-mono text-2xl">
+                <ScrambleText text={p.stock === 0 ? "tükendi" : formatTL(p.price)} trigger="inView" />
+              </p>
+              <p className="font-mono text-xs">KDV dahil</p>
+            </div>
+            <StockNote stock={p.stock} />
+          </div>
           <div className="flex items-center gap-2">
             <div className="hidden flex-1 lg:block">
               <AddToCart product={p} />

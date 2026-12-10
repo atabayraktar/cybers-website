@@ -20,7 +20,12 @@ const TILTS = [-6, 4, -3, 6];
 const SPOTS: Spot[] = [
   { s: Star, at: "right-[6%] top-24", size: 120, angle: 3 },
   { s: PixelHeart, at: "right-[4%] bottom-[8%]", size: 80, angle: 6, desktop: true },
-  { s: CrumpledCup, at: "left-[3%] bottom-[3%] lg:left-[calc(var(--lane)+2%)]", size: 92, angle: 14 },
+  {
+    s: CrumpledCup,
+    at: "left-[3%] bottom-[3%] lg:left-[calc(var(--lane)+2%)]",
+    size: 92,
+    angle: 14,
+  },
   { s: Smiley, at: "left-[46%] top-[10%]", size: 64, angle: 5, desktop: true },
 ];
 
@@ -42,7 +47,8 @@ export function Contact() {
           <li key={s.label} className={i % 2 ? "sm:mt-12" : ""}>
             <a
               href={s.href}
-              {...(s.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              target="_blank"
+              rel="noopener noreferrer"
               style={{
                 background: `var(--c-${slots[i]})`,
                 color: `var(--c-${slots[i]}-on)`,
