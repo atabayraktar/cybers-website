@@ -16,8 +16,21 @@ const ataLight = {
   "--ata-shadow": "0 0 6px rgb(157 78 221 / .55), 0 0 16px rgb(157 78 221 / .35)",
 } as React.CSSProperties;
 
+/** Hover colours, one per link: vivid, and at least 4.5:1 on the footer's light ground. */
+const HOVER = [
+  "#D6006C",
+  "#7B2CBF",
+  "#D61F1F",
+  "#0001FC",
+  "#00795C",
+  "#B93C00",
+  "#0070A3",
+  "#A300B3",
+] as const;
+const hoverVar = (i: number) => ({ "--h": HOVER[i % HOVER.length] }) as React.CSSProperties;
+
 const link =
-  "inline-flex min-h-11 items-center underline-offset-4 transition-opacity hover:opacity-60";
+  "inline-flex items-center transition-colors duration-150 hover:text-(--h) focus-visible:text-(--h) active:text-(--h)";
 
 export function Footer() {
   return (
@@ -41,12 +54,13 @@ export function Footer() {
           aria-label="Sosyal medya"
           className="flex justify-end gap-x-1 font-mono text-sm md:flex-wrap md:gap-x-6 md:self-end"
         >
-          {SOCIALS.map((s) => (
+          {SOCIALS.map((s, i) => (
             <a
               key={s.label}
               href={s.href}
+              style={hoverVar(i)}
               aria-label={s.label}
-              className={`${link} max-md:min-w-10 max-md:justify-center`}
+              className={`${link} min-h-11 max-md:min-w-10 max-md:justify-center`}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -71,11 +85,12 @@ export function Footer() {
           aria-label="Yasal"
           className="col-span-2 grid grid-cols-2 gap-x-6 gap-y-1 self-center text-center font-mono text-xs md:col-span-1 md:gap-x-8 md:text-right"
         >
-          {LEGAL.map((l) => (
+          {LEGAL.map((l, i) => (
             <Link
               key={l.href}
               href={l.href}
-              className="inline-flex min-h-8 items-center justify-center underline-offset-4 transition-opacity hover:opacity-60 md:justify-end"
+              style={hoverVar(SOCIALS.length + i)}
+              className={`${link} min-h-8 justify-center md:justify-end`}
             >
               {l.label}
             </Link>

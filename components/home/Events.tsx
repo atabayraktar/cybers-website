@@ -19,6 +19,8 @@ export function Events({ events }: { events: EventItem[] }) {
     step: 5,
     avoid: [SLOT.events, SLOT.contact, SLOT.footer, CREAM_SLOT],
   });
+  /* Fixed column count on desktop, so we know which boxes start a row. */
+  const cols = Math.min(list.length, 4);
   return (
     <section
       id="etkinlikler"
@@ -53,7 +55,10 @@ export function Events({ events }: { events: EventItem[] }) {
           </p>
         </div>
       ) : (
-        <ul className="relative z-10 grid border-t-2 border-ink cols:grid-cols-[repeat(auto-fit,minmax(17rem,1fr))] lg:pl-(--lane)">
+        <ul
+          style={{ "--cols": cols } as React.CSSProperties}
+          className="relative z-10 grid border-t-2 border-ink cols:grid-cols-[repeat(auto-fit,minmax(17rem,1fr))] lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))] lg:pl-(--lane)"
+        >
           {list.map((e, i) => (
             <EventBox
               key={e.id}
@@ -61,6 +66,7 @@ export function Events({ events }: { events: EventItem[] }) {
               index={i}
               slot={slots[i]}
               near={[slots[i - 1], slots[i + 1]].filter((n) => n !== undefined)}
+              rowStart={i % cols === 0}
               past={isPast(e)}
             />
           ))}

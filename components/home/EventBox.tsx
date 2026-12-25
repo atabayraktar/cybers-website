@@ -39,6 +39,7 @@ export function EventBox({
   index,
   slot,
   near,
+  rowStart,
   past,
 }: {
   event: EventItem;
@@ -46,6 +47,8 @@ export function EventBox({
   slot: number;
   /** Neighbour box colours: the hover colour must not match them either. */
   near: number[];
+  /** First box of a desktop row: its colour runs under the side nav to the screen edge. */
+  rowStart: boolean;
   past: boolean;
 }) {
   const v = VARIANTS[index % VARIANTS.length];
@@ -81,7 +84,7 @@ export function EventBox({
         } as React.CSSProperties
       }
       /* past events: no hover at all (no `group`, so the inner group-hover motion stays off too), just faded */
-      className={`relative min-w-0 overflow-hidden border-b-2 border-ink bg-(--bg) px-(--gutter) py-6 text-(--fg) cols:border-l-2 cols:p-8 cols:max-lg:first:border-l-0 ${past ? "opacity-50 grayscale" : "group transition-[background-color,color] duration-300 hover:bg-(--bg-h) hover:text-(--fg-h)"}`}
+      className={`relative min-w-0 overflow-hidden border-b-2 border-ink bg-(--bg) px-(--gutter) py-6 text-(--fg) cols:border-l-2 cols:p-8 cols:max-lg:first:border-l-0 ${rowStart ? "lg:-ml-(--lane) lg:border-l-0! lg:pl-[calc(var(--lane)+2rem)]!" : ""} ${past ? "opacity-50 grayscale" : "group transition-[background-color,color] duration-300 hover:bg-(--bg-h) hover:text-(--fg-h)"}`}
     >
       {past && (
         <span className="absolute left-3 top-4 z-20 cols:left-auto cols:right-4 rotate-6 bg-ink px-2.5 py-1.5 font-mono text-xs text-white">
