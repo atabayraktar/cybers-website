@@ -1,10 +1,12 @@
 "use client";
 import Image from "next/image";
-import { useSyncExternalStore, ViewTransition } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, ViewTransition } from "react";
+import { FavoriteButton } from "@/components/shop/FavoriteButton";
 import type { Product } from "@/lib/api/types";
-import { pickSlot, productSlot } from "@/lib/theme/slots";
+import { DETAIL_SIZES } from "@/lib/product/detailImage";
+import { productSlot } from "@/lib/theme/slots";
 
-const LG = "(min-width: 64rem)";
+const LG = "(min-width: 80rem)";
 /** Desktop column and mobile swiper are both mounted; only the visible one may own the shared morph name. */
 function useLg() {
   return useSyncExternalStore(
@@ -32,9 +34,8 @@ function Frame({
   const img = product.images[i];
   const frame = (
     <div
-      style={{
-        background: `var(--c-${i === 0 ? productSlot(product.id) : pickSlot(productSlot(product.id) + i * 3, [productSlot(product.id), 2])})`,
-      }}
+      // every photo sits on the product's colour (shuffled per visit, same as its card)
+      style={{ background: `var(--c-${productSlot(product.id)})` }}
       className={`relative aspect-[4/5] ${product.stock === 0 ? "opacity-50 grayscale" : ""}`}
     >
       <Image
@@ -42,7 +43,7 @@ function Frame({
         alt={img.alt}
         fill
         priority={priority}
-        sizes="(min-width:1024px) 40vw, 100vw"
+        sizes={DETAIL_SIZES}
         className={img.transparent ? "object-contain p-[10%]" : "object-cover"}
       />
     </div>
@@ -67,19 +68,73 @@ export function DesktopImages({ product }: { product: Product }) {
   );
 }
 
-/** Pure CSS swipe gallery. */
+const arrow =
+  "absolute top-1/2 z-10 grid size-11 -translate-y-1/2 place-items-center bg-ink font-mono text-lg leading-none text-white transition-[background-color,color,opacity] duration-200 hover:bg-c2 hover:text-c2-on disabled:pointer-events-none disabled:opacity-0";
+
+/** Below lg: native swipe gallery with arrows and a counter; the heart stays pinned to the corner. */
 export function MobileGallery({ product }: { product: Product }) {
   const lg = useLg();
+  const ref = useRef<HTMLDivElement>(null);
+  const [at, setAt] = useState(0);
+  const count = product.images.length;
+
+  useEffect(() => {
+    const el = ref.current!;
+    const onScroll = () => setAt(Math.round(el.scrollLeft / Math.max(1, el.clientWidth)));
+    el.addEventListener("scroll", onScroll, { passive: true });
+    return () => el.removeEventListener("scroll", onScroll);
+  }, []);
+  const go = (i: number) => {
+    const el = ref.current!;
+    el.scrollTo({ left: i * el.clientWidth, behavior: "smooth" });
+  };
+
   return (
-    <div
-      className="-mx-(--gutter) flex snap-x snap-mandatory overflow-x-auto lg:hidden"
-      aria-label="Ürün görselleri"
-    >
-      {product.images.map((_, i) => (
-        <div key={i} className="w-full shrink-0 snap-center">
-          <Frame product={product} i={i} priority={i === 0} morph={lg === false} />
-        </div>
-      ))}
+    <div className="relative max-sm:-mx-(--gutter) sm:sticky sm:top-20 lg:hidden">
+      <div
+        ref={ref}
+        className="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none]"
+        aria-label="Ürün görselleri"
+      >
+        {product.images.map((_, i) => (
+          <div key={i} className="w-full shrink-0 snap-center snap-always">
+            <Frame product={product} i={i} priority={i === 0} morph={lg === false} />
+          </div>
+        ))}
+      </div>
+      <FavoriteButton
+        id={product.id}
+        name={product.name}
+        className="absolute top-3 right-3 z-10 border-2 border-ink"
+      />
+      {count > 1 && (
+        <>
+          <button
+            type="button"
+            aria-label="Önceki görsel"
+            className={`${arrow} left-3`}
+            disabled={at === 0}
+            onClick={() => go(at - 1)}
+          >
+            ←
+          </button>
+          <button
+            type="button"
+            aria-label="Sonraki görsel"
+            className={`${arrow} right-3`}
+            disabled={at >= count - 1}
+            onClick={() => go(at + 1)}
+          >
+            →
+          </button>
+          <span
+            aria-live="polite"
+            className="absolute bottom-3 left-3 z-10 bg-ink px-2 py-1 font-mono text-xs text-white tabular-nums"
+          >
+            {at + 1} / {count}
+          </span>
+        </>
+      )}
     </div>
   );
 }

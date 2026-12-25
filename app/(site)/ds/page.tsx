@@ -56,7 +56,7 @@ export default function Ds() {
           {PASTELS.map((p, i) => (
             <li
               key={p.name}
-              className="rounded-2xl border-2 border-ink p-3 font-mono text-xs"
+              className="rounded-(--r) border-2 border-ink p-3 font-mono text-xs"
               style={{ background: `var(--c-${i})`, color: `var(--c-${i}-on)` }}
             >
               <b className="font-bold">{p.name}</b>
@@ -94,7 +94,7 @@ export default function Ds() {
             ["var(--c-4)", "var(--c-4-on)"],
             [PAGE_BG, "#111"],
           ].map(([bg, on]) => (
-            <div key={bg} className="rounded-2xl p-6" style={{ background: bg, color: on }}>
+            <div key={bg} className="rounded-(--r) p-6" style={{ background: bg, color: on }}>
               <Logo className="h-auto w-48" />
             </div>
           ))}

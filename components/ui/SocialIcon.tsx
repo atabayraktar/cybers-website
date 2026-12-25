@@ -1,43 +1,64 @@
-import type { SVGProps } from "react";
+import { useId, type SVGProps } from "react";
+import { GMAIL, INSTAGRAM, SHOPIER_S, TIKTOK } from "./brandPaths";
 
-type Name = "Instagram" | "TikTok" | "Mail" | "Shopier";
+export type SocialName = "Instagram" | "TikTok" | "Mail" | "Shopier";
 
-const p = {
-  fill: "none",
-  stroke: "currentColor",
-  strokeWidth: 2.4,
-  strokeLinecap: "round",
-  strokeLinejoin: "round",
-} as const;
+/** Shopier's tile with the S cut out, so the mono version still reads as the real mark. */
+const SHOPIER_TILE = "M5 0h14a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5z";
 
-/** Own simple glyphs (not brand files). Drawn on a 32 grid, colored by currentColor. */
-export function SocialIcon({ name, ...props }: { name: Name } & SVGProps<SVGSVGElement>) {
+/**
+ * Real brand marks on a 24 grid.
+ * `mono`: one flat shape in currentColor (footer). Default: the brand's own colours (contact stickers).
+ */
+export function SocialIcon({
+  name,
+  mono = false,
+  ...props
+}: { name: SocialName; mono?: boolean } & SVGProps<SVGSVGElement>) {
+  const id = useId();
   return (
-    <svg viewBox="0 0 32 32" aria-hidden {...props}>
-      {name === "Instagram" && (
+    <svg viewBox="0 0 24 24" aria-hidden {...props}>
+      {mono ? (
+        name === "Shopier" ? (
+          <path fill="currentColor" fillRule="evenodd" d={`${SHOPIER_TILE}${SHOPIER_S}`} />
+        ) : (
+          <path fill="currentColor" d={{ Instagram: INSTAGRAM, TikTok: TIKTOK, Mail: GMAIL }[name]} />
+        )
+      ) : (
         <>
-          <rect x="5" y="5" width="22" height="22" rx="7" {...p} />
-          <circle cx="16" cy="16" r="5.2" {...p} />
-          <circle cx="22.2" cy="9.8" r="1.4" fill="currentColor" />
-        </>
-      )}
-      {name === "TikTok" && (
-        <>
-          <path d="M17 6v14.5a4.5 4.5 0 1 1-4.5-4.5" {...p} />
-          <path d="M17 6c.4 3.4 2.6 5.4 6 5.7" {...p} />
-        </>
-      )}
-      {name === "Mail" && (
-        <>
-          <rect x="4.5" y="8" width="23" height="16" rx="3" {...p} />
-          <path d="M5.5 10.5L16 18l10.5-7.5" {...p} />
-        </>
-      )}
-      {name === "Shopier" && (
-        <>
-          <path d="M6.5 11h19l-1.5 14.5h-16z" {...p} />
-          <path d="M11 11V9.5a5 5 0 0 1 10 0V11" {...p} />
-          <path d="M12.5 16.5q3.5 3.5 7 0" {...p} />
+          {name === "Instagram" && (
+            <>
+              <defs>
+                <radialGradient id={id} cx="0.3" cy="1.07" r="1.3">
+                  <stop offset="0" stopColor="#fdf497" />
+                  <stop offset="0.1" stopColor="#fdf497" />
+                  <stop offset="0.5" stopColor="#fd5949" />
+                  <stop offset="0.68" stopColor="#d6249f" />
+                  <stop offset="1" stopColor="#285aeb" />
+                </radialGradient>
+              </defs>
+              <path fill={`url(#${id})`} d={INSTAGRAM} />
+            </>
+          )}
+          {name === "TikTok" && (
+            <>
+              <path fill="#25f4ee" d={TIKTOK} transform="translate(-0.7 -0.5)" />
+              <path fill="#fe2c55" d={TIKTOK} transform="translate(0.7 0.5)" />
+              <path fill="#000" d={TIKTOK} />
+            </>
+          )}
+          {name === "Mail" && (
+            <>
+              <path fill="#fff" d="M2 6.5 12 13l10-6.5V21H2z" />
+              <path fill="#ea4335" d={GMAIL} />
+            </>
+          )}
+          {name === "Shopier" && (
+            <>
+              <path fill="#6700ff" d={SHOPIER_TILE} />
+              <path fill="#fff" d={SHOPIER_S} />
+            </>
+          )}
         </>
       )}
     </svg>

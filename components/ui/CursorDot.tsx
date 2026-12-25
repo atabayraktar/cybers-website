@@ -4,7 +4,11 @@ import { useEffect, useRef } from "react";
 const INTERACTIVE = "a,button,[role=button],summary,label,select,[data-cursor=hover]";
 const TEXT = "input,textarea,[contenteditable=true]";
 
-/** Negative dot cursor: white + mix-blend-difference. Off on touch and reduced motion. */
+/**
+ * Negative dot cursor: white + mix-blend-difference. Off on touch and reduced motion.
+ * A modal <dialog> sits in the browser top layer above any z-index, so the dot is a manual popover
+ * (also top layer) and is re-shown after each modal opens to stay the topmost layer.
+ */
 export function CursorDot() {
   const ref = useRef<HTMLDivElement>(null);
 
@@ -22,12 +26,24 @@ export function CursorDot() {
       ty = y,
       scale = 1,
       raf = 0;
+    el.showPopover();
+    let above: Element | null = null;
+    const lift = () => {
+      const modal = document.querySelector("dialog:modal");
+      if (modal === above) return;
+      above = modal;
+      if (modal) {
+        el.hidePopover();
+        el.showPopover();
+      }
+    };
     const show = (v: boolean) => {
       el.style.opacity = v ? "1" : "0";
     };
     const move = (e: PointerEvent) => {
       tx = e.clientX;
       ty = e.clientY;
+      lift();
       const t = e.target as Element | null;
       if (t?.closest(TEXT)) return show(false);
       show(true);
@@ -57,6 +73,7 @@ export function CursorDot() {
       removeEventListener("pointerup", up);
       root.removeEventListener("mouseleave", leave);
       root.classList.remove("cursor-dot-on");
+      if (el.matches(":popover-open")) el.hidePopover();
     };
   }, []);
 
@@ -64,7 +81,8 @@ export function CursorDot() {
     <div
       ref={ref}
       aria-hidden
-      className="pointer-events-none fixed left-0 top-0 z-[2147483647] size-4 rounded-full bg-white opacity-0 mix-blend-difference transition-opacity duration-200"
+      popover="manual"
+      className="pointer-events-none fixed inset-auto left-0 top-0 z-[2147483647] m-0 size-4 overflow-visible border-0 p-0 rounded-full bg-white opacity-0 mix-blend-difference transition-opacity duration-200"
     />
   );
 }

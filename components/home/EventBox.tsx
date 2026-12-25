@@ -2,7 +2,7 @@ import Image from "next/image";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { Button } from "@/components/ui/Button";
 import type { EventItem } from "@/lib/api/types";
-import { pickSlot } from "@/lib/theme/slots";
+import { CREAM_SLOT as CREAM, hoverSlot, pickSlot } from "@/lib/theme/slots";
 
 /** Stand-ins for events saved without a photo. */
 const FALLBACK = [
@@ -15,37 +15,42 @@ const FALLBACK = [
 ].map((n) => `/placeholders/trail/${n}.jpg`);
 
 type Variant = {
-  /** Image mask + placement. */
+  /** Image corner shape, every size. */
+  shape: string;
+  /** Image size + placement in the column layout (`cols`). */
   mask: string;
-  /** Title overlaps the image instead of sitting under it. */
+  /** Title overlaps the image instead of sitting under it (column layout). */
   overlap?: boolean;
-  /** Date as a vertical mono strip along the left edge. */
-  strip?: boolean;
 };
 const VARIANTS: Variant[] = [
-  { mask: "ml-auto aspect-square w-[min(62%,15rem)] rounded-full" },
-  { mask: "mr-auto aspect-[4/3] w-[78%] rotate-[4deg] rounded-(--r)", overlap: true },
-  { mask: "ml-auto h-60 w-40 rounded-[50%]", strip: true },
-  { mask: "mr-auto aspect-square w-[min(70%,16rem)] rounded-[62%_38%_55%_45%/48%_58%_42%_52%]" },
-  { mask: "ml-auto aspect-[5/4] w-[86%] -rotate-[3deg] rounded-(--r)", overlap: true, strip: true },
-  { mask: "mx-auto h-56 w-[70%] rounded-[50%]", overlap: true },
+  { shape: "rounded-full", mask: "cols:ml-auto cols:w-[min(62%,15rem)]" },
+  { shape: "rotate-[4deg]", mask: "cols:mr-auto cols:aspect-[4/3] cols:w-[78%]", overlap: true },
+  { shape: "rounded-[50%]", mask: "cols:ml-auto cols:aspect-[2/3] cols:w-40" },
+  {
+    shape: "rounded-[62%_38%_55%_45%/48%_58%_42%_52%]",
+    mask: "cols:mr-auto cols:w-[min(70%,16rem)]",
+  },
+  { shape: "-rotate-[3deg]", mask: "cols:ml-auto cols:aspect-[5/4] cols:w-[86%]", overlap: true },
+  { shape: "rounded-[50%]", mask: "cols:mx-auto cols:aspect-[5/4] cols:w-[70%]", overlap: true },
 ];
 
 export function EventBox({
   event: e,
   index,
   slot,
+  near,
   past,
-  first,
 }: {
   event: EventItem;
   index: number;
   slot: number;
+  /** Neighbour box colours: the hover colour must not match them either. */
+  near: number[];
   past: boolean;
-  first: boolean;
 }) {
   const v = VARIANTS[index % VARIANTS.length];
-  const hl = pickSlot(slot + 3 + (index % 4), [slot, 4]);
+  const hover = hoverSlot(slot, [CREAM, ...near]);
+  const hl = pickSlot(slot + 3 + (index % 4), [slot, hover, CREAM]);
   const date = new Date(`${e.date}T00:00:00`).toLocaleDateString("tr-TR", {
     day: "numeric",
     month: "long",
@@ -54,7 +59,7 @@ export function EventBox({
   const title = (
     <h3
       style={{ rotate: `${index % 2 ? 1.5 : -1.5}deg` }}
-      className={`relative z-10 font-display text-3xl leading-[1.25] ${v.overlap ? "-mt-8 mb-1" : "mt-5"}`}
+      className={`relative z-10 font-display text-xl leading-[1.25] sm:text-3xl land:text-2xl transition-transform duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:translate-x-2 ${v.overlap ? "cols:-mt-8 cols:mb-1" : "cols:mt-5"}`}
     >
       <span
         style={{ background: `var(--c-${hl})`, color: `var(--c-${hl}-on)` }}
@@ -65,50 +70,56 @@ export function EventBox({
     </h3>
   );
   return (
+    // section ground stays cream; each box carries its own colour and swaps to another on hover
     <li
-      style={{ background: `var(--c-${slot})`, color: `var(--c-${slot}-on)` }}
-      className={`relative flex min-w-0 flex-1 overflow-hidden p-8 lg:min-w-[20rem] ${first ? "lg:pl-[calc(var(--lane)+2rem)]" : ""} ${past ? "opacity-60 grayscale" : ""}`}
+      style={
+        {
+          "--bg": `var(--c-${slot})`,
+          "--fg": `var(--c-${slot}-on)`,
+          "--bg-h": `var(--c-${hover})`,
+          "--fg-h": `var(--c-${hover}-on)`,
+        } as React.CSSProperties
+      }
+      /* past events: no hover at all (no `group`, so the inner group-hover motion stays off too), just faded */
+      className={`relative min-w-0 overflow-hidden border-b-2 border-ink bg-(--bg) px-(--gutter) py-6 text-(--fg) cols:border-l-2 cols:p-8 cols:max-lg:first:border-l-0 ${past ? "opacity-50 grayscale" : "group transition-[background-color,color] duration-300 hover:bg-(--bg-h) hover:text-(--fg-h)"}`}
     >
       {past && (
-        <span className="absolute right-4 top-4 z-20 rotate-6 rounded-full border-2 border-current bg-white px-3 py-1 font-mono text-xs text-black">
+        <span className="absolute left-3 top-4 z-20 cols:left-auto cols:right-4 rotate-6 bg-ink px-2.5 py-1.5 font-mono text-xs text-white">
           <ScrambleText text="geçti" trigger="inView" />
         </span>
       )}
-      {v.strip && (
-        <p
-          aria-hidden
-          className="mr-5 shrink-0 self-stretch border-r-2 border-current pr-3 font-mono text-xs font-bold uppercase tracking-[0.2em] [writing-mode:vertical-rl]"
-        >
-          <ScrambleText text={when} trigger="inView" />
-        </p>
-      )}
-      <div className="flex min-h-80 min-w-0 flex-1 flex-col font-mono text-sm">
+      {/* rows: photo left, text right; `cols`: photo on top */}
+      <div className="grid h-full grid-cols-[32%_minmax(0,1fr)] items-center gap-x-5 font-mono text-xs sm:grid-cols-[min(26%,13rem)_minmax(0,1fr)] sm:gap-x-10 sm:text-sm cols:flex cols:flex-col cols:items-stretch">
         <div
-          className={`relative overflow-hidden border-4 border-white shadow-[0_6px_0_rgb(0_0_0/0.18)] ${v.mask}`}
+          className={`relative aspect-square w-full overflow-hidden border-4 border-white shadow-[0_6px_0_rgb(0_0_0/0.18)] transition-[translate,scale,box-shadow] duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:-translate-y-2 group-hover:scale-[1.04] group-hover:shadow-[0_12px_0_rgb(0_0_0/0.18)] ${v.shape} ${v.mask}`}
         >
           <Image
             src={e.image ?? FALLBACK[index % FALLBACK.length]}
             alt={e.title}
             fill
             sizes="(min-width:1024px) 22vw, 70vw"
-            className="object-cover"
+            className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
           />
         </div>
-        {title}
-        <p className={`mt-3 font-bold ${v.strip ? "sr-only" : ""}`}>
-          <ScrambleText text={when} trigger="inView" />
-        </p>
-        <p className="mt-1">{e.location}</p>
-        <p className="mt-2 max-w-prose">{e.description}</p>
-        {!past && (
-          <Button
-            label="Katıl"
-            href={e.instagramUrl}
-            variant="ghost"
-            pastel={slot}
-            className="mt-6 self-start"
-          />
-        )}
+        <div className="flex min-w-0 flex-1 flex-col items-start">
+          {title}
+          <p className="mt-3 font-bold">
+            <ScrambleText text={when} trigger="inView" />
+          </p>
+          <div className="transition-transform delay-75 duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:translate-x-1">
+            <p className="mt-1">{e.location}</p>
+            <p className="mt-2 max-w-prose">{e.description}</p>
+          </div>
+          {!past && (
+            <Button
+              label="Katıl"
+              href={e.instagramUrl}
+              variant="soft"
+              pastel={hl}
+              className="mt-4 self-start cols:mt-6"
+            />
+          )}
+        </div>
       </div>
     </li>
   );

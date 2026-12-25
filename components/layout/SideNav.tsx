@@ -32,7 +32,7 @@ export function SideNav() {
     <nav
       aria-label="Ana menü"
       data-side-nav
-      className="flex flex-col items-start gap-1 font-mono text-xs tracking-[0.02em] transition-[gap,font-size] duration-200 max-lg:group-data-[shrunk=true]/hdr:gap-0.5 max-lg:group-data-[shrunk=true]/hdr:text-[10px] max-lg:group-data-[shrunk=true]/hdr:leading-3.5"
+      className="flex flex-col items-start gap-1 sm:max-lg:flex-row font-mono text-xs tracking-[0.02em] transition-[gap,font-size] duration-200 max-lg:group-data-[shrunk=true]/hdr:gap-0.5 max-lg:group-data-[shrunk=true]/hdr:text-[10px] max-lg:group-data-[shrunk=true]/hdr:leading-3.5"
     >
       {NAV.map((item, i) => {
         const slot = (i * 3 + 2) % POOL_SIZE;

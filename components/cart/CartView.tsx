@@ -22,18 +22,18 @@ export function CartView() {
   const fee = shippingFee(sub);
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[1fr_24rem]">
+    <div className="grid gap-8 min-[700px]:grid-cols-[minmax(0,1fr)_minmax(16rem,20rem)] land:gap-4 tall:grid-cols-1 lg:grid-cols-[1fr_24rem]">
       <ul className="flex flex-col gap-3">
         {items.map((p) => (
           <li
             key={p.id}
-            className="flex items-center gap-4 rounded-(--r) border-2 border-ink p-3 font-mono text-sm"
+            className="flex items-center gap-4 rounded-(--r) border-2 border-ink p-3 max-sm:gap-3 land:gap-3 land:p-2 tall:gap-6 tall:p-5 tall:text-lg font-mono text-sm"
           >
             <ViewTransition name={`product-${p.id}`} share="morph" default="none">
               <Link
                 href={`/shop/${p.slug}`}
                 style={{ background: `var(--c-${productSlot(p.id)})` }}
-                className="relative size-20 shrink-0 rounded-(--r)"
+                className="relative size-20 shrink-0 land:size-14 tall:size-36 rounded-(--r)"
               >
                 <Image
                   src={p.images[0].src}
@@ -46,8 +46,10 @@ export function CartView() {
                 />
               </Link>
             </ViewTransition>
-            <span className="min-w-0 flex-1">{p.name}</span>
-            <span>{formatTL(p.price)}</span>
+            <span className="flex min-w-0 flex-1 flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+              <span>{p.name}</span>
+              <span className="whitespace-nowrap max-sm:font-bold">{formatTL(p.price)}</span>
+            </span>
             <button
               type="button"
               aria-label={`${p.name} sepetten çıkar`}
@@ -59,7 +61,7 @@ export function CartView() {
           </li>
         ))}
       </ul>
-      <aside className="flex h-fit flex-col gap-4 rounded-(--r) bg-c4 p-5 font-mono text-sm text-c4-on lg:sticky lg:top-28">
+      <aside className="flex h-fit flex-col gap-4 rounded-(--r) bg-c4 p-5 font-mono text-sm text-c4-on min-[700px]:sticky min-[700px]:top-28 land:gap-2 land:p-3.5 tall:gap-6 tall:p-8 tall:text-lg">
         <ShippingProgress subtotal={sub} />
         <p className="flex justify-between">
           <span>ürünler</span>

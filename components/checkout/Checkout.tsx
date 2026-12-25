@@ -15,24 +15,24 @@ import { DeliveryStep } from "./DeliveryStep";
 import { FinalStep } from "./FinalStep";
 import { InfoStep } from "./InfoStep";
 import { OrderSummary } from "./OrderSummary";
-import type { Retained } from "./PaymentStep";
 import { PaymentStep } from "./PaymentStep";
 import { Step } from "./Stepper";
 
-const STEPS = ["info", "delivery", "payment", "final"] as const;
+/** Review and agreement come before payment: iyzico's form is the last step and ends the checkout. */
+const STEPS = ["info", "delivery", "final", "payment"] as const;
 type StepId = (typeof STEPS)[number];
 
 export function Checkout() {
   const router = useRouter();
   const hydrated = useHydrated();
   const products = useCartProducts();
-  const cartCount = useCart((s) => s.ids.length);
+  const ids = useCart((s) => s.ids);
+  const cartCount = ids.length;
   const user = useAuth((s) => s.user);
   const [open, setOpen] = useState<StepId>("info");
   const [done, setDone] = useState<StepId[]>([]);
   const [address, setAddress] = useState<AddressInput | null>(null);
   const [method, setMethod] = useState<DeliveryMethod>("standard");
-  const [card, setCard] = useState<Retained | null>(null);
   const [placing, setPlacing] = useState(false);
 
   if (!hydrated || placing)
@@ -64,13 +64,13 @@ export function Checkout() {
     </Step>
   );
 
+  /** Demo mode only (no iyzico keys): records the order without a card. */
   function place() {
-    if (!address || !card) return;
+    if (!address) return;
     const order = buildOrder({
       products,
       address,
       method,
-      card,
       count: useAccount.getState().orders.length,
     });
     setPlacing(true);
@@ -80,7 +80,7 @@ export function Checkout() {
   }
 
   return (
-    <div className="lane-pad grid gap-8 py-12 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,26rem)]">
+    <div className="lane-pad grid gap-8 py-12 min-[700px]:grid-cols-[minmax(0,1fr)_minmax(15rem,20rem)] land:gap-5 land:py-6 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,26rem)]">
       <div className="flex flex-col gap-4">
         {!user && (
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-(--r) border-2 border-ink bg-c3 p-4 font-mono text-sm text-c3-on">
@@ -117,22 +117,19 @@ export function Checkout() {
           />,
         )}
         {step(
-          "payment",
-          "ödeme",
-          card ? `${card.brand} •••• ${card.last4}` : undefined,
-          <PaymentStep
-            onDone={(c) => {
-              setCard(c);
-              finish("payment");
-            }}
-          />,
-        )}
-        {step(
           "final",
           "son kontrol",
           undefined,
-          address && card && (
-            <FinalStep address={address} card={card} method={methodLabel} onPlace={place} />
+          address && (
+            <FinalStep address={address} method={methodLabel} onNext={() => finish("final")} />
+          ),
+        )}
+        {step(
+          "payment",
+          "ödeme",
+          undefined,
+          address && open === "payment" && (
+            <PaymentStep ids={ids} address={address} method={method} onDemoPay={place} />
           ),
         )}
       </div>

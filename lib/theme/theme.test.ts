@@ -43,17 +43,27 @@ describe("shuffle", () => {
       row.forEach((c, i) => expect(c).not.toBe(row[(i + 1) % row.length]));
     }
   });
+  it("gives the hero (slot 1) only light pastels, never cream (1000 seeds)", () => {
+    const light = ["#BDF5D8", "#FF8A8A", "#FFF06B", "#C9B6FF", "#A8D8FF", "#FFC59E", "#FFB3E6"];
+    const seen = new Set<string>();
+    for (let seed = 0; seed < 1000; seed++) {
+      const c = computeTheme(seed * 7919, pool)["--c-1"].toUpperCase();
+      expect(light).toContain(c);
+      seen.add(c);
+    }
+    expect(seen.size).toBe(light.length);
+  });
   it("is deterministic per seed and differs between seeds", () => {
     expect(computeTheme(42, pool)).toEqual(computeTheme(42, pool));
     expect(computeTheme(42, pool)["--c-0"] + computeTheme(43, pool)["--c-1"]).toBeTruthy();
     expect(computeTheme(1, pool)).not.toEqual(computeTheme(2, pool));
   });
-  it("slot vars point at distinct adjacent slots", () => {
+  it("seeds only the info bar and hero; the cream surfaces are left to globals.css", () => {
     const v = computeTheme(5, pool);
-    const slots = ["infobar", "hero", "showcase", "contact", "events", "footer"].map(
-      (s) => v[`--c-${s}`],
-    );
-    expect(new Set(slots).size).toBe(slots.length);
+    expect(v["--c-infobar"]).toBe("var(--c-0)");
+    expect(v["--c-hero"]).toBe("var(--c-1)");
+    for (const s of ["showcase", "contact", "events", "footer"])
+      expect(v[`--c-${s}`]).toBeUndefined();
   });
   it("inline script is self-contained and runs", () => {
     const root = { style: { setProperty() {} }, dataset: {} as Record<string, string> };

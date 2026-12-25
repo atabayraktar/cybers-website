@@ -17,7 +17,7 @@ export function OrderSummary({
   return (
     <aside
       aria-label="Sipariş özeti"
-      className="rounded-(--r) border-2 border-ink bg-page p-5 lg:sticky lg:top-24"
+      className="rounded-(--r) border-2 border-ink bg-page h-fit p-5 min-[700px]:sticky min-[700px]:top-24 land:p-4"
     >
       <h2 className="mb-4 font-display text-2xl">özet</h2>
       <ul className="flex flex-col gap-3">

@@ -24,7 +24,7 @@ const mono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "cyber's atelier", template: "%s | cyber's atelier" },
+  title: { default: "<cyber's>", template: "%s | <cyber's>" },
   description: "ceramic.exe — unique pieces — handbuilt. Ata ve Ekin'in seramik atölyesi.",
   openGraph: { images: ["/opengraph-image"], locale: "tr_TR", type: "website" },
 };

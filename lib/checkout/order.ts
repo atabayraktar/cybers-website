@@ -6,7 +6,7 @@ export function buildOrder(args: {
   products: Product[];
   address: AddressInput;
   method: DeliveryMethod;
-  card: Pick<SavedCard, "brand" | "last4">;
+  card?: Pick<SavedCard, "brand" | "last4">;
   count: number;
 }): Order {
   const { products, address, method, card, count } = args;
@@ -25,7 +25,7 @@ export function buildOrder(args: {
     })),
     shipping: { method, price },
     address: { ...address, id: "checkout" },
-    card: { brand: card.brand, last4: card.last4 },
+    card: card && { brand: card.brand, last4: card.last4 },
     total: sub + price,
     status: "received",
     statusHistory: [{ status: "received", at }],

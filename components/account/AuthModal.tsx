@@ -53,9 +53,13 @@ function Body({ tab }: { tab: AuthTab }) {
     );
   const auth = tab === "login" || tab === "signup";
   return (
-    <form noValidate onSubmit={submit} className="flex flex-col gap-4">
+    <form
+      noValidate
+      onSubmit={submit}
+      className="flex flex-col gap-4 land:grid land:grid-cols-2 land:items-end land:gap-x-4 land:gap-y-3"
+    >
       {auth && (
-        <div className="flex gap-2" role="tablist">
+        <div data-still className="flex gap-2 land:col-span-2" role="tablist">
           {(["login", "signup"] as const).map((t) => (
             <button
               key={t}
@@ -63,21 +67,29 @@ function Body({ tab }: { tab: AuthTab }) {
               role="tab"
               aria-selected={tab === t}
               onClick={() => setAuthTab(t)}
-              className={`min-h-11 flex-1 rounded-(--r) border-2 border-ink font-mono text-sm ${tab === t ? "bg-ink text-page" : "bg-page"}`}
+              className={`min-h-11 flex-1 rounded-(--r) border-2 border-ink font-mono text-sm transition-colors duration-200 land:min-h-10 ${tab === t ? "bg-ink text-page" : "bg-page"}`}
             >
               <ScrambleText text={titles[t]} />
             </button>
           ))}
         </div>
       )}
-      {tab === "signup" && (
-        <Field
-          label="ad soyad"
-          value={v.name}
-          onChange={set("name")}
-          error={errors.name}
-          autoComplete="name"
-        />
+      {auth && (
+        // stays mounted so it folds open and shut and the modal grows smoothly instead of jumping
+        <div
+          inert={tab !== "signup"}
+          className={`grid transition-[grid-template-rows,margin,opacity] duration-300 ease-[cubic-bezier(.22,1,.36,1)] ${tab === "signup" ? "grid-rows-[1fr]" : "-mt-4 grid-rows-[0fr] opacity-0 land:hidden"}`}
+        >
+          <div className={tab === "signup" ? "min-h-0" : "min-h-0 overflow-hidden"}>
+            <Field
+              label="ad soyad"
+              value={v.name}
+              onChange={set("name")}
+              error={errors.name}
+              autoComplete="name"
+            />
+          </div>
+        </div>
       )}
       {tab !== "reset" && (
         <Field
@@ -137,7 +149,7 @@ export function AuthModal() {
   if (tab && tab !== shown) setShown(tab);
   return (
     <Modal open={tab !== null} onClose={close} title={titles[shown]}>
-      <Glitch trigger={shown}>
+      <Glitch trigger={shown} rows=":scope > * > :not([data-still])">
         <Body tab={shown} />
       </Glitch>
     </Modal>

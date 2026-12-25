@@ -129,7 +129,7 @@ export function ProfilePanel() {
         ))}
       </div>
       <div role="tabpanel" id="profile-tabpanel" aria-labelledby={`profile-tab-${shown}`}>
-        <Glitch trigger={shown}>
+        <Glitch trigger={shown} rows=":scope > * > *">
           {shown === "info" && <InfoTab />}
           {shown === "addresses" && <AddressesTab />}
           {shown === "cards" && <CardsTab />}

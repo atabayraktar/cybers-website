@@ -1,12 +1,13 @@
 "use client";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useMemo } from "react";
+import { usePathname, useSearchParams } from "next/navigation";
+import { useEffect, useMemo, useRef } from "react";
 import type { Category, Product } from "@/lib/api/types";
 import { filterProducts, parseQuery } from "@/lib/shop/query";
 import { useFavorites } from "@/lib/store/favorites";
 import { useAdminData } from "@/lib/store/adminSync";
 import { useHydrated } from "@/lib/store/catalog";
 import { CategoryList } from "./CategoryList";
+import { CategoryPicker } from "./CategoryPicker";
 import { FilterBar } from "./FilterBar";
 import { ProductGrid } from "./ProductGrid";
 
@@ -22,7 +23,6 @@ export function ShopView({
   const products = useMemo(() => all.filter((p) => p.published), [all]);
   const categories = useMemo(() => [...cats].sort((a, b) => a.order - b.order), [cats]);
   const sp = useSearchParams();
-  const router = useRouter();
   const pathname = usePathname();
   const favIds = useFavorites((s) => s.ids);
   useHydrated();
@@ -32,23 +32,59 @@ export function ShopView({
     [products, query, favIds, categories],
   );
 
-  const setParam = (key: string, value?: string) => {
-    const next = new URLSearchParams(sp.toString());
-    if (value) next.set(key, value);
-    else next.delete(key);
+  const bounds = useMemo((): [number, number] => {
+    const prices = products.map((p) => p.price);
+    if (!prices.length) return [0, 1000];
+    return [Math.floor(Math.min(...prices) / 50) * 50, Math.ceil(Math.max(...prices) / 50) * 50];
+  }, [products]);
+
+  // useSearchParams catches up a moment later; quick successive changes must build on each other
+  const latest = useRef(sp.toString());
+  useEffect(() => {
+    latest.current = sp.toString();
+  }, [sp]);
+
+  const setParams = (patch: Record<string, string | undefined>) => {
+    const next = new URLSearchParams(latest.current);
+    for (const [key, value] of Object.entries(patch)) {
+      if (value) next.set(key, value);
+      else next.delete(key);
+    }
     const qs = next.toString();
-    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+    if (qs === latest.current) return;
+    latest.current = qs;
+    // filtering is client-side: update the URL without a navigation, so it is instant and never reloads
+    window.history.replaceState(null, "", qs ? `${pathname}?${qs}` : pathname);
   };
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[13rem_1fr] lg:gap-10">
-      <CategoryList
-        categories={categories}
-        active={query.kategori}
-        onSelect={(slug) => setParam("kategori", slug)}
-      />
-      <div className="flex flex-col gap-6">
-        <FilterBar query={query} onChange={setParam} />
+    // sticky offsets sit just under the info bar, level with the fixed header icons
+    <div className="grid gap-6 max-sm:gap-2 land:gap-2 lg:grid-cols-[13rem_1fr] lg:gap-10">
+      {/* min-w-0: grid items default to min-content width, so the category row would stretch the page */}
+      <div className="min-w-0 lg:sticky lg:top-[calc(var(--infobar-h)+0.75rem)] lg:self-start">
+        <CategoryList
+          categories={categories}
+          active={query.kategori}
+          onSelect={(slug) => setParams({ kategori: slug })}
+        />
+        <CategoryPicker
+          categories={categories}
+          active={query.kategori}
+          count={list.length}
+          onToggle={(slug) => {
+            const now = parseQuery(
+              Object.fromEntries(new URLSearchParams(latest.current)),
+            ).kategori;
+            const next = now.includes(slug) ? now.filter((s) => s !== slug) : [...now, slug];
+            setParams({ kategori: next.join(",") });
+          }}
+          onClear={() => setParams({ kategori: undefined })}
+        />
+      </div>
+      <div className="flex min-w-0 flex-col gap-4">
+        <div className="z-20 bg-page lg:sticky lg:top-(--infobar-h) lg:-mx-2 lg:px-2 lg:pt-3 lg:pb-3">
+          <FilterBar query={query} onChange={setParams} bounds={bounds} count={list.length} />
+        </div>
         <ProductGrid
           products={list}
           emptyText={

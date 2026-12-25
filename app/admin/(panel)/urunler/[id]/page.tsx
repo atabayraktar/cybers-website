@@ -1,8 +1,10 @@
-"use client";
-import { useParams } from "next/navigation";
-import { ProductForm } from "@/components/admin/ProductForm";
+import { ProductEditor } from "@/components/admin/ProductEditor";
+import { api } from "@/lib/api";
+
+export async function generateStaticParams() {
+  return [{ id: "new" }, ...(await api.getProducts()).map((p) => ({ id: p.id }))];
+}
 
 export default function Page() {
-  const { id } = useParams<{ id: string }>();
-  return <ProductForm id={id} />;
+  return <ProductEditor />;
 }

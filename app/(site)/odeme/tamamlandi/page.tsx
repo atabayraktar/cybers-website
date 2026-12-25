@@ -1,17 +1,17 @@
-import { Thanks } from "@/components/checkout/Thanks";
+import { Suspense } from "react";
+import { ThanksFromUrl } from "@/components/checkout/ThanksFromUrl";
 
 export const metadata = {
-  title: "Teşekkürler",
+  title: "teşekkürler",
   robots: { index: false },
   alternates: { canonical: "/odeme/tamamlandi" },
   openGraph: { images: ["/opengraph-image"], url: "/odeme/tamamlandi" },
 };
 
-export default async function Page({
-  searchParams,
-}: {
-  searchParams: Promise<{ siparis?: string }>;
-}) {
-  const { siparis } = await searchParams;
-  return <Thanks orderId={siparis} />;
+export default function Page() {
+  return (
+    <Suspense>
+      <ThanksFromUrl />
+    </Suspense>
+  );
 }

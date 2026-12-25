@@ -7,6 +7,7 @@ import { PixelHeart } from "@/components/stickers/PixelHeart";
 import { Scatter } from "@/components/stickers/Scatter";
 import { AddToCart } from "@/components/product/AddToCart";
 import { BottomBar } from "@/components/product/BottomBar";
+import { StockNote } from "@/components/product/StockNote";
 import { DesktopImages, MobileGallery } from "@/components/product/ProductImages";
 import { FavoriteButton } from "@/components/shop/FavoriteButton";
 import { ScrambleText } from "@/components/ui/ScrambleText";
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!p) return {};
   const url = `/shop/${p.slug}`;
   return {
-    title: p.name,
+    title: p.name.toLocaleLowerCase("tr"),
     description: `${p.name}: ${p.description}`,
     alternates: { canonical: url },
     openGraph: { images: ["/opengraph-image"], url },
@@ -52,7 +53,7 @@ export default async function Page({ params }: Params) {
     },
   };
   return (
-    <div className="lane-pad relative overflow-hidden pb-28 pt-24 lg:pb-16">
+    <div className="lane-pad relative overflow-x-clip pb-10 pt-4 lg:pb-16 lg:pt-24">
       <Scatter
         spots={[
           { s: Burst, at: "right-[3%] top-20 lg:top-28", size: 84, angle: 7 },
@@ -70,44 +71,62 @@ export default async function Page({ params }: Params) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <MobileGallery product={p} />
-      <div className="grid gap-8 pt-6 lg:grid-cols-[1fr_1.3fr_1fr] lg:gap-10">
-        <section className="flex flex-col gap-4 lg:sticky lg:top-28 lg:h-fit">
-          <nav aria-label="Konum" className="font-mono text-xs">
-            <Link href="/shop" className="underline-offset-4 hover:underline">
-              shop
-            </Link>{" "}
-            /{" "}
-            {cat && (
-              <Link
-                href={`/shop?kategori=${cat.slug}`}
-                className="underline-offset-4 hover:underline"
-              >
-                {cat.name.toLowerCase()}
-              </Link>
-            )}
-          </nav>
-          <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] leading-none">
-            <ScrambleText text={p.name} />
-          </h1>
-          <p className="max-w-prose font-mono text-sm">{p.description}</p>
-          <p className="font-mono text-sm">
-            <ScrambleText text={p.sizeText} trigger="inView" />
-          </p>
-        </section>
-        <DesktopImages product={p} />
-        <section className="flex flex-col gap-4 lg:sticky lg:top-28 lg:h-fit">
-          <p className="font-mono text-2xl">
-            <ScrambleText text={p.stock === 0 ? "tükendi" : formatTL(p.price)} trigger="inView" />
-          </p>
-          <p className="font-mono text-xs">KDV dahil</p>
-          <div className="flex items-center gap-2">
-            <div className="hidden flex-1 lg:block">
-              <AddToCart product={p} />
+      {/* tablets and sideways phones: photo left (never taller than the screen), everything else right */}
+      <div className="sm:max-lg:grid sm:max-lg:grid-cols-[min(50%,64dvh)_minmax(0,1fr)] tall:grid-cols-[55%_minmax(0,1fr)]! sm:max-lg:items-start sm:max-lg:gap-8">
+        <MobileGallery product={p} />
+        {/* like nightkidz: the side columns are viewport-tall sticky boxes with their content centred, so only the middle image column scrolls */}
+        <div className="grid gap-6 pt-6 sm:max-lg:pt-0 lg:gap-8 lg:grid-cols-[1fr_1.3fr_1fr] lg:items-start lg:gap-10">
+          <section className="flex flex-col gap-4 land:gap-2.5 tall:gap-6 lg:sticky lg:top-(--infobar-h) lg:h-[calc(100dvh-var(--infobar-h))] lg:justify-center">
+            <nav aria-label="Konum" className="font-mono text-xs">
+              <Link href="/shop" className="underline-offset-4 hover:underline">
+                shop
+              </Link>{" "}
+              /{" "}
+              {cat && (
+                <Link
+                  href={`/shop?kategori=${cat.slug}`}
+                  className="underline-offset-4 hover:underline"
+                >
+                  {cat.name.toLowerCase()}
+                </Link>
+              )}
+            </nav>
+            <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] leading-none">
+              <ScrambleText text={p.name} />
+            </h1>
+            <p className="font-mono text-sm">
+              <ScrambleText text={p.sizeText} trigger="inView" />
+            </p>
+            <p className="max-w-prose font-mono text-sm tall:text-base tall:leading-relaxed">
+              {p.description}
+            </p>
+          </section>
+          <DesktopImages product={p} />
+          <section className="flex flex-col gap-4 land:gap-2.5 tall:gap-6 lg:sticky lg:top-(--infobar-h) lg:h-[calc(100dvh-var(--infobar-h))] lg:justify-center">
+            <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
+              <div>
+                <p className="font-mono text-3xl whitespace-nowrap font-medium max-sm:text-2xl tall:text-4xl">
+                  <ScrambleText
+                    text={p.stock === 0 ? "tükendi" : formatTL(p.price)}
+                    trigger="inView"
+                  />
+                </p>
+                <p className="font-mono text-xs">KDV dahil</p>
+              </div>
+              <StockNote stock={p.stock} />
             </div>
-            <FavoriteButton id={p.id} name={p.name} className="border-2 border-ink" />
-          </div>
-        </section>
+            <div className="flex items-center gap-2">
+              <div className="hidden flex-1 sm:block">
+                <AddToCart product={p} />
+              </div>
+              <FavoriteButton
+                id={p.id}
+                name={p.name}
+                className="border-2 border-ink max-lg:hidden"
+              />
+            </div>
+          </section>
+        </div>
       </div>
       <BottomBar product={p} />
     </div>

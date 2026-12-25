@@ -23,7 +23,7 @@ export default async function Page({ params }: Props) {
   const doc = getLegalDoc(slug);
   if (!doc) notFound();
   return (
-    <div className="lane-pad py-16">
+    <div className="lane-pad py-16 max-lg:pt-6">
       <h1 className="mb-10 font-display text-[clamp(2rem,5vw,4.5rem)] leading-none">
         <ScrambleText text={doc.title} />
       </h1>

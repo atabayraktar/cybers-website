@@ -1,7 +1,6 @@
 import type { Category } from "@/lib/api/types";
-
-const item =
-  "inline-flex min-h-11 items-center rounded-(--r) border-2 border-ink px-4 font-mono text-sm transition-colors duration-200 hover:bg-c2";
+import { POOL_SIZE } from "@/lib/theme/palette";
+import { chip, chipOn, chipRest, slotStyle } from "./Popover";
 
 export function CategoryList({
   categories,
@@ -9,26 +8,31 @@ export function CategoryList({
   onSelect,
 }: {
   categories: Category[];
-  active?: string;
+  active: string[];
   onSelect: (slug?: string) => void;
 }) {
   const all = [{ slug: undefined, name: "Tüm ürünler" }, ...categories];
   return (
     <nav
       aria-label="Kategoriler"
-      className="flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible"
+      // tablets: one row; phones get CategoryPicker instead
+      className="-mx-(--gutter) hidden snap-x snap-mandatory scroll-px-(--gutter) gap-1 overflow-x-auto px-(--gutter) pb-1 [scrollbar-width:none] min-[700px]:flex land:hidden lg:mx-0 lg:snap-none lg:flex-col lg:items-start lg:overflow-visible lg:px-0"
     >
-      {all.map((c) => (
-        <button
-          key={c.slug ?? "all"}
-          type="button"
-          aria-current={active === c.slug ? "true" : undefined}
-          onClick={() => onSelect(c.slug)}
-          className={`${item} shrink-0 whitespace-nowrap lg:justify-start ${active === c.slug ? "bg-ink text-page hover:bg-ink" : ""}`}
-        >
-          {c.name}
-        </button>
-      ))}
+      {all.map((c, i) => {
+        const on = c.slug ? active.includes(c.slug) : active.length === 0;
+        return (
+          <button
+            key={c.slug ?? "all"}
+            type="button"
+            aria-current={on ? "true" : undefined}
+            onClick={() => onSelect(c.slug)}
+            style={slotStyle((i * 3 + 2) % POOL_SIZE)}
+            className={`${chip} shrink-0 snap-start max-lg:px-3 lg:justify-start ${on ? chipOn : chipRest}`}
+          >
+            {c.name}
+          </button>
+        );
+      })}
     </nav>
   );
 }

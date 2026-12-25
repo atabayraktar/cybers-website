@@ -1,8 +1,19 @@
 /**
  * Silhouette placeholders with a white cut-out outline, until real photos arrive (.pipeline/TODO_ASSETS.md).
- * The outline is a stacked drop-shadow (.cutout), so it hugs the shape like a die-cut print.
+ * The white die-cut outline is a fat white stroke of the outer shapes drawn behind them (Outline).
+ * It used to be eight stacked CSS drop-shadows, which made the page so expensive to repaint that the
+ * product-image morph froze when leaving the home page. Only the soft shadow is still a filter (.cutout).
  */
 const INK = "rgb(17 17 17 / 0.82)";
+
+/** White silhouette behind the figure; `w` is the stroke in viewBox units (half of it shows outside). */
+function Outline({ w, children }: { w: number; children: React.ReactNode }) {
+  return (
+    <g fill="#fff" stroke="#fff" strokeWidth={w} strokeLinejoin="round" strokeLinecap="round">
+      {children}
+    </g>
+  );
+}
 
 export function PersonCutout({
   who,
@@ -21,6 +32,22 @@ export function PersonCutout({
       aria-label={who === "ata" ? "Ata" : "Ekin"}
       className={`cutout ${className}`}
     >
+      <Outline w={3.8}>
+        {who === "ekin" && (
+          <path d="M54 104C44 30 156 30 146 104L160 206C140 192 142 150 140 118H60C58 150 60 192 40 206Z" />
+        )}
+        <path d="M8 270C8 196 48 168 100 168s92 28 92 102z" />
+        <path d="M84 138h32v40a16 16 0 0 1-32 0z" />
+        <ellipse cx="100" cy="100" rx="42" ry="50" />
+        {who === "ata" ? (
+          <path d="M56 98C50 36 150 36 144 98C136 70 118 62 100 62S64 70 56 98Z" />
+        ) : (
+          <>
+            <circle cx="100" cy="36" r="17" />
+            <path d="M58 100C56 52 144 52 142 100C130 78 116 70 100 70S70 78 58 100Z" />
+          </>
+        )}
+      </Outline>
       {who === "ekin" && (
         <path
           d="M54 104C44 30 156 30 146 104L160 206C140 192 142 150 140 118H60C58 150 60 192 40 206Z"
@@ -64,6 +91,12 @@ export function CatCutout({ cat, className = "" }: { cat: keyof typeof CATS; cla
   const c = CATS[cat];
   return (
     <svg viewBox="0 0 130 150" role="img" aria-label={c.name} className={`cutout ${className}`}>
+      <Outline w={6}>
+        <path d="M96 134C132 130 128 88 108 84" fill="none" strokeWidth={19} />
+        <path d="M26 150C14 108 32 74 62 74s48 34 36 76z" />
+        <path d="M34 42L30 8l28 18zM92 42l4-34-28 18z" />
+        <ellipse cx="62" cy="52" rx="33" ry="28" />
+      </Outline>
       <path
         d="M96 134C132 130 128 88 108 84"
         fill="none"

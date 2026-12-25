@@ -3,7 +3,8 @@ import type { Category, Product } from "@/lib/api/types";
 export const SORTS = ["yeni", "eski", "fiyat-artan", "fiyat-azalan"] as const;
 export type SortKey = (typeof SORTS)[number];
 export type ShopQuery = {
-  kategori?: string;
+  /** Category slugs, empty = all. In the URL: ?kategori=bardak,kupa */
+  kategori: string[];
   stok?: "stokta" | "tukendi";
   min?: number;
   max?: number;
@@ -16,7 +17,7 @@ const num = (v?: string) =>
 
 export function parseQuery(sp: Record<string, string | undefined>): ShopQuery {
   return {
-    kategori: sp.kategori || undefined,
+    kategori: sp.kategori?.split(",").filter(Boolean) ?? [],
     stok: sp.stok === "stokta" || sp.stok === "tukendi" ? sp.stok : undefined,
     min: num(sp.min),
     max: num(sp.max),
@@ -33,10 +34,10 @@ export function filterProducts(
   favIds: string[],
   categories: Category[],
 ): Product[] {
-  const catId = q.kategori ? categories.find((c) => c.slug === q.kategori)?.id : undefined;
+  const catIds = categories.filter((c) => q.kategori.includes(c.slug)).map((c) => c.id);
   const list = products.filter(
     (p) =>
-      (!q.kategori || p.categoryId === catId) &&
+      (q.kategori.length === 0 || catIds.includes(p.categoryId)) &&
       (q.stok !== "stokta" || p.stock > 0) &&
       (q.stok !== "tukendi" || p.stock === 0) &&
       (q.min === undefined || p.price >= q.min) &&
