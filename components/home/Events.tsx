@@ -10,7 +10,6 @@ import type { EventItem } from "@/lib/api/types";
 import { isPast, sortEvents } from "@/lib/events/sort";
 import { CREAM_SLOT, pickSlots, SLOT } from "@/lib/theme/slots";
 import { EventBox } from "./EventBox";
-import { EventSwiper } from "./EventSwiper";
 
 export function Events({ events }: { events: EventItem[] }) {
   const list = sortEvents(events);
@@ -34,7 +33,7 @@ export function Events({ events }: { events: EventItem[] }) {
           { s: Burst, at: "right-[30%] top-16", size: 64, angle: 9, desktop: true },
         ]}
       />
-      <h2 className="lane-pad relative z-10 py-14 font-display text-[clamp(2.5rem,8vw,7rem)] leading-none">
+      <h2 className="lane-pad relative z-10 py-14 land:py-8 font-display text-[clamp(2.5rem,8vw,7rem)] leading-none">
         <ScrambleText text="etkinlikler" trigger="inView" />
       </h2>
       {list.length === 0 ? (
@@ -54,7 +53,7 @@ export function Events({ events }: { events: EventItem[] }) {
           </p>
         </div>
       ) : (
-        <EventSwiper count={list.length}>
+        <ul className="relative z-10 grid border-t-2 border-ink cols:grid-cols-[repeat(auto-fit,minmax(17rem,1fr))] lg:pl-(--lane)">
           {list.map((e, i) => (
             <EventBox
               key={e.id}
@@ -63,10 +62,9 @@ export function Events({ events }: { events: EventItem[] }) {
               slot={slots[i]}
               near={[slots[i - 1], slots[i + 1]].filter((n) => n !== undefined)}
               past={isPast(e)}
-              first={i === 0}
             />
           ))}
-        </EventSwiper>
+        </ul>
       )}
     </section>
   );

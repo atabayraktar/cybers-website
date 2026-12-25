@@ -1,4 +1,5 @@
-import { Thanks } from "@/components/checkout/Thanks";
+import { Suspense } from "react";
+import { ThanksFromUrl } from "@/components/checkout/ThanksFromUrl";
 
 export const metadata = {
   title: "teşekkürler",
@@ -7,11 +8,10 @@ export const metadata = {
   openGraph: { images: ["/opengraph-image"], url: "/odeme/tamamlandi" },
 };
 
-export default async function Page({
-  searchParams,
-}: {
-  searchParams: Promise<{ siparis?: string; odeme?: string }>;
-}) {
-  const { siparis, odeme } = await searchParams;
-  return <Thanks orderId={siparis} paymentToken={odeme} />;
+export default function Page() {
+  return (
+    <Suspense>
+      <ThanksFromUrl />
+    </Suspense>
+  );
 }

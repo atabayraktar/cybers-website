@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+/* lg is the desktop layout with the fixed nav lane: laptops and up. Every tablet (iPad Pro portrait and
+   iPad mini landscape included) stays on the full-width layout below it. */
+@theme {
+  --breakpoint-lg: 80rem;
+}
+/* phones held sideways, folded foldables included */
+@custom-variant land (@media (orientation: landscape) and (max-height: 500px));
+/* room for side-by-side event columns: tablets lying down, iPad Pro, desktop */
+@custom-variant cols (@media (min-width: 900px) and (min-height: 501px));
+
+/* tablets held upright: lots of height, so short pages use bigger pieces instead of leaving a void */
+@custom-variant tall (@media (min-width: 700px) and (max-width: 1279px) and (min-height: 900px));
+
 /* No-JS fallback. The blocking head script overrides these before first paint. */
 :root {
   --c-0: #bdf5d8;
@@ -149,7 +162,7 @@ body {
 }
 
 /* Mobile home: the big hero logo is the only logo until the hero has scrolled away. */
-@media (width < 64rem) {
+@media (width < 80rem) {
   [data-home="true"][data-past-hero="false"] [data-corner-logo] {
     display: none;
   }
@@ -159,7 +172,12 @@ body {
 .lane-pad {
   padding-inline: var(--gutter);
 }
-@media (width >= 64rem) {
+@media (width >= 80rem) {
+  .lane-pad {
+    padding-inline-start: calc(var(--lane) + 1.25rem);
+  }
+}
+@media (width >= 96rem) {
   .lane-pad {
     padding-inline-start: calc(var(--lane) + var(--gutter));
   }

@@ -17,6 +17,9 @@ describe("shop query", () => {
   });
   it("filters by category and stock", () => {
     expect(run({ kategori: "slugs" }).every((p) => p.categoryId === "slugs")).toBe(true);
+    const two = run({ kategori: "slugs,bardak" });
+    expect(new Set(two.map((p) => p.categoryId)).size).toBe(2);
+    expect(two.length).toBe(run({ kategori: "slugs" }).length + run({ kategori: "bardak" }).length);
     expect(run({ stok: "tukendi" }).every((p) => p.stock === 0)).toBe(true);
     expect(run({ stok: "stokta" }).every((p) => p.stock > 0)).toBe(true);
   });

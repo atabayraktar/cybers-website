@@ -1,4 +1,4 @@
-export const SITE_URL = "https://cybers.studio";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://cybers.studio";
 
 export const NAV = [
   { label: "ana sayfa", href: "/", section: "hero" },
@@ -9,7 +9,11 @@ export const NAV = [
 ] as const;
 
 export const SOCIALS = [
-  { label: "Instagram", handle: "@cybers.atelier", href: "https://www.instagram.com/cybers.atelier" },
+  {
+    label: "Instagram",
+    handle: "@cybers.atelier",
+    href: "https://www.instagram.com/cybers.atelier",
+  },
   { label: "TikTok", handle: "@cybers.atelier", href: "https://www.tiktok.com/@cybers.atelier" },
   { label: "Mail", handle: "cybersatelier\n@gmail.com", href: "mailto:cybersatelier@gmail.com" },
   { label: "Shopier", handle: "/cybersatelier", href: "https://www.shopier.com/cybersatelier" },

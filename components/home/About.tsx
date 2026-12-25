@@ -14,23 +14,23 @@ import { NoteCard } from "./NoteCard";
 import { Parallax } from "./Parallax";
 import { Postcard } from "./Postcard";
 
-/** [left %, top %, width %] of the collage stage, phone then lg+. Stage heights differ per breakpoint. */
+/** [left %, top %, width %] of the collage stage: phone, tablet / sideways phone, lg+. Stage heights differ per breakpoint. */
 type Box = readonly [number, number, number];
-type Piece = { id: string; m: Box; d: Box; speed: number; spin: number; z: number };
+type Piece = { id: string; m: Box; t: Box; d: Box; speed: number; spin: number; z: number };
 
 const PIECES: Piece[] = [
-  { id: "note0", m: [3, 8, 54], d: [36, 15, 20], speed: 0.12, spin: -3, z: 40 },
-  { id: "ata", m: [1, 15, 47], d: [13, 24, 28], speed: -0.1, spin: 1, z: 20 },
-  { id: "ekin", m: [51, 32, 47], d: [56, 41, 28], speed: 0.15, spin: -1.5, z: 20 },
-  { id: "edi", m: [4, 47, 21], d: [11, 58, 11], speed: 0.2, spin: 3, z: 30 },
-  { id: "note1", m: [41, 55, 57], d: [76, 38, 20], speed: -0.08, spin: 3, z: 40 },
-  { id: "budu", m: [38, 69, 17], d: [44, 69, 9], speed: 0.18, spin: -3, z: 30 },
-  { id: "minike", m: [78, 78, 19], d: [84, 80, 11], speed: -0.15, spin: 2, z: 30 },
+  { id: "note0", m: [3, 8, 54], t: [41, 6, 26], d: [36, 15, 20], speed: 0.12, spin: -3, z: 40 },
+  { id: "ata", m: [1, 15, 47], t: [8, 13, 34], d: [13, 24, 28], speed: -0.1, spin: 1, z: 20 },
+  { id: "ekin", m: [51, 32, 47], t: [54, 30, 34], d: [56, 41, 28], speed: 0.15, spin: -1.5, z: 20 },
+  { id: "edi", m: [4, 47, 21], t: [7, 46, 14], d: [11, 58, 11], speed: 0.2, spin: 3, z: 30 },
+  { id: "note1", m: [41, 55, 57], t: [71, 57, 26], d: [76, 38, 20], speed: -0.08, spin: 3, z: 40 },
+  { id: "budu", m: [38, 69, 17], t: [52, 66, 12], d: [44, 69, 9], speed: 0.18, spin: -3, z: 30 },
+  { id: "minike", m: [78, 78, 19], t: [77, 80, 14], d: [84, 80, 11], speed: -0.15, spin: 2, z: 30 },
   // shared note: under Ata and Ekin
-  { id: "note2", m: [10, 86, 58], d: [39, 80, 22], speed: 0.06, spin: -2, z: 40 },
+  { id: "note2", m: [10, 86, 58], t: [21, 75, 31], d: [39, 80, 22], speed: 0.06, spin: -2, z: 40 },
   // atelier postcards: top right, and left under the cat
-  { id: "card0", m: [57, 13, 40], d: [66, 7, 21], speed: 0.1, spin: 2, z: 25 },
-  { id: "card1", m: [2, 59, 38], d: [3, 74, 20], speed: -0.12, spin: -2, z: 25 },
+  { id: "card0", m: [57, 13, 40], t: [69, 6, 26], d: [66, 7, 21], speed: 0.1, spin: 2, z: 25 },
+  { id: "card1", m: [2, 59, 38], t: [23, 50, 24], d: [3, 74, 20], speed: -0.12, spin: -2, z: 25 },
 ];
 
 /** Atelier photos: set `src` (e.g. "/about/atolye-1.jpg" in public/) when they arrive. */
@@ -50,6 +50,9 @@ function Slot({ p, children }: { p: Piece; children: React.ReactNode }) {
     "--ml": `${p.m[0]}%`,
     "--mt": `${p.m[1]}%`,
     "--mw": `${p.m[2]}%`,
+    "--tl": `${p.t[0]}%`,
+    "--tt": `${p.t[1]}%`,
+    "--tw": `${p.t[2]}%`,
     "--dl": `${p.d[0]}%`,
     "--dt": `${p.d[1]}%`,
     "--dw": `${p.d[2]}%`,
@@ -60,7 +63,7 @@ function Slot({ p, children }: { p: Piece; children: React.ReactNode }) {
       data-speed={p.speed}
       data-spin={p.spin}
       style={style}
-      className="absolute left-(--ml) top-(--mt) w-(--mw) lg:left-(--dl) lg:top-(--dt) lg:w-(--dw)"
+      className="absolute left-(--ml) top-(--mt) w-(--mw) sm:left-(--tl) sm:top-(--tt) sm:w-(--tw) lg:left-(--dl) lg:top-(--dt) lg:w-(--dw)"
     >
       {children}
     </div>
@@ -78,7 +81,7 @@ export function About({ notes }: { notes: SiteContent["aboutNotes"] }) {
       id="hakkimizda"
       data-section="hakkimizda"
       data-surface-on="#fff"
-      className="relative h-[170svh] overflow-x-clip bg-brand text-white lg:h-[200svh]"
+      className="relative h-[max(170svh,350vw)] overflow-x-clip bg-brand text-white sm:h-[max(130svh,165vw)] lg:h-[max(200svh,115vw)]"
     >
       <Parallax>
         <div className="pointer-events-none sticky top-0 z-0 flex h-dvh flex-col items-center justify-center gap-4">
@@ -130,6 +133,7 @@ export function About({ notes }: { notes: SiteContent["aboutNotes"] }) {
             </Slot>
           ))}
           <Scatter
+            pinned
             spots={[
               {
                 s: HandbuiltBadge,
@@ -139,13 +143,13 @@ export function About({ notes }: { notes: SiteContent["aboutNotes"] }) {
               },
               {
                 s: PixelHeart,
-                at: "left-[44%] top-[2%] lg:left-[44%] lg:top-[2%]",
+                at: "left-[44%] top-[2%] sm:left-[28%] lg:left-[44%] lg:top-[2%]",
                 size: 64,
                 angle: 11,
               },
               {
                 s: CatPaw,
-                at: "right-[1%] top-[44%] lg:right-[1%] lg:top-[40%]",
+                at: "right-[2%] top-[24%] lg:right-[1%] lg:top-[24%]",
                 size: 64,
                 angle: 1,
                 desktop: true,

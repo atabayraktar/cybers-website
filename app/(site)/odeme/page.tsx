@@ -20,7 +20,7 @@ export default function Page() {
           { s: Smiley, at: "right-[20%] top-20", size: 60, angle: 12, desktop: true },
         ]}
       />
-      <h1 className="lane-pad relative pt-16 font-display text-[clamp(2.5rem,7vw,6rem)] leading-none">
+      <h1 className="lane-pad relative pt-16 max-lg:pt-6 font-display text-[clamp(2.5rem,7vw,6rem)] leading-none">
         <ScrambleText text="ödeme" />
       </h1>
       <Checkout />

@@ -7,6 +7,7 @@ import { useFavorites } from "@/lib/store/favorites";
 import { useAdminData } from "@/lib/store/adminSync";
 import { useHydrated } from "@/lib/store/catalog";
 import { CategoryList } from "./CategoryList";
+import { CategoryPicker } from "./CategoryPicker";
 import { FilterBar } from "./FilterBar";
 import { ProductGrid } from "./ProductGrid";
 
@@ -58,13 +59,26 @@ export function ShopView({
 
   return (
     // sticky offsets sit just under the info bar, level with the fixed header icons
-    <div className="grid gap-6 lg:grid-cols-[13rem_1fr] lg:gap-10">
+    <div className="grid gap-6 max-sm:gap-2 land:gap-2 lg:grid-cols-[13rem_1fr] lg:gap-10">
       {/* min-w-0: grid items default to min-content width, so the category row would stretch the page */}
       <div className="min-w-0 lg:sticky lg:top-[calc(var(--infobar-h)+0.75rem)] lg:self-start">
         <CategoryList
           categories={categories}
           active={query.kategori}
           onSelect={(slug) => setParams({ kategori: slug })}
+        />
+        <CategoryPicker
+          categories={categories}
+          active={query.kategori}
+          count={list.length}
+          onToggle={(slug) => {
+            const now = parseQuery(
+              Object.fromEntries(new URLSearchParams(latest.current)),
+            ).kategori;
+            const next = now.includes(slug) ? now.filter((s) => s !== slug) : [...now, slug];
+            setParams({ kategori: next.join(",") });
+          }}
+          onClear={() => setParams({ kategori: undefined })}
         />
       </div>
       <div className="flex min-w-0 flex-col gap-4">

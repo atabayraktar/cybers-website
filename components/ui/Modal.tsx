@@ -1,7 +1,7 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { Star } from "@/components/stickers/Star";
-import { Burst } from "@/components/stickers/Burst";
+import { lockScroll } from "@/lib/scroll";
 import { Glitch } from "./Glitch";
 import { ScrambleText } from "./ScrambleText";
 
@@ -15,6 +15,7 @@ type Props = {
 
 export function Modal({ open, onClose, title, children, wide }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
+  const titleId = useId();
   const [prevOpen, setPrevOpen] = useState(open);
   const [session, setSession] = useState(0);
   if (open !== prevOpen) {
@@ -27,10 +28,7 @@ export function Modal({ open, onClose, title, children, wide }: Props) {
     if (!d) return;
     if (open) {
       if (!d.open) d.showModal();
-      document.documentElement.style.overflow = "hidden";
-      return () => {
-        document.documentElement.style.overflow = "";
-      };
+      return lockScroll();
     }
     const t = setTimeout(() => d.open && d.close(), 160);
     return () => clearTimeout(t);
@@ -40,28 +38,24 @@ export function Modal({ open, onClose, title, children, wide }: Props) {
     <dialog
       ref={ref}
       data-open={open}
-      aria-labelledby="modal-title"
+      aria-labelledby={titleId}
+      data-lenis-prevent
       onCancel={(e) => {
         e.preventDefault();
         onClose();
       }}
       onClick={(e) => e.target === ref.current && onClose()}
-      className={`modal m-auto ${wide ? "w-[min(94vw,52rem)]" : "w-[min(92vw,34rem)]"} max-h-[88dvh] overflow-x-hidden overflow-y-auto rounded-(--r) border-2 border-ink bg-page p-0 text-ink`}
+      className={`modal m-auto ${wide ? "w-[min(94vw,52rem)]" : "w-[min(92vw,34rem)] land:w-[min(92vw,44rem)]"} max-h-[88dvh] overscroll-contain land:max-h-[96dvh] overflow-x-hidden overflow-y-auto rounded-(--r) border-2 border-ink bg-page p-0 text-ink`}
     >
-      <Glitch key={session} className="relative p-6 sm:p-8">
-        <span aria-hidden className="pointer-events-none absolute left-1 top-1 z-0 max-sm:hidden">
-          <Star size={44} angle={5} color="var(--c-3)" />
-        </span>
-        <span
-          aria-hidden
-          className="pointer-events-none absolute bottom-1 right-1 z-0 max-sm:hidden"
-        >
-          <Burst size={48} angle={11} color="var(--c-7)" />
-        </span>
-        <div className="mb-4 flex items-start justify-between gap-4">
-          <h2 id="modal-title" className="font-display text-3xl">
+      <Glitch key={session} className="relative p-6 sm:p-8 land:px-6 land:py-4">
+        <div className="mb-4 flex items-start justify-between gap-4 land:mb-2">
+          <h2 id={titleId} className="font-display text-3xl land:text-2xl">
             <ScrambleText text={title} />
           </h2>
+          {/* in the row, not floating: stickers never sit on text or buttons */}
+          <span aria-hidden className="mr-auto shrink-0">
+            <Star size={34} angle={5} color="var(--c-3)" />
+          </span>
           <button
             type="button"
             onClick={onClose}

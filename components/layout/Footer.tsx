@@ -6,7 +6,15 @@ import { PixelHeart } from "@/components/stickers/PixelHeart";
 import { SLOT } from "@/lib/theme/slots";
 import { SocialIcon } from "@/components/ui/SocialIcon";
 import { LEGAL, SOCIALS } from "@/lib/site";
+import MadeByAta from "@/components/MadeByAta";
 import { FooterLogo } from "./FooterLogo";
+
+/** The signature's light-surface colours (its defaults are for dark footers). */
+const ataLight = {
+  "--ata-ink": "#000",
+  "--ata-glow": "#7B2CBF",
+  "--ata-shadow": "0 0 6px rgb(157 78 221 / .55), 0 0 16px rgb(157 78 221 / .35)",
+} as React.CSSProperties;
 
 const link =
   "inline-flex min-h-11 items-center underline-offset-4 transition-opacity hover:opacity-60";
@@ -15,7 +23,7 @@ export function Footer() {
   return (
     <footer
       data-surface-on="var(--c-footer-on)"
-      className="relative overflow-hidden border-t-2 border-ink bg-footer px-[clamp(1.25rem,4vw,5rem)] py-10 text-footer-on"
+      className="relative overflow-hidden border-t-2 border-ink bg-footer px-[clamp(1.25rem,4vw,5rem)] py-10 text-footer-on max-sm:in-[body:has([data-bottom-bar])]:pb-28"
     >
       <Scatter
         surface={SLOT.footer}
@@ -49,18 +57,25 @@ export function Footer() {
             </a>
           ))}
         </nav>
-        <p className="order-last col-span-2 max-w-[22rem] self-center font-mono text-xs leading-relaxed md:order-none md:col-span-1">
-          © {new Date().getFullYear()} cyber&apos;s atelier. ceramic.exe — unique pieces — handbuilt
-        </p>
+        <div
+          style={ataLight}
+          className="order-last col-span-2 flex max-w-[22rem] flex-col items-center gap-1 self-center justify-self-center text-center font-mono text-xs leading-relaxed md:order-none md:col-span-1 md:items-start md:justify-self-start md:text-left"
+        >
+          <p>
+            © {new Date().getFullYear()} cyber&apos;s atelier. ceramic.exe — unique pieces —
+            handbuilt
+          </p>
+          <MadeByAta />
+        </div>
         <nav
           aria-label="Yasal"
-          className="col-span-2 grid grid-cols-2 gap-x-6 self-center font-mono text-xs md:col-span-1 md:gap-x-8 md:text-right"
+          className="col-span-2 grid grid-cols-2 gap-x-6 gap-y-1 self-center text-center font-mono text-xs md:col-span-1 md:gap-x-8 md:text-right"
         >
           {LEGAL.map((l) => (
             <Link
               key={l.href}
               href={l.href}
-              className="inline-flex min-h-8 items-center underline-offset-4 transition-opacity hover:opacity-60 md:justify-end"
+              className="inline-flex min-h-8 items-center justify-center underline-offset-4 transition-opacity hover:opacity-60 md:justify-end"
             >
               {l.label}
             </Link>

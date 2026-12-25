@@ -80,7 +80,7 @@ export function Checkout() {
   }
 
   return (
-    <div className="lane-pad grid gap-8 py-12 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,26rem)]">
+    <div className="lane-pad grid gap-8 py-12 min-[700px]:grid-cols-[minmax(0,1fr)_minmax(15rem,20rem)] land:gap-5 land:py-6 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,26rem)]">
       <div className="flex flex-col gap-4">
         {!user && (
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-(--r) border-2 border-ink bg-c3 p-4 font-mono text-sm text-c3-on">

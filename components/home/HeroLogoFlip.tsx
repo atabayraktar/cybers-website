@@ -20,7 +20,7 @@ export function HeroLogoFlip() {
     const root = document.documentElement;
     const mm = gsap.matchMedia();
 
-    mm.add("(min-width: 64rem) and (prefers-reduced-motion: no-preference)", () => {
+    mm.add("(min-width: 80rem) and (prefers-reduced-motion: no-preference)", () => {
       const px = (v: number) => `${v.toFixed(1)}px`;
       const first = { x: 0, y: 0, w: 0 };
       const measure = () => {

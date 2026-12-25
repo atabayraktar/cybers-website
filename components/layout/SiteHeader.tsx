@@ -46,7 +46,7 @@ export function SiteHeader() {
         data-shrunk={shrunk}
         data-past-hero={pastHero}
         data-hidden={hidden}
-        className="group/hdr pointer-events-none fixed inset-x-0 top-(--infobar-h) z-[60] px-[clamp(1rem,2vw,2.5rem)] pt-4 transition-transform duration-300 ease-[cubic-bezier(.22,1,.36,1)] max-lg:data-[hidden=true]:-translate-y-[calc(100%+var(--infobar-h))] max-lg:data-[hidden=true]:[&_*]:pointer-events-none"
+        className="group/hdr pointer-events-none fixed inset-x-0 top-(--infobar-h) z-[60] px-[clamp(1rem,2vw,2.5rem)] pt-4 transition-transform duration-300 ease-[cubic-bezier(.22,1,.36,1)] max-lg:data-[hidden=true]:-translate-y-[calc(100%+6rem)] max-lg:data-[hidden=true]:[&_*]:pointer-events-none"
       >
         <div className="pointer-events-auto flex w-max flex-col gap-3 transition-[gap] duration-200 max-lg:group-data-[shrunk=true]/hdr:gap-2">
           <CornerLogo />
@@ -54,7 +54,7 @@ export function SiteHeader() {
         </div>
         <HeaderActions />
       </header>
-      {!home && <div aria-hidden className="h-52 lg:hidden" />}
+      {!home && <div aria-hidden className="h-52 sm:h-24 lg:hidden" />}
     </>
   );
 }

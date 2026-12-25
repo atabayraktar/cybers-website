@@ -1,6 +1,7 @@
 import type { ComponentType } from "react";
 import { pickSlot, cssVar } from "@/lib/theme/slots";
 import type { StickerProps } from "./Sticker";
+import { StickerPlacer } from "./StickerPlacer";
 
 export type Spot = {
   s: ComponentType<StickerProps>;
@@ -19,9 +20,18 @@ export type Spot = {
 
 /**
  * Decorative sticker scatter. Pointer-events-none and aria-hidden, so it never blocks taps or reading.
- * `surface` is the pool slot of whatever sits underneath, a sticker never takes that color.
+ * StickerPlacer then moves any sticker that would touch a heading or content into free space
+ * (`pinned` skips that, for hand-composed scenes). `surface` is the pool slot of whatever sits underneath, a sticker never takes that color.
  */
-export function Scatter({ spots, surface }: { spots: Spot[]; surface?: number | number[] }) {
+export function Scatter({
+  spots,
+  surface,
+  pinned,
+}: {
+  spots: Spot[];
+  surface?: number | number[];
+  pinned?: boolean;
+}) {
   const under = surface === undefined ? [] : Array.isArray(surface) ? surface : [surface];
   const slots: number[] = [];
   spots.forEach((p, i) => {
@@ -35,12 +45,14 @@ export function Scatter({ spots, surface }: { spots: Spot[]; surface?: number | 
           <span
             key={i}
             aria-hidden
-            className={`pointer-events-none absolute z-0 ${p.at} max-sm:scale-[0.62] ${p.desktop ? "max-sm:hidden" : ""}`}
+            data-spot
+            className={`pointer-events-none absolute z-0 ${pinned ? "" : "opacity-0 transition-opacity duration-300 data-placed:opacity-100"} ${p.at} max-sm:scale-[0.62] ${p.desktop ? "max-sm:hidden" : ""}`}
           >
             <Cmp size={p.size} angle={p.angle} {...(p.fixed ? {} : { color: cssVar(slots[i]) })} />
           </span>
         );
       })}
+      {!pinned && <StickerPlacer />}
     </>
   );
 }

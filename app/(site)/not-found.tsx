@@ -12,7 +12,7 @@ export const metadata = { title: "Sayfa bulunamadı", robots: { index: false } }
 
 export default function NotFound() {
   return (
-    <div className="lane-pad relative flex flex-col items-start gap-8 overflow-hidden py-16">
+    <div className="lane-pad relative flex flex-col items-start gap-8 overflow-hidden py-16 max-lg:pt-6">
       <Scatter
         spots={[
           { s: Burst, at: "right-[6%] top-24", size: 120, angle: 5 },

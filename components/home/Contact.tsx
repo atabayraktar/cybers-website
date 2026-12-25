@@ -36,15 +36,15 @@ export function Contact() {
       id="iletisim"
       data-section="iletisim"
       data-surface-on="var(--c-contact-on)"
-      className="lane-pad relative flex min-h-[44rem] flex-col gap-10 overflow-hidden bg-contact py-20 text-contact-on"
+      className="lane-pad relative flex flex-col gap-10 overflow-hidden bg-contact py-20 land:gap-5 land:py-10 lg:min-h-[44rem] text-contact-on"
     >
       <Scatter spots={SPOTS} surface={SLOT.contact} />
       <h2 className="relative z-10 font-display text-[clamp(2.5rem,8vw,7rem)] leading-none">
         <ScrambleText text="bize ulaşın" trigger="inView" />
       </h2>
-      <ul className="relative z-10 grid grid-cols-2 items-center gap-x-4 gap-y-8 sm:flex sm:flex-wrap sm:gap-x-8 sm:gap-y-10 sm:pt-6">
+      <ul className="relative z-10 grid grid-cols-2 items-start gap-x-4 gap-y-8 sm:max-w-[64rem] sm:grid-cols-4 sm:gap-x-[3%] sm:pt-6 land:max-w-[46rem] land:pt-2">
         {SOCIALS.map((s, i) => (
-          <li key={s.label} className={i % 2 ? "sm:mt-12" : ""}>
+          <li key={s.label} className={i % 2 ? "sm:mt-[18%]" : ""}>
             <a
               href={s.href}
               target="_blank"
@@ -54,16 +54,16 @@ export function Contact() {
                 color: `var(--c-${slots[i]}-on)`,
                 rotate: `${TILTS[i]}deg`,
               }}
-              className={`group relative flex size-[min(42vw,13rem)] flex-col items-center justify-center gap-1.5 border-[6px] border-white font-mono text-base shadow-[0_3px_0_rgb(0_0_0/0.08),0_10px_0_rgb(0_0_0/0.16)] transition-[translate,rotate,box-shadow,scale] duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:-translate-y-3 hover:rotate-0 hover:scale-105 hover:shadow-[0_3px_0_rgb(0_0_0/0.08),0_20px_0_rgb(0_0_0/0.16)] sm:size-52 ${SHAPES[i]}`}
+              className={`group @container relative mx-auto flex aspect-square w-full max-w-56 flex-col items-center justify-center gap-1.5 border-[6px] border-white font-mono shadow-[0_3px_0_rgb(0_0_0/0.08),0_10px_0_rgb(0_0_0/0.16)] transition-[translate,rotate,box-shadow,scale] duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:-translate-y-3 hover:rotate-0 hover:scale-105 hover:shadow-[0_3px_0_rgb(0_0_0/0.08),0_20px_0_rgb(0_0_0/0.16)] ${SHAPES[i]}`}
             >
               <span
                 style={{ rotate: `${-TILTS[i] * 1.6}deg` }}
-                className="grid size-[4.5rem] place-items-center rounded-[1.4rem] bg-white shadow-[0_4px_0_rgb(0_0_0/0.15)] transition-[rotate,scale] duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:rotate-[-10deg]! group-hover:scale-110 sm:size-24 sm:rounded-[1.8rem]"
+                className="grid size-[44cqw] place-items-center rounded-[14cqw] bg-white shadow-[0_4px_0_rgb(0_0_0/0.15)] transition-[rotate,scale] duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:rotate-[-10deg]! group-hover:scale-110"
               >
-                <SocialIcon name={s.label} className="size-11 sm:size-14" />
+                <SocialIcon name={s.label} className="size-[27cqw]" />
               </span>
-              <span className="mt-1.5 font-bold">{s.label}</span>
-              <span className="max-w-[86%] text-center text-[0.6rem] leading-tight opacity-75 sm:text-[0.7rem]">
+              <span className="mt-[1cqw] text-[clamp(0.75rem,9cqw,1rem)] font-bold">{s.label}</span>
+              <span className="max-w-[86%] text-center text-[clamp(0.55rem,6.4cqw,0.7rem)] leading-tight opacity-75">
                 {s.handle.split("\n").map((line) => (
                   <span key={line} className="block">
                     {line}

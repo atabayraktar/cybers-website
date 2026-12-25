@@ -11,6 +11,9 @@ type Init =
   | { mode: "demo" }
   | { mode: "error"; message: string };
 
+/** Static hosting has no API routes, so payment can only run in demo mode there. */
+const NO_SERVER = process.env.NEXT_PUBLIC_STATIC_EXPORT === "1";
+
 /**
  * Payment is iyzico's own Checkout Form (their fields, their 3-D Secure); we never see the card.
  * The server starts the form, we mount iyzico's script into #iyzipay-checkout-form, and iyzico
@@ -28,10 +31,11 @@ export function PaymentStep({
   method: DeliveryMethod;
   onDemoPay: () => void;
 }) {
-  const [init, setInit] = useState<Init>({ mode: "loading" });
+  const [init, setInit] = useState<Init>({ mode: NO_SERVER ? "demo" : "loading" });
   const host = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    if (NO_SERVER) return;
     const ctrl = new AbortController();
     const basketId = `B${Date.now().toString(36)}`;
     savePending({ basketId, ids, address, method });
@@ -70,8 +74,7 @@ export function PaymentStep({
     return () => added.forEach((s) => s.remove());
   }, [init]);
 
-  if (init.mode === "loading")
-    return <p className="font-mono text-sm">ödeme formu açılıyor…</p>;
+  if (init.mode === "loading") return <p className="font-mono text-sm">ödeme formu açılıyor…</p>;
   if (init.mode === "error")
     return (
       <p role="alert" className="font-mono text-sm text-[#d92d20]">
@@ -86,7 +89,13 @@ export function PaymentStep({
           eklendiğinde form tam burada açılır.
         </p>
         <p className="text-xs">Demo mod: gerçek tahsilat yapılmaz.</p>
-        <Button type="button" label="demo ödemeyi tamamla" pastel={3} className="self-start" onClick={onDemoPay} />
+        <Button
+          type="button"
+          label="demo ödemeyi tamamla"
+          pastel={3}
+          className="self-start"
+          onClick={onDemoPay}
+        />
       </div>
     );
   return <div ref={host} id="iyzipay-checkout-form" className="responsive min-h-96" />;

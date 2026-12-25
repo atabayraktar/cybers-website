@@ -15,7 +15,8 @@ export function Parallax({ children }: { children: ReactNode }) {
     if (reduced || !ref.current) return;
     gsap.registerPlugin(ScrollTrigger);
     const ctx = gsap.context(() => {
-      ref.current!.querySelectorAll<HTMLElement>("[data-speed]")
+      ref
+        .current!.querySelectorAll<HTMLElement>("[data-speed]")
         .forEach((el) => void (el.style.willChange = "transform"));
       ref.current!.querySelectorAll<HTMLElement>("[data-speed]").forEach((el) => {
         const speed = Number(el.dataset.speed);

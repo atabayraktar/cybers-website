@@ -19,7 +19,7 @@ export function Thanks({ orderId, paymentToken }: { orderId?: string; paymentTok
   const order = useAccount((s) => s.orders.find((o) => o.id === orderId));
   const user = useAuth((s) => s.user);
   return (
-    <div className="lane-pad stickers-alive relative flex flex-col items-start gap-6 overflow-hidden py-16">
+    <div className="lane-pad stickers-alive relative flex flex-col items-start gap-6 overflow-hidden py-16 max-lg:pt-6">
       <Scatter
         spots={[
           { s: Star, at: "right-[8%] top-16", size: 110, angle: 2 },

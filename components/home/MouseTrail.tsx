@@ -23,7 +23,13 @@ export default function MouseTrail({ images }: { images: Img[] }) {
 
   useEffect(() => {
     const hero = a.current?.parentElement;
-    if (!hero || !a.current || !b.current || !len || matchMedia("(prefers-reduced-motion: reduce)").matches)
+    if (
+      !hero ||
+      !a.current ||
+      !b.current ||
+      !len ||
+      matchMedia("(prefers-reduced-motion: reduce)").matches
+    )
       return;
     hero.style.touchAction = "pan-y";
     const layers = [a.current, b.current];

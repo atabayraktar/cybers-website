@@ -11,7 +11,7 @@ export function Hero({ images }: { images: Img[] }) {
       data-surface-on="var(--c-hero-on)"
       className="hero relative isolate min-h-[calc(100dvh-var(--infobar-h))] touch-pan-y bg-hero text-hero-on"
     >
-      <style>{`@media (min-width:64rem) and (prefers-reduced-motion:no-preference){html:not([data-landed]) [data-corner-logo],html:not([data-landed]) [data-side-nav]{opacity:0;visibility:hidden}}`}</style>
+      <style>{`@media (min-width:80rem) and (prefers-reduced-motion:no-preference){html:not([data-landed]) [data-corner-logo],html:not([data-landed]) [data-side-nav]{opacity:0;visibility:hidden}}`}</style>
       <HeroStage images={images} />
     </section>
   );

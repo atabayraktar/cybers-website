@@ -3,6 +3,7 @@ import { useEffect, useRef } from "react";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { useAuth } from "@/lib/store/auth";
 import { useAuthUi } from "@/lib/store/authUi";
+import { lockScroll } from "@/lib/scroll";
 import { ProfilePanel } from "./ProfilePanel";
 
 /**
@@ -33,7 +34,7 @@ export function ProfileMenu({
     const down = (e: PointerEvent) => !root.current?.contains(e.target as Node) && close();
     const key = (e: KeyboardEvent) => e.key === "Escape" && close();
     const sheet = matchMedia("(max-width: 639px)").matches;
-    if (sheet) document.documentElement.style.overflow = "hidden";
+    const unlock = sheet ? lockScroll() : undefined;
     root.current?.querySelector<HTMLElement>('[role="tab"][aria-selected="true"]')?.focus({
       preventScroll: true,
     });
@@ -42,7 +43,7 @@ export function ProfileMenu({
     return () => {
       document.removeEventListener("pointerdown", down);
       document.removeEventListener("keydown", key);
-      if (sheet) document.documentElement.style.overflow = "";
+      unlock?.();
     };
   }, [open]);
 
@@ -74,6 +75,7 @@ export function ProfileMenu({
         role="dialog"
         aria-label="Hesabım"
         inert={!open}
+        data-lenis-prevent
         className={`@container absolute right-0 top-full z-10 mt-2 flex max-h-[min(30rem,calc(100dvh-7rem))] w-[min(24rem,calc(100vw-2rem))] origin-top-right flex-col overflow-y-auto overscroll-contain rounded-(--r) border-2 border-ink bg-page p-4 text-ink transition-[opacity,transform,visibility] duration-200 motion-reduce:transition-none max-sm:fixed max-sm:inset-x-0 max-sm:bottom-0 max-sm:top-(--infobar-h) max-sm:mt-0 max-sm:max-h-none max-sm:w-auto max-sm:origin-bottom max-sm:rounded-none max-sm:border-x-0 max-sm:border-b-0 max-sm:p-5 ${open ? "visible translate-y-0 opacity-100" : "invisible -translate-y-2 opacity-0 max-sm:translate-y-full"}`}
       >
         <div className="mb-3 flex items-center justify-between gap-3">
