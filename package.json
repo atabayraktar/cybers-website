@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "build:static": "node --env-file=.env.static node_modules/next/dist/bin/next build",
+    "build:static": "node --env-file=.env.static node_modules/next/dist/bin/next build && node scripts/fix-segments.mjs",
     "deploy": "npx -y firebase-tools@latest deploy --only hosting",
     "start": "next start",
     "lint": "eslint .",

@@ -1,5 +1,5 @@
 "use client";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef } from "react";
 import type { Category, Product } from "@/lib/api/types";
 import { filterProducts, parseQuery } from "@/lib/shop/query";
@@ -23,7 +23,6 @@ export function ShopView({
   const products = useMemo(() => all.filter((p) => p.published), [all]);
   const categories = useMemo(() => [...cats].sort((a, b) => a.order - b.order), [cats]);
   const sp = useSearchParams();
-  const router = useRouter();
   const pathname = usePathname();
   const favIds = useFavorites((s) => s.ids);
   useHydrated();
@@ -39,7 +38,7 @@ export function ShopView({
     return [Math.floor(Math.min(...prices) / 50) * 50, Math.ceil(Math.max(...prices) / 50) * 50];
   }, [products]);
 
-  // router.replace lands a moment later; quick successive changes must build on each other
+  // useSearchParams catches up a moment later; quick successive changes must build on each other
   const latest = useRef(sp.toString());
   useEffect(() => {
     latest.current = sp.toString();
@@ -54,7 +53,8 @@ export function ShopView({
     const qs = next.toString();
     if (qs === latest.current) return;
     latest.current = qs;
-    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+    // filtering is client-side: update the URL without a navigation, so it is instant and never reloads
+    window.history.replaceState(null, "", qs ? `${pathname}?${qs}` : pathname);
   };
 
   return (
