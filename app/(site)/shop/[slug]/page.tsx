@@ -7,6 +7,7 @@ import { PixelHeart } from "@/components/stickers/PixelHeart";
 import { Scatter } from "@/components/stickers/Scatter";
 import { AddToCart } from "@/components/product/AddToCart";
 import { BottomBar } from "@/components/product/BottomBar";
+import { MoreProducts } from "@/components/product/MoreProducts";
 import { StockNote } from "@/components/product/StockNote";
 import { DesktopImages, MobileGallery } from "@/components/product/ProductImages";
 import { FavoriteButton } from "@/components/shop/FavoriteButton";
@@ -35,9 +36,22 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function Page({ params }: Params) {
   const { slug } = await params;
-  const [p, categories] = await Promise.all([api.getProduct(slug), api.getCategories()]);
+  const [p, categories, all] = await Promise.all([
+    api.getProduct(slug),
+    api.getCategories(),
+    api.getProducts(),
+  ]);
   if (!p) notFound();
   const cat = categories.find((c) => c.id === p.categoryId);
+  // the ones listed after this product, its own category first
+  const at = all.findIndex((x) => x.id === p.id);
+  const others = [...all.slice(at + 1), ...all.slice(0, at)].filter(
+    (x) => x.published && x.stock > 0,
+  );
+  const more = [
+    ...others.filter((x) => x.categoryId === p.categoryId),
+    ...others.filter((x) => x.categoryId !== p.categoryId),
+  ].slice(0, 4);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -128,6 +142,7 @@ export default async function Page({ params }: Params) {
           </section>
         </div>
       </div>
+      <MoreProducts products={more} />
       <BottomBar product={p} />
     </div>
   );

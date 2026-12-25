@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { categories } from "@/lib/api/mock/categories";
 import { products } from "@/lib/api/mock/products";
-import { filterProducts, parseQuery } from "./query";
+import { filterProducts, parseQuery, toggleSlug } from "./query";
 
 const run = (sp: Record<string, string>, favs: string[] = []) =>
   filterProducts(products, parseQuery(sp), favs, categories);
@@ -34,4 +34,9 @@ describe("shop query", () => {
     expect(run({ favoriler: "1" }, [products[2].id]).map((p) => p.id)).toEqual([products[2].id]);
     expect(run({ favoriler: "1" })).toEqual([]);
   });
+});
+
+it("toggles a category in and out of the selection", () => {
+  expect(toggleSlug(["bardak"], "kupa")).toEqual(["bardak", "kupa"]);
+  expect(toggleSlug(["bardak", "kupa"], "bardak")).toEqual(["kupa"]);
 });

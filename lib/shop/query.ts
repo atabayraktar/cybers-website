@@ -28,6 +28,10 @@ export function parseQuery(sp: Record<string, string | undefined>): ShopQuery {
   };
 }
 
+/** Adds the slug to the selection, or takes it out. */
+export const toggleSlug = (slugs: string[], slug: string) =>
+  slugs.includes(slug) ? slugs.filter((s) => s !== slug) : [...slugs, slug];
+
 export function filterProducts(
   products: Product[],
   q: ShopQuery,

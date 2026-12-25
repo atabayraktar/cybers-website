@@ -52,6 +52,8 @@ export function EventBox({
   past: boolean;
 }) {
   const v = VARIANTS[index % VARIANTS.length];
+  /** Row layout zigzags: every second box has its photo on the right. */
+  const flip = index % 2 === 1;
   const hover = hoverSlot(slot, [CREAM, ...near]);
   const hl = pickSlot(slot + 3 + (index % 4), [slot, hover, CREAM]);
   const date = new Date(`${e.date}T00:00:00`).toLocaleDateString("tr-TR", {
@@ -87,14 +89,18 @@ export function EventBox({
       className={`relative min-w-0 overflow-hidden border-b-2 border-ink bg-(--bg) px-(--gutter) py-6 text-(--fg) cols:border-l-2 cols:p-8 cols:max-lg:first:border-l-0 ${rowStart ? "lg:-ml-(--lane) lg:border-l-0! lg:pl-[calc(var(--lane)+2rem)]!" : ""} ${past ? "opacity-50 grayscale" : "group transition-[background-color,color] duration-300 hover:bg-(--bg-h) hover:text-(--fg-h)"}`}
     >
       {past && (
-        <span className="absolute left-3 top-4 z-20 cols:left-auto cols:right-4 rotate-6 bg-ink px-2.5 py-1.5 font-mono text-xs text-white">
+        <span
+          className={`absolute ${flip ? "right-3" : "left-3"} top-4 z-20 cols:left-auto cols:right-4 rotate-6 bg-ink px-2.5 py-1.5 font-mono text-xs text-white`}
+        >
           <ScrambleText text="geçti" trigger="inView" />
         </span>
       )}
-      {/* rows: photo left, text right; `cols`: photo on top */}
-      <div className="grid h-full grid-cols-[32%_minmax(0,1fr)] items-center gap-x-5 font-mono text-xs sm:grid-cols-[min(26%,13rem)_minmax(0,1fr)] sm:gap-x-10 sm:text-sm cols:flex cols:flex-col cols:items-stretch">
+      {/* rows: photo and text side by side, alternating; `cols`: photo on top */}
+      <div
+        className={`grid h-full items-center gap-x-5 font-mono text-xs sm:gap-x-10 sm:text-sm cols:flex cols:flex-col cols:items-stretch ${flip ? "grid-cols-[minmax(0,1fr)_32%] sm:grid-cols-[minmax(0,1fr)_min(26%,13rem)]" : "grid-cols-[32%_minmax(0,1fr)] sm:grid-cols-[min(26%,13rem)_minmax(0,1fr)]"}`}
+      >
         <div
-          className={`relative aspect-square w-full overflow-hidden border-4 border-white shadow-[0_6px_0_rgb(0_0_0/0.18)] transition-[translate,scale,box-shadow] duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:-translate-y-2 group-hover:scale-[1.04] group-hover:shadow-[0_12px_0_rgb(0_0_0/0.18)] ${v.shape} ${v.mask}`}
+          className={`relative aspect-square w-full overflow-hidden border-4 border-white shadow-[0_6px_0_rgb(0_0_0/0.18)] transition-[translate,scale,box-shadow] duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:-translate-y-2 group-hover:scale-[1.04] group-hover:shadow-[0_12px_0_rgb(0_0_0/0.18)] ${v.shape} ${v.mask} ${flip ? "order-last cols:order-none" : ""}`}
         >
           <Image
             src={e.image ?? FALLBACK[index % FALLBACK.length]}

@@ -1,6 +1,6 @@
 "use client";
 import { usePathname, useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useRef } from "react";
+import { useMemo, useSyncExternalStore } from "react";
 import type { Category, Product } from "@/lib/api/types";
 import { filterProducts, parseQuery } from "@/lib/shop/query";
 import { useFavorites } from "@/lib/store/favorites";
@@ -10,6 +10,21 @@ import { CategoryList } from "./CategoryList";
 import { CategoryPicker } from "./CategoryPicker";
 import { FilterBar } from "./FilterBar";
 import { ProductGrid } from "./ProductGrid";
+
+const FILTER_EVENT = "shop:filter";
+const subscribe = (cb: () => void) => {
+  window.addEventListener(FILTER_EVENT, cb);
+  return () => window.removeEventListener(FILTER_EVENT, cb);
+};
+
+/** Marks the page for a moment so the transition the URL change starts plays no animation (globals.css). */
+let still: ReturnType<typeof setTimeout> | undefined;
+function holdPageStill() {
+  const root = document.documentElement;
+  root.dataset.filtering = "";
+  clearTimeout(still);
+  still = setTimeout(() => delete root.dataset.filtering, 500);
+}
 
 export function ShopView({
   products: serverProducts,
@@ -26,7 +41,17 @@ export function ShopView({
   const pathname = usePathname();
   const favIds = useFavorites((s) => s.ids);
   useHydrated();
-  const query = useMemo(() => parseQuery(Object.fromEntries(sp)), [sp]);
+  /* Read from the address bar, not from `sp`: that one updates in a React transition, which is a
+     beat late. `sp` still re-renders us on real navigations. */
+  const search = useSyncExternalStore(
+    subscribe,
+    () => window.location.search.slice(1),
+    () => sp.toString(),
+  );
+  const query = useMemo(
+    () => parseQuery(Object.fromEntries(new URLSearchParams(search))),
+    [search],
+  );
   const list = useMemo(
     () => filterProducts(products, query, favIds, categories),
     [products, query, favIds, categories],
@@ -38,47 +63,35 @@ export function ShopView({
     return [Math.floor(Math.min(...prices) / 50) * 50, Math.ceil(Math.max(...prices) / 50) * 50];
   }, [products]);
 
-  // useSearchParams catches up a moment later; quick successive changes must build on each other
-  const latest = useRef(sp.toString());
-  useEffect(() => {
-    latest.current = sp.toString();
-  }, [sp]);
-
   const setParams = (patch: Record<string, string | undefined>) => {
-    const next = new URLSearchParams(latest.current);
+    const next = new URLSearchParams(window.location.search);
     for (const [key, value] of Object.entries(patch)) {
       if (value) next.set(key, value);
       else next.delete(key);
     }
     const qs = next.toString();
-    if (qs === latest.current) return;
-    latest.current = qs;
+    if (qs === new URLSearchParams(window.location.search).toString()) return;
     // filtering is client-side: update the URL without a navigation, so it is instant and never reloads
     window.history.replaceState(null, "", qs ? `${pathname}?${qs}` : pathname);
+    holdPageStill();
+    window.dispatchEvent(new Event(FILTER_EVENT));
   };
+
+  const setCategories = (slugs: string[]) => setParams({ kategori: slugs.join(",") });
 
   return (
     // sticky offsets sit just under the info bar, level with the fixed header icons
     <div className="grid gap-6 max-sm:gap-2 land:gap-2 lg:grid-cols-[13rem_1fr] lg:gap-10">
       {/* min-w-0: grid items default to min-content width, so the category row would stretch the page */}
       <div className="min-w-0 lg:sticky lg:top-[calc(var(--infobar-h)+0.75rem)] lg:self-start">
-        <CategoryList
-          categories={categories}
-          active={query.kategori}
-          onSelect={(slug) => setParams({ kategori: slug })}
-        />
+        <CategoryList categories={categories} active={query.kategori} onChange={setCategories} />
         <CategoryPicker
           categories={categories}
           active={query.kategori}
-          count={list.length}
-          onToggle={(slug) => {
-            const now = parseQuery(
-              Object.fromEntries(new URLSearchParams(latest.current)),
-            ).kategori;
-            const next = now.includes(slug) ? now.filter((s) => s !== slug) : [...now, slug];
-            setParams({ kategori: next.join(",") });
-          }}
-          onClear={() => setParams({ kategori: undefined })}
+          countFor={(kategori) =>
+            filterProducts(products, { ...query, kategori }, favIds, categories).length
+          }
+          onChange={setCategories}
         />
       </div>
       <div className="flex min-w-0 flex-col gap-4">

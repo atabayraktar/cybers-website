@@ -1,15 +1,17 @@
 import type { Category } from "@/lib/api/types";
+import { toggleSlug } from "@/lib/shop/query";
 import { POOL_SIZE } from "@/lib/theme/palette";
 import { chip, chipOn, chipRest, slotStyle } from "./Popover";
 
+/** Tablets and desktop: every chip toggles, so several can be on; "Tüm ürünler" clears. */
 export function CategoryList({
   categories,
   active,
-  onSelect,
+  onChange,
 }: {
   categories: Category[];
   active: string[];
-  onSelect: (slug?: string) => void;
+  onChange: (slugs: string[]) => void;
 }) {
   const all = [{ slug: undefined, name: "Tüm ürünler" }, ...categories];
   return (
@@ -24,8 +26,8 @@ export function CategoryList({
           <button
             key={c.slug ?? "all"}
             type="button"
-            aria-current={on ? "true" : undefined}
-            onClick={() => onSelect(c.slug)}
+            aria-pressed={on}
+            onClick={() => onChange(c.slug ? toggleSlug(active, c.slug) : [])}
             style={slotStyle((i * 3 + 2) % POOL_SIZE)}
             className={`${chip} shrink-0 snap-start max-lg:px-3 lg:justify-start ${on ? chipOn : chipRest}`}
           >

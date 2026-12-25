@@ -251,6 +251,15 @@ html.cursor-dot-on select {
     240ms ease both fade-in,
     320ms steps(2, end) both vt-glitch;
 }
+/* Shop filters change the URL, which also starts a page transition: keep the page still for those. */
+html[data-filtering]::view-transition-group(*),
+html[data-filtering]::view-transition-image-pair(*),
+html[data-filtering]::view-transition-new(*) {
+  animation: none;
+}
+html[data-filtering]::view-transition-old(*) {
+  display: none;
+}
 @keyframes vt-glitch {
   0% {
     clip-path: inset(0 0 70% 0);
