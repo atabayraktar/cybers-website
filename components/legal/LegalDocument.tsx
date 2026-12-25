@@ -7,7 +7,7 @@ export function LegalDocument({ doc }: { doc: LegalDoc }) {
       {doc.sections.map((s) => (
         <section key={s.heading}>
           <h3 className="mb-1 font-display text-xl">{s.heading}</h3>
-          <p>{s.body}</p>
+          <p className="whitespace-pre-line [overflow-wrap:anywhere]">{s.body}</p>
         </section>
       ))}
     </div>

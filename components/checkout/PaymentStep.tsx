@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import type { DeliveryMethod } from "@/lib/cart/calc";
@@ -13,6 +14,16 @@ type Init =
 
 /** Static hosting has no API routes, so payment can only run in demo mode there. */
 const NO_SERVER = process.env.NEXT_PUBLIC_STATIC_EXPORT === "1";
+
+const PayLogo = () => (
+  <Image
+    src="/payment/iyzico-ile-ode.svg"
+    alt="iyzico ile Öde"
+    width={210}
+    height={31}
+    className="h-auto w-[13rem] max-w-full"
+  />
+);
 
 /**
  * Payment is iyzico's own Checkout Form (their fields, their 3-D Secure); we never see the card.
@@ -84,6 +95,7 @@ export function PaymentStep({
   if (init.mode === "demo")
     return (
       <div className="flex flex-col gap-4 rounded-(--r) border-2 border-dashed border-ink p-5 font-mono text-sm">
+        <PayLogo />
         <p>
           Kart bilgileri iyzico&apos;nun güvenli ödeme formunda girilir. iyzico anahtarları
           eklendiğinde form tam burada açılır.
@@ -98,5 +110,10 @@ export function PaymentStep({
         />
       </div>
     );
-  return <div ref={host} id="iyzipay-checkout-form" className="responsive min-h-96" />;
+  return (
+    <div className="flex flex-col gap-4">
+      <PayLogo />
+      <div ref={host} id="iyzipay-checkout-form" className="responsive min-h-96" />
+    </div>
+  );
 }

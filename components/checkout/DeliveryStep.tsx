@@ -1,10 +1,11 @@
 "use client";
 import { Button } from "@/components/ui/Button";
 import { EXPRESS_SHIPPING, deliveryFee, formatTL, type DeliveryMethod } from "@/lib/cart/calc";
+import { DELIVERY } from "@/lib/seller";
 
 const options: { id: DeliveryMethod; label: string; note: string }[] = [
-  { id: "standard", label: "Standart kargo", note: "3-5 iş günü (mock)" },
-  { id: "express", label: "Hızlı kargo", note: "1-2 iş günü (mock)" },
+  { id: "standard", label: "Standart kargo", note: DELIVERY.standard },
+  { id: "express", label: "Hızlı kargo", note: DELIVERY.express },
 ];
 
 export function DeliveryStep({
@@ -37,7 +38,8 @@ export function DeliveryStep({
                 className="size-4 accent-black"
               />
               <span className="flex-1">
-                {o.label} <span className="text-xs">· {o.note}</span>
+                {o.label}
+                {!o.note.startsWith("[") && <span className="text-xs"> · {o.note}</span>}
               </span>
               <span>{fee === 0 ? "ücretsiz" : formatTL(fee)}</span>
             </label>
