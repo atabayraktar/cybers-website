@@ -1,11 +1,9 @@
-import { Burst } from "@/components/stickers/Burst";
 import { CatPaw } from "@/components/stickers/CatPaw";
 import { CrumpledCup } from "@/components/stickers/CrumpledCup";
 import { PotteryWheel } from "@/components/stickers/PotteryWheel";
 import { Scatter } from "@/components/stickers/Scatter";
 import { Smiley } from "@/components/stickers/Smiley";
 import { Star } from "@/components/stickers/Star";
-import { ScrambleText } from "@/components/ui/ScrambleText";
 import type { EventItem } from "@/lib/api/types";
 import { isPast, sortEvents } from "@/lib/events/sort";
 import { CREAM_SLOT, pickSlots, SLOT } from "@/lib/theme/slots";
@@ -28,18 +26,9 @@ export function Events({ events }: { events: EventItem[] }) {
       data-surface-on="var(--c-events-on)"
       className="relative overflow-hidden bg-events text-events-on"
     >
-      <Scatter
-        surface={SLOT.events}
-        spots={[
-          { s: Star, at: "right-[16%] top-6", size: 96, angle: 5 },
-          { s: Burst, at: "right-[30%] top-16", size: 64, angle: 9, desktop: true },
-        ]}
-      />
-      <h2 className="lane-pad relative z-10 py-14 land:py-8 font-display text-[clamp(2.5rem,8vw,7rem)] leading-none">
-        <ScrambleText text="etkinlikler" trigger="inView" />
-      </h2>
+      <h2 className="sr-only">etkinlikler</h2>
       {list.length === 0 ? (
-        <div className="lane-pad relative flex min-h-96 flex-col items-center justify-center gap-4 pb-24 text-center">
+        <div className="lane-pad relative flex min-h-96 flex-col items-center justify-center gap-4 py-24 text-center">
           <Scatter
             surface={SLOT.events}
             spots={[

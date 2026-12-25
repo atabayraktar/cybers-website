@@ -8,7 +8,13 @@ export const setLenis = (l: Lenis | null) => {
 export function scrollToSection(id: string) {
   const el = id === "hero" ? document.body : document.getElementById(id);
   if (!el) return;
-  const y = id === "hero" ? 0 : el.getBoundingClientRect().top + window.scrollY;
+  // scroll-margin-top (globals.css) keeps the section clear of the fixed info bar
+  const y =
+    id === "hero"
+      ? 0
+      : el.getBoundingClientRect().top +
+        window.scrollY -
+        (parseFloat(getComputedStyle(el).scrollMarginTop) || 0);
   if (lenis) lenis.scrollTo(y);
   else
     window.scrollTo({

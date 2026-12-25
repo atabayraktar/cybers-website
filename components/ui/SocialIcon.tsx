@@ -22,7 +22,10 @@ export function SocialIcon({
         name === "Shopier" ? (
           <path fill="currentColor" fillRule="evenodd" d={`${SHOPIER_TILE}${SHOPIER_S}`} />
         ) : (
-          <path fill="currentColor" d={{ Instagram: INSTAGRAM, TikTok: TIKTOK, Mail: GMAIL }[name]} />
+          <path
+            fill="currentColor"
+            d={{ Instagram: INSTAGRAM, TikTok: TIKTOK, Mail: GMAIL }[name]}
+          />
         )
       ) : (
         <>
@@ -41,11 +44,12 @@ export function SocialIcon({
             </>
           )}
           {name === "TikTok" && (
-            <>
+            // the colour ghosts are offset, so shrink the mark a little or the viewBox cuts its foot
+            <g transform="translate(0.84 0.84) scale(0.93)">
               <path fill="#25f4ee" d={TIKTOK} transform="translate(-0.7 -0.5)" />
               <path fill="#fe2c55" d={TIKTOK} transform="translate(0.7 0.5)" />
               <path fill="#000" d={TIKTOK} />
-            </>
+            </g>
           )}
           {name === "Mail" && (
             <>

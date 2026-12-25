@@ -169,6 +169,10 @@ body {
 }
 
 /* Content clears the fixed nav lane on lg+; the section background behind it stays full-bleed. */
+/* Jumps from the menu stop just under the fixed info bar. */
+[data-section] {
+  scroll-margin-top: calc(var(--infobar-h) - 2px);
+}
 .lane-pad {
   padding-inline: var(--gutter);
 }

@@ -35,8 +35,8 @@ export default async function Home() {
       <Hero images={content.heroImages} />
       <LiveShowcase products={showcase} />
       <LiveAbout notes={content.aboutNotes} />
-      <Contact />
       <LiveEvents events={events} />
+      <Contact />
     </>
   );
 }

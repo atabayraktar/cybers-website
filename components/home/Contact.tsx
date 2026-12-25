@@ -4,7 +4,6 @@ import { Scatter, type Spot } from "@/components/stickers/Scatter";
 import { Smiley } from "@/components/stickers/Smiley";
 import { Star } from "@/components/stickers/Star";
 import { SocialIcon } from "@/components/ui/SocialIcon";
-import { ScrambleText } from "@/components/ui/ScrambleText";
 import { SOCIALS } from "@/lib/site";
 import { CREAM_SLOT, pickSlots, SLOT } from "@/lib/theme/slots";
 
@@ -36,12 +35,10 @@ export function Contact() {
       id="iletisim"
       data-section="iletisim"
       data-surface-on="var(--c-contact-on)"
-      className="lane-pad relative flex flex-col gap-10 overflow-hidden bg-contact py-20 land:gap-5 land:py-10 lg:min-h-[44rem] text-contact-on"
+      className="lane-pad relative flex flex-col gap-10 overflow-hidden bg-contact py-20 land:gap-5 land:py-10 text-contact-on"
     >
       <Scatter spots={SPOTS} surface={SLOT.contact} />
-      <h2 className="relative z-10 font-display text-[clamp(2.5rem,8vw,7rem)] leading-none">
-        <ScrambleText text="bize ulaşın" trigger="inView" />
-      </h2>
+      <h2 className="sr-only">bize ulaşın</h2>
       <ul className="relative z-10 grid grid-cols-2 items-start gap-x-4 gap-y-8 sm:max-w-[64rem] sm:grid-cols-4 sm:gap-x-[3%] sm:pt-6 land:max-w-[46rem] land:pt-2">
         {SOCIALS.map((s, i) => (
           <li key={s.label} className={i % 2 ? "sm:mt-[18%]" : ""}>

@@ -12,7 +12,7 @@ export function CardMeta({ name, price }: { name: string; price: number }) {
     <div className="@container">
       <div className="flex flex-col items-start gap-1.5 px-3 pt-1 pb-3 @min-[12rem]:flex-row @min-[12rem]:justify-between @min-[12rem]:gap-3 @min-[14rem]:px-4 @min-[14rem]:pb-4">
         <h3 className="line-clamp-2 min-h-[2lh] min-w-0 text-sm leading-snug font-medium text-pretty @min-[14rem]:text-[15px]">
-          {name}
+          <ScrambleText text={name} trigger="inView" />
         </h3>
         <span className="shrink-0 rounded-(--r) bg-ink px-2 py-1 font-mono text-xs leading-none font-medium tracking-[0.02em] text-page tabular-nums @min-[14rem]:text-[13px]">
           <ScrambleText text={formatTL(price)} trigger="inView" />

@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { POOL_SIZE } from "@/lib/theme/palette";
 import { scrollToSection } from "@/lib/scroll";
@@ -10,6 +10,8 @@ import { NAV } from "@/lib/site";
 export function SideNav() {
   const pathname = usePathname();
   const [section, setSection] = useState("hero");
+  /* A clicked item stays lit until the visitor scrolls: a short last section may never reach mid-screen. */
+  const picked = useRef(false);
 
   useEffect(() => {
     if (pathname !== "/") return;
@@ -17,12 +19,24 @@ export function SideNav() {
     const io = new IntersectionObserver(
       (entries) =>
         entries.forEach(
-          (e) => e.isIntersecting && setSection((e.target as HTMLElement).dataset.section!),
+          (e) =>
+            e.isIntersecting &&
+            !picked.current &&
+            setSection((e.target as HTMLElement).dataset.section!),
         ),
       { rootMargin: "-45% 0px -50% 0px" },
     );
     els.forEach((el) => io.observe(el));
-    return () => io.disconnect();
+    const release = () => {
+      picked.current = false;
+    };
+    const events = ["wheel", "touchmove", "keydown"] as const;
+    events.forEach((n) => addEventListener(n, release, { passive: true }));
+    return () => {
+      io.disconnect();
+      release();
+      events.forEach((n) => removeEventListener(n, release));
+    };
   }, [pathname]);
 
   const isActive = (item: (typeof NAV)[number]) =>
@@ -52,6 +66,8 @@ export function SideNav() {
             onClick={(e) => {
               if (pathname === "/" && item.section) {
                 e.preventDefault();
+                picked.current = true;
+                setSection(item.section);
                 scrollToSection(item.section);
               }
             }}

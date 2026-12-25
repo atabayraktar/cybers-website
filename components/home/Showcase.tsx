@@ -4,9 +4,7 @@ import { ProductLink } from "@/components/product/ProductLink";
 import { Burst } from "@/components/stickers/Burst";
 import { CatPaw } from "@/components/stickers/CatPaw";
 import { Scatter } from "@/components/stickers/Scatter";
-import { Star } from "@/components/stickers/Star";
 import { Button } from "@/components/ui/Button";
-import { ScrambleText } from "@/components/ui/ScrambleText";
 import { Tilt } from "@/components/ui/Tilt";
 import type { Product } from "@/lib/api/types";
 import { CardMeta } from "@/components/shop/CardMeta";
@@ -27,12 +25,8 @@ export function Showcase({ products }: { products: Product[] }) {
           { s: CatPaw, at: "right-[22%] top-24", size: 60, angle: 14, desktop: true },
         ]}
       />
-      <div className="relative z-10 flex flex-wrap items-center gap-4">
-        <h2 className="font-display text-[clamp(2.5rem,8vw,7rem)] leading-none">
-          <ScrambleText text="vitrin" trigger="inView" />
-        </h2>
-        <Star size={80} angle={3} />
-      </div>
+      {/* section titles live in the header menu only; these stay for screen readers */}
+      <h2 className="sr-only">vitrin</h2>
       <ul className="relative z-10 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:gap-5">
         {products.map((p) => {
           const slot = productSlot(p.id);
