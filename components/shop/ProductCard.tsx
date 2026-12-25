@@ -36,7 +36,7 @@ export function ProductCard({
           <ViewTransition name={`product-${p.id}`} share="morph" default="none">
             <div
               data-vt
-              className={`relative aspect-[4/5] land:aspect-square ${soldOut ? "grayscale" : ""}`}
+              className={`relative aspect-[4/5] max-sm:aspect-[10/11] land:aspect-square ${soldOut ? "grayscale" : ""}`}
             >
               <div
                 data-tilt-target
@@ -47,7 +47,12 @@ export function ProductCard({
                   alt={p.images[0].alt}
                   fill
                   sizes="(min-width:1024px) 20vw, 50vw"
-                  className={p.images[0].transparent ? "object-contain p-[12%]" : "object-cover"}
+                  className={
+                    // phones: extra room on top, so the heart never sits on the product
+                    p.images[0].transparent
+                      ? "object-contain p-[12%] max-sm:pt-[3.4rem] max-sm:pb-[2%] land:pt-[3.4rem] land:pb-[2%]"
+                      : "object-cover"
+                  }
                 />
               </div>
             </div>

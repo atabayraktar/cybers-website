@@ -47,7 +47,10 @@ export function Showcase({ products }: { products: Product[] }) {
                   className="block rounded-(--r) bg-(--rest) text-(--on) transition-[background-color,color,scale] duration-200 hover:bg-(--hover) hover:text-(--hover-on) active:scale-[0.97]"
                 >
                   <ViewTransition name={`product-${p.id}`} share="morph" default="none">
-                    <div className="relative aspect-[4/5] land:aspect-square" data-vt>
+                    <div
+                      className="relative aspect-[4/5] max-sm:aspect-[10/11] land:aspect-square"
+                      data-vt
+                    >
                       <div
                         data-tilt-target
                         className={`absolute will-change-transform ${p.images[0].transparent ? "inset-0" : "inset-[7%] overflow-hidden rounded-(--r) shadow-[0_6px_0_rgb(0_0_0/0.12)]"}`}
