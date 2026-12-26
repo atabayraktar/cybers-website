@@ -46,7 +46,7 @@ export type BasketItem = {
   itemType: "PHYSICAL" | "VIRTUAL";
   price: string;
 };
-type Address = { contactName: string; city: string; country: string; address: string; zipCode: string };
+type Address = { contactName: string; city: string; country: string; address: string };
 
 export type InitRequest = {
   conversationId: string;
@@ -63,7 +63,6 @@ export type InitRequest = {
     registrationAddress: string;
     city: string;
     country: string;
-    zipCode: string;
     ip: string;
   };
   address: Address;

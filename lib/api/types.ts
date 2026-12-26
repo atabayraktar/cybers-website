@@ -34,7 +34,6 @@ export type Address = {
   city: string;
   district: string;
   line: string;
-  postalCode: string;
   isDefault?: boolean;
 };
 export type OrderItem = { productId: string; name: string; price: number; image: string };

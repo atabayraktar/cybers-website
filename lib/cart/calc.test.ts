@@ -5,7 +5,6 @@ import {
   freeShippingRemaining,
   shippingFee,
   subtotal,
-  total,
 } from "./calc";
 
 describe("cart calc", () => {
@@ -16,9 +15,8 @@ describe("cart calc", () => {
     expect(shippingFee(T + 1)).toBe(0);
     expect(shippingFee(0)).toBe(0);
   });
-  it("computes remaining and total", () => {
+  it("computes what is left for free shipping", () => {
     expect(freeShippingRemaining(1000)).toBe(T - 1000);
     expect(freeShippingRemaining(T + 50)).toBe(0);
-    expect(total(1000)).toBe(1000 + STANDARD_SHIPPING);
   });
 });

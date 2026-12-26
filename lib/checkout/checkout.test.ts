@@ -45,7 +45,6 @@ describe("checkout rules", () => {
         city: "İstanbul",
         district: "Kadıköy",
         line: "Moda Cad. No 4",
-        postalCode: "34710",
       }),
     ).toEqual({});
   });

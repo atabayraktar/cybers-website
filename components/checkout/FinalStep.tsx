@@ -20,8 +20,7 @@ export function FinalStep({
   return (
     <div className="flex flex-col gap-4 font-mono text-sm">
       <p>
-        <strong>{address.fullName}</strong>, {address.line}, {address.district} / {address.city}{" "}
-        {address.postalCode}
+        <strong>{address.fullName}</strong>, {address.line}, {address.district} / {address.city}
         <br />
         {method}
       </p>

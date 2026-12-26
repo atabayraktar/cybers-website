@@ -20,12 +20,14 @@ export function AddressForm({ value, errors, onChange, showEmail = true }: Props
   );
   return (
     <div className="grid gap-4 sm:grid-cols-2">
-      {f("fullName", "ad soyad", { autoComplete: "name" })}
+      {f("fullName", "ad soyad", {
+        autoComplete: "name",
+        className: showEmail ? "sm:col-span-2" : "",
+      })}
       {showEmail && f("email", "e-posta", { type: "email", autoComplete: "email" })}
       {f("phone", "telefon", { type: "tel", autoComplete: "tel" })}
       {f("city", "il", { autoComplete: "address-level1" })}
       {f("district", "ilçe", { autoComplete: "address-level2" })}
-      {f("postalCode", "posta kodu", { inputMode: "numeric", autoComplete: "postal-code" })}
       <div className="sm:col-span-2">
         {f("line", "açık adres", { autoComplete: "street-address" })}
       </div>

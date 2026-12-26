@@ -6,7 +6,6 @@ export const isFreeShipping = (sub: number) => sub >= FREE_SHIPPING_THRESHOLD;
 export const freeShippingRemaining = (sub: number) => Math.max(0, FREE_SHIPPING_THRESHOLD - sub);
 export const shippingFee = (sub: number) =>
   sub === 0 || isFreeShipping(sub) ? 0 : STANDARD_SHIPPING;
-export const total = (sub: number) => sub + shippingFee(sub);
 export const formatTL = (n: number) => `${n.toLocaleString("tr-TR")} TL`;
 
 export const EXPRESS_SHIPPING = 190;

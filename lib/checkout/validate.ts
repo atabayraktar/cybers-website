@@ -5,7 +5,6 @@ export type AddressInput = {
   city: string;
   district: string;
   line: string;
-  postalCode: string;
 };
 export type AddressErrors = Partial<Record<keyof AddressInput, string>>;
 
@@ -16,7 +15,6 @@ export const emptyAddress: AddressInput = {
   city: "",
   district: "",
   line: "",
-  postalCode: "",
 };
 
 export const isEmail = (s: string) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s.trim());
@@ -29,6 +27,5 @@ export function validateAddress(a: AddressInput, needEmail = true): AddressError
   if (!a.city.trim()) e.city = "İl gerekli.";
   if (!a.district.trim()) e.district = "İlçe gerekli.";
   if (a.line.trim().length < 8) e.line = "Açık adresi biraz daha ayrıntılı yaz.";
-  if (!/^\d{5}$/.test(a.postalCode.trim())) e.postalCode = "Posta kodu 5 haneli olmalı.";
   return e;
 }

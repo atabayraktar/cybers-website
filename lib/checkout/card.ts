@@ -22,10 +22,10 @@ export function toRetained(input: CardInput): Omit<SavedCard, "id"> {
 export function validateCard(c: CardInput): CardErrors {
   const e: CardErrors = {};
   const n = digits(c.number);
-  if (n.length < 15 || n.length > 16) e.number = "Kart numarası 15 veya 16 haneli olmalı.";
+  if (n.length < 15 || n.length > 16) e.number = "15-16 hane yaz.";
   if (c.holder.trim().length < 3) e.holder = "Kart üzerindeki adı yaz.";
   const m = /^(\d{2})\s*\/\s*(\d{2})$/.exec(c.expiry.trim());
-  if (!m || +m[1] < 1 || +m[1] > 12) e.expiry = "Son kullanma tarihi AA/YY biçiminde olmalı.";
-  if (!/^\d{3,4}$/.test(c.cvc)) e.cvc = "CVC 3 veya 4 haneli olmalı.";
+  if (!m || +m[1] < 1 || +m[1] > 12) e.expiry = "AA/YY yaz.";
+  if (!/^\d{3,4}$/.test(c.cvc)) e.cvc = "3-4 hane yaz.";
   return e;
 }

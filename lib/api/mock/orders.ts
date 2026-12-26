@@ -7,7 +7,6 @@ const address = {
   city: "[il]",
   district: "[ilçe]",
   line: "[açık adres]",
-  postalCode: "[posta kodu]",
 };
 
 export const orders: Order[] = [

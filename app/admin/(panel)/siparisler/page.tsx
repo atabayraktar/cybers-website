@@ -18,8 +18,8 @@ function Row({ o }: { o: Order }) {
       <div className="mt-3 flex flex-col gap-3">
         <p>{o.items.map((i) => i.name).join(", ")}</p>
         <p>
-          {o.address.fullName}, {o.address.line}, {o.address.district}/{o.address.city}{" "}
-          {o.address.postalCode}, {o.address.phone}
+          {o.address.fullName}, {o.address.line}, {o.address.district}/{o.address.city},{" "}
+          {o.address.phone}
         </p>
         <label className="flex max-w-xs flex-col gap-1">
           Durum

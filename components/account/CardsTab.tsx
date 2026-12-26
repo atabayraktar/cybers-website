@@ -44,24 +44,23 @@ export function CardsTab() {
           onChange={set("holder")}
           error={errors.holder}
         />
-        <Field
-          label="son kullanma (AA/YY)"
-          autoComplete="cc-exp"
-          value={v.expiry}
-          onChange={set("expiry")}
-          error={errors.expiry}
-        />
-        <Field
-          label="cvc"
-          inputMode="numeric"
-          autoComplete="cc-csc"
-          value={v.cvc}
-          onChange={set("cvc")}
-          error={errors.cvc}
-        />
-        <p className="font-mono text-xs sm:col-span-2">
-          Sadece kart markası ve son 4 hane saklanır.
-        </p>
+        <div className="grid grid-cols-2 gap-3">
+          <Field
+            label="tarih (AA/YY)"
+            autoComplete="cc-exp"
+            value={v.expiry}
+            onChange={set("expiry")}
+            error={errors.expiry}
+          />
+          <Field
+            label="cvc"
+            inputMode="numeric"
+            autoComplete="cc-csc"
+            value={v.cvc}
+            onChange={set("cvc")}
+            error={errors.cvc}
+          />
+        </div>
         <div className="flex gap-2">
           <Button type="submit" label="kaydet" pastel={3} />
           <Button

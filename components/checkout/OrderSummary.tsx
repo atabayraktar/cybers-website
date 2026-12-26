@@ -34,17 +34,17 @@ export function OrderSummary({
               />
             </ViewTransition>
             <span className="flex-1">{p.name}</span>
-            <span>{formatTL(p.price)}</span>
+            <span className="whitespace-nowrap text-base font-bold">{formatTL(p.price)}</span>
           </li>
         ))}
       </ul>
-      <dl className="mt-5 grid grid-cols-[1fr_auto] gap-y-1 border-t-2 border-ink pt-4 font-mono text-sm">
+      <dl className="mt-5 grid grid-cols-[1fr_auto] items-baseline gap-y-2 border-t-2 border-ink pt-4 font-mono text-sm">
         <dt>ara toplam</dt>
-        <dd>{formatTL(sub)}</dd>
+        <dd className="text-right text-base font-bold">{formatTL(sub)}</dd>
         <dt>kargo</dt>
-        <dd>{fee === 0 ? "ücretsiz" : formatTL(fee)}</dd>
-        <dt className="font-bold">toplam</dt>
-        <dd className="font-bold">{formatTL(sub + fee)}</dd>
+        <dd className="text-right text-base font-bold">{fee === 0 ? "ücretsiz" : formatTL(fee)}</dd>
+        <dt className="text-base font-bold">toplam</dt>
+        <dd className="text-right text-3xl font-bold">{formatTL(sub + fee)}</dd>
       </dl>
     </aside>
   );

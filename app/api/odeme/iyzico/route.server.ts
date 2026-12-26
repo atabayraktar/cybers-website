@@ -29,7 +29,6 @@ export async function POST(req: Request) {
     city: a.city,
     country: "Turkey",
     address: place,
-    zipCode: a.postalCode,
   };
   const r = await initCheckoutForm({
     conversationId: b.basketId,
@@ -47,7 +46,6 @@ export async function POST(req: Request) {
       registrationAddress: place,
       city: a.city,
       country: "Turkey",
-      zipCode: a.postalCode,
       ip,
     },
     address,
@@ -60,7 +58,15 @@ export async function POST(req: Request) {
         price: price(p.price),
       })),
       ...(fee > 0
-        ? [{ id: "kargo", name: "Kargo", category1: "Kargo", itemType: "VIRTUAL" as const, price: price(fee) }]
+        ? [
+            {
+              id: "kargo",
+              name: "Kargo",
+              category1: "Kargo",
+              itemType: "VIRTUAL" as const,
+              price: price(fee),
+            },
+          ]
         : []),
     ],
   });

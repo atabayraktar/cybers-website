@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ViewTransition } from "react";
 import { Button } from "@/components/ui/Button";
 import { productSlot } from "@/lib/theme/slots";
-import { formatTL, shippingFee, subtotal, total } from "@/lib/cart/calc";
+import { formatTL, shippingFee, subtotal } from "@/lib/cart/calc";
 import { useCart } from "@/lib/store/cart";
 import { useCartProducts, useHydrated } from "@/lib/store/catalog";
 import { EmptyCart } from "./EmptyCart";
@@ -48,7 +48,9 @@ export function CartView() {
             </ViewTransition>
             <span className="flex min-w-0 flex-1 flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
               <span>{p.name}</span>
-              <span className="whitespace-nowrap max-sm:font-bold">{formatTL(p.price)}</span>
+              <span className="whitespace-nowrap text-lg font-bold tall:text-2xl">
+                {formatTL(p.price)}
+              </span>
             </span>
             <button
               type="button"
@@ -63,17 +65,17 @@ export function CartView() {
       </ul>
       <aside className="flex h-fit flex-col gap-4 rounded-(--r) bg-c4 p-5 font-mono text-sm text-c4-on min-[700px]:sticky min-[700px]:top-28 land:gap-2 land:p-3.5 tall:gap-6 tall:p-8 tall:text-lg">
         <ShippingProgress subtotal={sub} />
-        <p className="flex justify-between">
+        <p className="flex items-baseline justify-between">
           <span>ürünler</span>
-          <span>{formatTL(sub)}</span>
+          <span className="text-lg font-bold tall:text-2xl">{formatTL(sub)}</span>
         </p>
         <p className="flex justify-between">
           <span>kargo</span>
-          <span>{fee === 0 && sub >= 1500 ? "bedava" : "checkout'ta hesaplanır"}</span>
+          <span>{fee === 0 && sub >= 1500 ? "bedava" : "ödeme adımında hesaplanır"}</span>
         </p>
-        <p className="flex justify-between border-t-2 border-ink pt-3 text-base font-bold">
+        <p className="flex items-baseline justify-between border-t-2 border-ink pt-3 text-base font-bold">
           <span>toplam</span>
-          <span>{formatTL(total(sub))}</span>
+          <span className="text-3xl tall:text-4xl">{formatTL(sub)}</span>
         </p>
         <p className="text-xs">KDV dahil</p>
         <Button label="Ödemeye geç" href="/odeme" />

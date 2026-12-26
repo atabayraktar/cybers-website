@@ -51,7 +51,7 @@ export function AddressesTab() {
             <strong>{a.fullName}</strong>{" "}
             {a.isDefault && <span className="rounded-(--r) bg-c3 px-2 text-c3-on">varsayılan</span>}
             <br />
-            {a.line}, {a.district} / {a.city} {a.postalCode}
+            {a.line}, {a.district} / {a.city}
             <br />
             {a.phone}
           </p>

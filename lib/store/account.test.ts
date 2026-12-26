@@ -24,7 +24,7 @@ describe("auth store", () => {
 
 describe("account store", () => {
   it("keeps one default address and updates order status", () => {
-    const a = { fullName: "A", phone: "1", city: "c", district: "d", line: "l", postalCode: "1" };
+    const a = { fullName: "A", phone: "1", city: "c", district: "d", line: "l" };
     useAccount.getState().saveAddress(a);
     useAccount.getState().saveAddress({ ...a, isDefault: true });
     expect(useAccount.getState().addresses.filter((x) => x.isDefault)).toHaveLength(1);
