@@ -1,0 +1,175 @@
+{
+  "infoBar": [
+    {
+      "id": "i0",
+      "text": "ceramic.exe — unique pieces — handbuilt",
+      "on": true
+    },
+    {
+      "id": "i1",
+      "text": "[kampanya metni]",
+      "on": true
+    },
+    {
+      "id": "i2",
+      "text": "[workshop duyurusu]",
+      "on": true
+    },
+    {
+      "id": "i3",
+      "text": "tüm ürünler tek parça, el yapımı",
+      "on": true
+    }
+  ],
+  "heroImages": [
+    {
+      "src": "/instagram/DguSzxutCyK.webp",
+      "alt": "Jellyfish Fields bardak, mercanlarla"
+    },
+    {
+      "src": "/instagram/DgkSxkqNaLj.webp",
+      "alt": "Mor çiçekli bardak"
+    },
+    {
+      "src": "/instagram/DgaP3E7oiJn.webp",
+      "alt": "Mor buruşuk bardak"
+    },
+    {
+      "src": "/instagram/DgNv3MbiMiJ.webp",
+      "alt": "Elde iki smiley bardak"
+    },
+    {
+      "src": "/instagram/DgIPo-dIRDi.webp",
+      "alt": "Domatesli bardak"
+    },
+    {
+      "src": "/instagram/Df4NAtOI8vT.webp",
+      "alt": "Renkli slug figürleri"
+    },
+    {
+      "src": "/instagram/Dfm9EC7IZ7V.webp",
+      "alt": "Balıklı bardak, elde"
+    },
+    {
+      "src": "/instagram/DfW4rCaiMfI.webp",
+      "alt": "Kurbağalı kupa, elde"
+    },
+    {
+      "src": "/instagram/DejjrpZCHkn.webp",
+      "alt": "Mavi yıldızlı kupa"
+    },
+    {
+      "src": "/instagram/DcdHaqbiA4e.webp",
+      "alt": "Pembe benekli slug"
+    },
+    {
+      "src": "/instagram/Dblhtm_DPK6.webp",
+      "alt": "Renkli benekli bardak"
+    },
+    {
+      "src": "/instagram/DbOgTTqjI70.webp",
+      "alt": "Mavi dikenli slug"
+    },
+    {
+      "src": "/instagram/Da8ISFPjEcV.webp",
+      "alt": "Pembe sırlı iki kupa"
+    },
+    {
+      "src": "/instagram/DXypAq7DHxg.webp",
+      "alt": "Kırmızı kil, sırlı kupa"
+    },
+    {
+      "src": "/instagram/DWRSXbfjBrq.webp",
+      "alt": "Sarı siyah kupa"
+    },
+    {
+      "src": "/instagram/DWAHPAkDEnc.webp",
+      "alt": "No Face kupa"
+    }
+  ],
+  "showcaseIds": [
+    "s54228086",
+    "s53838166",
+    "s53752905",
+    "s54273721"
+  ],
+  "notes": [
+    {
+      "who": "Ata",
+      "text": "[not metni]"
+    },
+    {
+      "who": "Ekin",
+      "text": "[not metni]"
+    },
+    {
+      "who": "Ata & Ekin",
+      "text": "[ortak not metni]"
+    }
+  ],
+  "postcards": [
+    {
+      "src": "",
+      "alt": "Atölyeden bir kare",
+      "caption": "[atölyeden selamlar]"
+    },
+    {
+      "src": "",
+      "alt": "Atölyede çalışırken",
+      "caption": "[çamur, fırın, kahve]"
+    }
+  ],
+  "texts": {
+    "footer": "cyber's atelier. ceramic.exe — unique pieces — handbuilt",
+    "noEvents": "yakında yeni workshop'lar 👀",
+    "care": "Tüm ürünler el yapımıdır ve her üründen sadece bir adet vardır. Kargolarınız 1-3 gün içinde kargoya teslim edilir. Ürünleri bulaşık makinesinde yıkamayınız."
+  },
+  "socials": [
+    {
+      "label": "Instagram",
+      "handle": "@cybers.atelier",
+      "href": "https://www.instagram.com/cybers.atelier"
+    },
+    {
+      "label": "TikTok",
+      "handle": "@cybers.atelier",
+      "href": "https://www.tiktok.com/@cybers.atelier"
+    },
+    {
+      "label": "Mail",
+      "handle": "cybersatelier\n@gmail.com",
+      "href": "mailto:cybersatelier@gmail.com"
+    },
+    {
+      "label": "Shopier",
+      "handle": "/cybersatelier",
+      "href": "https://www.shopier.com/cybersatelier"
+    }
+  ],
+  "shipping": {
+    "freeFrom": 1500,
+    "standard": 90,
+    "express": 190
+  },
+  "seller": {
+    "name": "[ad soyad / ticaret unvanı]",
+    "brand": "cyber's atelier",
+    "taxOffice": "[vergi dairesi]",
+    "taxNo": "[vergi kimlik no]",
+    "mersis": "",
+    "address": "[açık adres, ilçe / il]",
+    "phone": "[telefon]",
+    "email": "cybersatelier@gmail.com",
+    "kep": "[KEP adresi]",
+    "chamber": "[bağlı olunan meslek odası]",
+    "chamberRules": "[odanın web sitesi]",
+    "returnAddress": "[iade adresi]"
+  },
+  "delivery": {
+    "carrier": "[kargo firması]",
+    "returnCarrier": "[iade kargo firması ve anlaşma kodu]",
+    "dispatch": "1-3 gün",
+    "standard": "[standart kargo teslim süresi]",
+    "express": "[hızlı kargo teslim süresi]"
+  }
+}

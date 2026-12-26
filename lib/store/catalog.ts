@@ -4,7 +4,6 @@ import { create } from "zustand";
 import { api } from "@/lib/api";
 import type { Product } from "@/lib/api/types";
 import { useAccount } from "./account";
-import { useAdminData } from "./adminSync";
 import { useAuth } from "./auth";
 import { useCart } from "./cart";
 import { useFavorites } from "./favorites";
@@ -23,8 +22,7 @@ export const useCatalog = create<CatalogState>((set) => ({
 
 export function useCartProducts(): Product[] {
   const ids = useCart((s) => s.ids);
-  const fetched = useCatalog((s) => s.products);
-  const products = useAdminData(fetched, (s) => s.products);
+  const products = useCatalog((s) => s.products);
   useEffect(() => useCatalog.getState().load(), []);
   return useMemo(
     () => ids.map((id) => products.find((p) => p.id === id)).filter((p): p is Product => !!p),

@@ -103,7 +103,7 @@ export function EventBox({
           className={`relative aspect-square w-full overflow-hidden border-4 border-white shadow-[0_6px_0_rgb(0_0_0/0.18)] transition-[translate,scale,box-shadow] duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:-translate-y-2 group-hover:scale-[1.04] group-hover:shadow-[0_12px_0_rgb(0_0_0/0.18)] ${v.shape} ${v.mask} ${flip ? "order-last cols:order-none" : ""}`}
         >
           <Image
-            src={e.image ?? FALLBACK[index % FALLBACK.length]}
+            src={e.image || FALLBACK[index % FALLBACK.length]}
             alt={e.title}
             fill
             sizes="(min-width:1024px) 22vw, 70vw"

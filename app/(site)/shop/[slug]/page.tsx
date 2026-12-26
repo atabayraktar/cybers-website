@@ -57,7 +57,7 @@ export default async function Page({ params }: Params) {
     "@type": "Product",
     name: p.name,
     description: p.description,
-    image: p.images.map((i) => `${SITE_URL}${i.src}`),
+    image: p.images.map((i) => new URL(i.src, SITE_URL).href),
     offers: {
       "@type": "Offer",
       url: `${SITE_URL}/shop/${p.slug}`,

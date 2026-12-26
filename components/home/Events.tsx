@@ -1,3 +1,4 @@
+"use client";
 import { CatPaw } from "@/components/stickers/CatPaw";
 import { CrumpledCup } from "@/components/stickers/CrumpledCup";
 import { PotteryWheel } from "@/components/stickers/PotteryWheel";
@@ -5,6 +6,7 @@ import { Scatter } from "@/components/stickers/Scatter";
 import { Smiley } from "@/components/stickers/Smiley";
 import { Star } from "@/components/stickers/Star";
 import type { EventItem } from "@/lib/api/types";
+import { site } from "@/lib/content";
 import { isPast, sortEvents } from "@/lib/events/sort";
 import { CREAM_SLOT, pickSlots, SLOT } from "@/lib/theme/slots";
 import { EventBox } from "./EventBox";
@@ -40,7 +42,7 @@ export function Events({ events }: { events: EventItem[] }) {
             ]}
           />
           <p className="relative z-10 font-display text-[clamp(1.75rem,4vw,3rem)] leading-tight">
-            yakında yeni workshop&apos;lar 👀
+            {site.texts.noEvents}
           </p>
         </div>
       ) : (

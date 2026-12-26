@@ -1,137 +1,135 @@
-export type Rgb = [number, number, number];
-export type CutStatus = "ok" | "unclear";
+import sharp from "sharp";
 
-const dist = (d: Uint8ClampedArray, i: number, c: Rgb) =>
-  Math.hypot(d[i] - c[0], d[i + 1] - c[1], d[i + 2] - c[2]);
-
-/** Mean colour of a small patch in each corner; the photo has a plain backdrop when they agree. */
-export function estimateBackground(
-  d: Uint8ClampedArray,
-  w: number,
-  h: number,
-): { color: Rgb; uniform: boolean } {
-  const n = Math.max(2, Math.min(8, Math.floor(Math.min(w, h) / 20)));
-  const patch = (x0: number, y0: number): Rgb => {
-    const s: Rgb = [0, 0, 0];
-    for (let y = y0; y < y0 + n; y++)
-      for (let x = x0; x < x0 + n; x++) for (let k = 0; k < 3; k++) s[k] += d[(y * w + x) * 4 + k];
-    return [s[0] / (n * n), s[1] / (n * n), s[2] / (n * n)];
-  };
-  const corners = [patch(0, 0), patch(w - n, 0), patch(0, h - n), patch(w - n, h - n)];
-  const color = corners[0].map((_, k) => corners.reduce((a, c) => a + c[k], 0) / 4) as Rgb;
-  const spread = Math.max(
-    ...corners.map((c) => Math.hypot(c[0] - color[0], c[1] - color[1], c[2] - color[2])),
-  );
-  return { color, uniform: spread < 36 };
-}
+export type CutOptions = { tol?: number; dark?: number; solid?: boolean };
 
 /**
- * Background mask (1 = background). Flood fill from every border pixel that matches the backdrop,
- * then enclosed backdrop-coloured areas that are big enough (a handle's hole) are cleared too.
+ * Cuts a product out of a flat studio backdrop. A shadow is the backdrop's own colour, only darker,
+ * so a pixel counts as background when it lies on the line from black to the backdrop colour.
+ * Flood fill from the border keeps same-coloured paint inside the product; big enclosed areas
+ * (a ring, a handle) are cleared too. `solid`: a cup without a handle, has no holes and no bites.
+ * Returns a trimmed transparent webp.
  */
-export function backgroundMask(
-  d: Uint8ClampedArray,
-  w: number,
-  h: number,
-  bg: Rgb,
-  tol = 46,
-): Uint8Array {
-  const mask = new Uint8Array(w * h);
-  const stack: number[] = [];
-  const fill = (limit: number, minArea: number, seeds: number[]) => {
-    const seen: number[] = [];
-    const queue = [...seeds];
-    for (const s of seeds) mask[s] = 2;
-    while (queue.length) {
-      const p = queue.pop()!;
-      seen.push(p);
-      const x = p % w,
-        y = (p / w) | 0;
-      for (const q of [
-        x > 0 ? p - 1 : -1,
-        x < w - 1 ? p + 1 : -1,
-        y > 0 ? p - w : -1,
-        y < h - 1 ? p + w : -1,
-      ]) {
-        if (q < 0 || mask[q] || dist(d, q * 4, bg) > limit) continue;
-        mask[q] = 2;
-        queue.push(q);
-      }
-    }
-    const keep = seen.length >= minArea;
-    for (const p of seen) mask[p] = keep ? 1 : 0;
-  };
-  for (let x = 0; x < w; x++) stack.push(x, (h - 1) * w + x);
-  for (let y = 1; y < h - 1; y++) stack.push(y * w, y * w + w - 1);
-  fill(
-    tol,
-    0,
-    stack.filter((p) => dist(d, p * 4, bg) <= tol),
-  );
-  const minHole = Math.max(40, w * h * 0.004);
-  for (let p = 0; p < w * h; p++)
-    if (!mask[p] && dist(d, p * 4, bg) <= tol * 0.6) fill(tol * 0.6, minHole, [p]);
-  return mask;
-}
+export async function cutout(
+  input: Buffer,
+  { tol = 20, dark = 0.42, solid = false }: CutOptions = {},
+): Promise<{ image: Buffer; share: number }> {
+  const { data: d, info } = await sharp(input)
+    .rotate()
+    .resize(1000, 1000, { fit: "inside", withoutEnlargement: true })
+    .ensureAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  const { width: w, height: h } = info;
+  const n = w * h;
 
-/** Clears the alpha of background pixels and softens the 1px edge so the cut is not jagged. */
-export function applyMask(
-  d: Uint8ClampedArray,
-  w: number,
-  h: number,
-  mask: Uint8Array,
-  bg: Rgb,
-  tol = 46,
-) {
-  for (let p = 0; p < w * h; p++) {
-    if (mask[p]) {
-      d[p * 4 + 3] = 0;
-      continue;
-    }
-    const x = p % w,
-      y = (p / w) | 0;
-    const edge =
-      (x > 0 && mask[p - 1]) ||
-      (x < w - 1 && mask[p + 1]) ||
-      (y > 0 && mask[p - w]) ||
-      (y < h - 1 && mask[p + w]);
-    if (edge) {
-      const t = Math.min(1, Math.max(0, (dist(d, p * 4, bg) - tol * 0.5) / (tol * 1.2)));
-      d[p * 4 + 3] = Math.round(255 * Math.max(0.35, t));
-    }
+  // backdrop: per-channel median of the top corners and side edges
+  const edge: number[] = [];
+  for (let y = 0; y < h * 0.6; y += 3) for (const x of [2, 6, w - 7, w - 3]) edge.push(y * w + x);
+  const med = (k: number) => edge.map((p) => d[p * 4 + k]).sort((a, b) => a - b)[edge.length >> 1];
+  const bg = [med(0), med(1), med(2)];
+  const bb = bg.reduce((s, v) => s + v * v, 0) || 1;
+
+  /** 0 = surely background, 1 = surely product */
+  const score = new Float32Array(n);
+  for (let p = 0; p < n; p++) {
+    const c = [d[p * 4], d[p * 4 + 1], d[p * 4 + 2]];
+    const k = (c[0] * bg[0] + c[1] * bg[1] + c[2] * bg[2]) / bb;
+    const off = Math.hypot(...c.map((v, i) => v - k * bg[i]));
+    const low = k < dark ? (dark - k) * 160 : 0;
+    const high = k > 1.12 ? (k - 1.12) * Math.sqrt(bb) : 0;
+    score[p] = Math.min(1, Math.max(0, (off + low + high - tol * 0.6) / (tol * 0.8)));
   }
-}
 
-const MAX_SIDE = 1100;
-const load = (src: string) =>
-  new Promise<HTMLImageElement>((res, rej) => {
-    const img = new Image();
-    img.onload = () => res(img);
-    img.onerror = () => rej(new Error("image"));
-    img.src = src;
-  });
-
-/** Mock for the real cut-out service: canvas chroma/flood fill. Returns a transparent PNG data URL. */
-export async function removeBackground(src: string): Promise<{ url: string; status: CutStatus }> {
-  const img = await load(src);
-  const scale = Math.min(1, MAX_SIDE / Math.max(img.naturalWidth, img.naturalHeight));
-  const w = Math.max(1, Math.round(img.naturalWidth * scale));
-  const h = Math.max(1, Math.round(img.naturalHeight * scale));
-  const canvas = document.createElement("canvas");
-  canvas.width = w;
-  canvas.height = h;
-  const ctx = canvas.getContext("2d", { willReadFrequently: true })!;
-  ctx.drawImage(img, 0, 0, w, h);
-  const data = ctx.getImageData(0, 0, w, h);
-  const { color, uniform } = estimateBackground(data.data, w, h);
-  const mask = backgroundMask(data.data, w, h, color);
-  let cleared = 0;
-  for (const v of mask) cleared += v;
-  const share = cleared / (w * h);
-  applyMask(data.data, w, h, mask, color);
-  ctx.putImageData(data, 0, 0);
-  return {
-    url: canvas.toDataURL("image/png"),
-    status: uniform && share > 0.08 && share < 0.97 ? "ok" : "unclear",
+  const mask = new Uint8Array(n);
+  const fill = (seeds: number[], limit: number, min: number) => {
+    const seen: number[] = [];
+    const q = seeds.filter((p) => !mask[p] && score[p] <= limit);
+    for (const p of q) mask[p] = 2;
+    while (q.length) {
+      const p = q.pop()!;
+      seen.push(p);
+      const x = p % w;
+      for (const o of [x ? p - 1 : -1, x < w - 1 ? p + 1 : -1, p - w, p + w])
+        if (o >= 0 && o < n && !mask[o] && score[o] <= limit) {
+          mask[o] = 2;
+          q.push(o);
+        }
+    }
+    const v = seen.length >= min ? 1 : 3;
+    for (const p of seen) mask[p] = v;
   };
+  const border: number[] = [];
+  for (let x = 0; x < w; x++) border.push(x, (h - 1) * w + x);
+  for (let y = 0; y < h; y++) border.push(y * w, y * w + w - 1);
+  fill(border, 0.5, 0);
+  if (!solid)
+    for (let p = 0; p < n; p++) if (!mask[p] && score[p] < 0.15) fill([p], 0.3, n * 0.0006);
+
+  // drop specks: keep only pieces of a sensible size
+  const label = new Int32Array(n);
+  const sizes = [0];
+  for (let s = 0; s < n; s++) {
+    if (mask[s] === 1 || label[s]) continue;
+    const id = sizes.length;
+    const q = [s];
+    label[s] = id;
+    let size = 0;
+    while (q.length) {
+      const p = q.pop()!;
+      size++;
+      const x = p % w;
+      for (const o of [x ? p - 1 : -1, x < w - 1 ? p + 1 : -1, p - w, p + w])
+        if (o >= 0 && o < n && mask[o] !== 1 && !label[o]) {
+          label[o] = id;
+          q.push(o);
+        }
+    }
+    sizes.push(size);
+  }
+  const biggest = Math.max(...sizes);
+
+  const alpha = new Uint8Array(n);
+  let kept = 0;
+  for (let p = 0; p < n; p++)
+    if (label[p] && sizes[label[p]] > biggest * 0.01) {
+      alpha[p] = 255;
+      kept++;
+    }
+  if (solid) {
+    // everything between the first and last product pixel of a column, then of a row, is product
+    const span = (count: number, len: number, at: (a: number, b: number) => number) => {
+      for (let a = 0; a < count; a++) {
+        let lo = -1;
+        let hi = -1;
+        for (let b = 0; b < len; b++)
+          if (alpha[at(a, b)]) {
+            if (lo < 0) lo = b;
+            hi = b;
+          }
+        if (lo >= 0) for (let b = lo; b <= hi; b++) alpha[at(a, b)] = 255;
+      }
+    };
+    span(w, h, (x, y) => y * w + x);
+    span(h, w, (y, x) => y * w + x);
+  }
+  const soft = await sharp(alpha, { raw: { width: w, height: h, channels: 1 } })
+    .blur(0.8)
+    .toColourspace("b-w")
+    .raw()
+    .toBuffer();
+  for (let p = 0; p < n; p++) {
+    const a = Math.min(255, Math.max(0, (soft[p] - 110) * 2)); // pulls the edge in by about half a pixel
+    d[p * 4 + 3] = a;
+    // remove the backdrop's tint from half-transparent edge pixels
+    if (a > 0 && a < 255)
+      for (let k = 0; k < 3; k++) {
+        const t = Math.max(0.35, a / 255);
+        d[p * 4 + k] = Math.min(255, Math.max(0, (d[p * 4 + k] - (1 - t) * bg[k]) / t));
+      }
+  }
+  const image = await sharp(d, { raw: { width: w, height: h, channels: 4 } })
+    .trim({ background: { r: 0, g: 0, b: 0, alpha: 0 }, threshold: 1 })
+    .webp({ quality: 88, alphaQuality: 95 })
+    .toBuffer();
+  return { image, share: kept / n };
 }

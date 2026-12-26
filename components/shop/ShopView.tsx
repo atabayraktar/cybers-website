@@ -4,7 +4,6 @@ import { useMemo, useSyncExternalStore } from "react";
 import type { Category, Product } from "@/lib/api/types";
 import { filterProducts, parseQuery } from "@/lib/shop/query";
 import { useFavorites } from "@/lib/store/favorites";
-import { useAdminData } from "@/lib/store/adminSync";
 import { useHydrated } from "@/lib/store/catalog";
 import { CategoryList } from "./CategoryList";
 import { CategoryPicker } from "./CategoryPicker";
@@ -27,16 +26,12 @@ function holdPageStill() {
 }
 
 export function ShopView({
-  products: serverProducts,
-  categories: serverCategories,
+  products,
+  categories,
 }: {
   products: Product[];
   categories: Category[];
 }) {
-  const all = useAdminData(serverProducts, (s) => s.products);
-  const cats = useAdminData(serverCategories, (s) => s.categories);
-  const products = useMemo(() => all.filter((p) => p.published), [all]);
-  const categories = useMemo(() => [...cats].sort((a, b) => a.order - b.order), [cats]);
   const sp = useSearchParams();
   const pathname = usePathname();
   const favIds = useFavorites((s) => s.ids);

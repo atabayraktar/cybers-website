@@ -6,6 +6,7 @@ import { Star } from "@/components/stickers/Star";
 import { PixelHeart } from "@/components/stickers/PixelHeart";
 import { SLOT } from "@/lib/theme/slots";
 import { SocialIcon } from "@/components/ui/SocialIcon";
+import { site } from "@/lib/content";
 import { LEGAL, SOCIALS } from "@/lib/site";
 import MadeByAta from "@/components/MadeByAta";
 import { FooterLogo } from "./FooterLogo";
@@ -114,8 +115,7 @@ export function Footer() {
           className="flex flex-col items-center gap-1 text-center font-mono text-xs leading-relaxed [grid-area:copy] md:max-w-[22rem] md:items-start md:text-left"
         >
           <p>
-            © {new Date().getFullYear()} cyber&apos;s atelier. ceramic.exe — unique pieces —
-            handbuilt
+            © {new Date().getFullYear()} {site.texts.footer}
           </p>
           <MadeByAta />
         </div>

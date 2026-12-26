@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bardak",
+    "slug": "bardak",
+    "name": "Bardak",
+    "order": 1
+  },
+  {
+    "id": "kupa",
+    "slug": "kupa",
+    "name": "Kupa",
+    "order": 2
+  },
+  {
+    "id": "kase",
+    "slug": "kase",
+    "name": "Kase / Tabak",
+    "order": 3
+  },
+  {
+    "id": "charm",
+    "slug": "charm",
+    "name": "Charm",
+    "order": 4
+  },
+  {
+    "id": "slugs",
+    "slug": "slugs",
+    "name": "Slugs",
+    "order": 5
+  },
+  {
+    "id": "kulluk",
+    "slug": "kulluk",
+    "name": "Küllük",
+    "order": 6
+  },
+  {
+    "id": "sus",
+    "slug": "sus",
+    "name": "Vazo / Süs",
+    "order": 7
+  }
+]

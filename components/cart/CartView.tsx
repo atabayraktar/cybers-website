@@ -71,7 +71,7 @@ export function CartView() {
         </p>
         <p className="flex justify-between">
           <span>kargo</span>
-          <span>{fee === 0 && sub >= 1500 ? "bedava" : "ödeme adımında hesaplanır"}</span>
+          <span>{fee === 0 ? "bedava" : "ödeme adımında hesaplanır"}</span>
         </p>
         <p className="flex items-baseline justify-between border-t-2 border-ink pt-3 text-base font-bold">
           <span>toplam</span>

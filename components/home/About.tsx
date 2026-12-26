@@ -33,11 +33,8 @@ const PIECES: Piece[] = [
   { id: "card1", m: [2, 59, 38], t: [23, 50, 24], d: [3, 74, 20], speed: -0.12, spin: -2, z: 25 },
 ];
 
-/** Atelier photos: set `src` (e.g. "/about/atolye-1.jpg" in public/) when they arrive. */
-const ATELIER: { src?: string; alt: string; caption: string; tilt: number }[] = [
-  { alt: "Atölyeden bir kare", caption: "[atölyeden selamlar]", tilt: 4 },
-  { alt: "Atölyede çalışırken", caption: "[çamur, fırın, kahve]", tilt: -5 },
-];
+/** Rotation of the two atelier postcards. */
+const CARD_TILTS = [4, -5];
 const NOTE_STICKERS: ComponentType<{
   size?: number;
   angle?: number;
@@ -73,7 +70,13 @@ function Slot({ p, children }: { p: Piece; children: React.ReactNode }) {
 const tag =
   "absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap px-2 py-0.5 font-mono text-xs sm:text-sm";
 
-export function About({ notes }: { notes: SiteContent["aboutNotes"] }) {
+export function About({
+  notes,
+  postcards,
+}: {
+  notes: SiteContent["aboutNotes"];
+  postcards: SiteContent["postcards"];
+}) {
   const piece = (id: string) => PIECES.find((p) => p.id === id)!;
   const [s0, s1, s2, s3, s4] = pickSlots(5, { start: 2, step: 5 });
   return (
@@ -116,13 +119,13 @@ export function About({ notes }: { notes: SiteContent["aboutNotes"] }) {
           <Slot p={piece("minike")}>
             <CatCutout cat="minike" />
           </Slot>
-          {ATELIER.map((c, i) => (
-            <Slot key={c.caption} p={piece(`card${i}`)}>
-              <Postcard {...c} slot={[s4, s3][i]} />
+          {postcards.slice(0, 2).map((c, i) => (
+            <Slot key={i} p={piece(`card${i}`)}>
+              <Postcard {...c} tilt={CARD_TILTS[i]} slot={[s4, s3][i]} />
             </Slot>
           ))}
           {notes.slice(0, 3).map((n, i) => (
-            <Slot key={n.who} p={piece(`note${i}`)}>
+            <Slot key={i} p={piece(`note${i}`)}>
               <NoteCard
                 who={n.who}
                 text={n.text}

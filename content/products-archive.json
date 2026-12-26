@@ -1,0 +1,5812 @@
+[
+  {
+    "id": "s54665016",
+    "slug": "rainbow-charm",
+    "name": "\"Rainbow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_9d7787a3bb99b0bbe250f994347aebf1.jpeg",
+        "alt": "Rainbow Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:44:10.160Z",
+    "published": false
+  },
+  {
+    "id": "s54665000",
+    "slug": "pink-orange-charm",
+    "name": "\"Pink Orange\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_2fb019dd1f86b14364edbad1e1e1adf9.jpeg",
+        "alt": "Pink Orange Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:44:10.000Z",
+    "published": false
+  },
+  {
+    "id": "s54664896",
+    "slug": "avril-charm",
+    "name": "\"Avril\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_67ba4db4e4ee6f516fdf88200731664a.jpeg",
+        "alt": "Avril Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:44:08.960Z",
+    "published": false
+  },
+  {
+    "id": "s54664799",
+    "slug": "soft-blue-charm",
+    "name": "\"Soft Blue\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0ce16e3b384988a8c98d109e4b08731f.jpeg",
+        "alt": "Soft Blue Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:44:07.990Z",
+    "published": false
+  },
+  {
+    "id": "s54664762",
+    "slug": "redd-charm",
+    "name": "\"Redd\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c81ed955d188e6d532ad953b724a1aba.jpeg",
+        "alt": "Redd Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:44:07.620Z",
+    "published": false
+  },
+  {
+    "id": "s54664686",
+    "slug": "pink-charm",
+    "name": "\"Pink\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_3f4dc5ce6cdf7f38a0f10d312f270124.jpeg",
+        "alt": "Pink Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:44:06.860Z",
+    "published": false
+  },
+  {
+    "id": "s54664640",
+    "slug": "orange-charm",
+    "name": "\"Orange\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_4a558ca8ba2280ecea89a87824e0b92b.jpeg",
+        "alt": "Orange Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:44:06.400Z",
+    "published": false
+  },
+  {
+    "id": "s54664605",
+    "slug": "purpy-charm",
+    "name": "\"Purpy\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f01af1a6e7b390fb01d1590b0fc41ff6.jpeg",
+        "alt": "Purpy Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:44:06.050Z",
+    "published": false
+  },
+  {
+    "id": "s54572737",
+    "slug": "dumb-bitch-juice-juice-box",
+    "name": "\"Dumb Bitch Juice\" Juice Box",
+    "categoryId": "sus",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_fd75177a67db9baf1eeff58f31ddb777.jpeg",
+        "alt": "Dumb Bitch Juice Juice Box, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:28:47.370Z",
+    "published": false
+  },
+  {
+    "id": "s54572357",
+    "slug": "brain-juice-box",
+    "name": "\"Brain\" Juice Box",
+    "categoryId": "sus",
+    "price": 400,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_72ae50dbf8b304b962c88800d080bbf2.jpeg",
+        "alt": "Brain Juice Box, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:28:43.570Z",
+    "published": false
+  },
+  {
+    "id": "s54572314",
+    "slug": "boys-tears-juice-box",
+    "name": "\"Boy's Tears\" Juice Box",
+    "categoryId": "sus",
+    "price": 400,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_b43526ba60bf8679bdf57254b75e8c97.jpeg",
+        "alt": "Boy's Tears Juice Box, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:28:43.140Z",
+    "published": false
+  },
+  {
+    "id": "s54572248",
+    "slug": "boys-tears-juice-box-2",
+    "name": "\"Boy's Tears\" Juice Box",
+    "categoryId": "sus",
+    "price": 400,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_2e1f4f470b246ebfad0ce5ca1116e0dc.jpeg",
+        "alt": "Boy's Tears Juice Box, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:28:42.480Z",
+    "published": false
+  },
+  {
+    "id": "s54540797",
+    "slug": "green-charm",
+    "name": "Green Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_a488f25f97989c9a2c185aa98ac7908a.jpeg",
+        "alt": "Green Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:23:27.970Z",
+    "published": false
+  },
+  {
+    "id": "s54540790",
+    "slug": "laci-charm",
+    "name": "Laci Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d2ae3877201a904728aee241dd2b305e.jpeg",
+        "alt": "Laci Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:23:27.900Z",
+    "published": false
+  },
+  {
+    "id": "s54491517",
+    "slug": "soft-orange-charm",
+    "name": "\"Soft Orange\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_b18c81693e32f54cceaaa62d7205db71.jpeg",
+        "alt": "Soft Orange Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:15:15.170Z",
+    "published": false
+  },
+  {
+    "id": "s54491501",
+    "slug": "brownie-charm",
+    "name": "\"Brownie\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_69c6d1e19d747987a6ee6d85f86eace4.jpeg",
+        "alt": "Brownie Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:15:15.010Z",
+    "published": false
+  },
+  {
+    "id": "s54491470",
+    "slug": "soft-blue-charm-2",
+    "name": "\"Soft Blue\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_b7f9c47d1cb560f4a17dfc2e67cae44a.jpeg",
+        "alt": "Soft Blue Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:15:14.700Z",
+    "published": false
+  },
+  {
+    "id": "s54491438",
+    "slug": "dark-purple-charm",
+    "name": "\"Dark Purple\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0fa844dd8075e8d965ef1e855756d5e5.jpeg",
+        "alt": "Dark Purple Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:15:14.380Z",
+    "published": false
+  },
+  {
+    "id": "s54491390",
+    "slug": "soft-blue-charm-3",
+    "name": "\"Soft Blue\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_108a7e42716b43922229606e45d2db2b.jpeg",
+        "alt": "Soft Blue Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:15:13.900Z",
+    "published": false
+  },
+  {
+    "id": "s54491366",
+    "slug": "beige-charm",
+    "name": "\"Beige\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_2b590fe78107eb1e350b9f2413cbfb42.jpeg",
+        "alt": "Beige Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:15:13.660Z",
+    "published": false
+  },
+  {
+    "id": "s54465557",
+    "slug": "soft-blue-charm-4",
+    "name": "\"Soft Blue\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_91bb33e8e1d43ce5ac376412aa7f7e57.jpeg",
+        "alt": "Soft Blue Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T14:10:55.570Z",
+    "published": false
+  },
+  {
+    "id": "s54395837",
+    "slug": "olive-green-charm",
+    "name": "\"Olive Green\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_2bec9cf9b5d6673919b824e878f50dff.jpeg",
+        "alt": "Olive Green Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:59:18.370Z",
+    "published": false
+  },
+  {
+    "id": "s54395817",
+    "slug": "green-flow-charm",
+    "name": "\"Green Flow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_4c9e347b81816d9c0f2b4d96227d069c.jpeg",
+        "alt": "Green Flow Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:59:18.170Z",
+    "published": false
+  },
+  {
+    "id": "s54395770",
+    "slug": "kahve-charm",
+    "name": "\"Kahve\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_fb862c61e6fb6726540d0e0cec4932c7.jpeg",
+        "alt": "Kahve Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:59:17.700Z",
+    "published": false
+  },
+  {
+    "id": "s54395718",
+    "slug": "rainbow-charm-2",
+    "name": "\"Rainbow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_5072b01f041d61bcde7783f85d3b0b5c.jpeg",
+        "alt": "Rainbow Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:59:17.180Z",
+    "published": false
+  },
+  {
+    "id": "s54395665",
+    "slug": "laci-charm-2",
+    "name": "\"Laci\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e2cc9e0725554bcc3a74bb7148950f3a.jpeg",
+        "alt": "Laci Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:59:16.650Z",
+    "published": false
+  },
+  {
+    "id": "s54395647",
+    "slug": "lilac-flow-charm-2",
+    "name": "\"Lilac Flow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8baafbdb78b2713e3fa0226443e770dd.jpeg",
+        "alt": "Lilac Flow Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:59:16.470Z",
+    "published": false
+  },
+  {
+    "id": "s54395633",
+    "slug": "long-pink-charm",
+    "name": "\"Long Pink\" Charm",
+    "categoryId": "charm",
+    "price": 300,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_790b06b69dd301830c2e9a73501a5132.jpeg",
+        "alt": "Long Pink Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:59:16.330Z",
+    "published": false
+  },
+  {
+    "id": "s54273697",
+    "slug": "sutlu-charm",
+    "name": "\"Sütlü\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_1f6b0f34c5f4014e10281ce43ace8191.jpeg",
+        "alt": "Sütlü Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:38:56.970Z",
+    "published": false
+  },
+  {
+    "id": "s54273678",
+    "slug": "greeen-charm",
+    "name": "\"Greeen\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_7d5e6f057f18de0f93f33331f143a6a3.jpeg",
+        "alt": "Greeen Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:38:56.780Z",
+    "published": false
+  },
+  {
+    "id": "s54273355",
+    "slug": "pinky-charm-2",
+    "name": "\"Pinky\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_5b10eb3c5e39354b136170c1e756616b.jpeg",
+        "alt": "Pinky Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:38:53.550Z",
+    "published": false
+  },
+  {
+    "id": "s54273185",
+    "slug": "blackie-charm-2",
+    "name": "\"Blackie\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_bfd2c0cf9613b58b9c4905237660fd9b.jpeg",
+        "alt": "Blackie Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:38:51.850Z",
+    "published": false
+  },
+  {
+    "id": "s54272789",
+    "slug": "soft-blue-charm-5",
+    "name": "\"Soft Blue\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_9c97b31d79825956e8619b8d5f9c7116.jpeg",
+        "alt": "Soft Blue Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:38:47.890Z",
+    "published": false
+  },
+  {
+    "id": "s54272591",
+    "slug": "orange-star-charm",
+    "name": "\"Orange Star\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d48729ba5e881b3de71e6120300e3174.jpeg",
+        "alt": "Orange Star Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:38:45.910Z",
+    "published": false
+  },
+  {
+    "id": "s54239706",
+    "slug": "blue-dream-charm",
+    "name": "\"Blue Dream\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_37cb257efefbfb47ec6507dd270a265d.jpeg",
+        "alt": "Blue Dream Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:33:17.060Z",
+    "published": false
+  },
+  {
+    "id": "s54239563",
+    "slug": "cybers-charm",
+    "name": "\"Cyber's\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_b3ce838f20cf9b26ade835483b585cf7.jpeg",
+        "alt": "Cyber's Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:33:15.630Z",
+    "published": false
+  },
+  {
+    "id": "s54239523",
+    "slug": "sarisin-charm",
+    "name": "\"Sarışın\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_3d120b9e4bd591f8490145c2ade16e2e.jpeg",
+        "alt": "Sarışın Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:33:15.230Z",
+    "published": false
+  },
+  {
+    "id": "s54239450",
+    "slug": "mavi-charm",
+    "name": "\"Mavi\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e88b5c281760ad6e5d5ecfedf95c9bd9.jpeg",
+        "alt": "Mavi Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:33:14.500Z",
+    "published": false
+  },
+  {
+    "id": "s54239408",
+    "slug": "purple-flow-charm",
+    "name": "\"Purple Flow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_309e9ce138cb546063f88d208b0f00c2.jpeg",
+        "alt": "Purple Flow Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:33:14.080Z",
+    "published": false
+  },
+  {
+    "id": "s54239368",
+    "slug": "yesilli-charm",
+    "name": "\"Yeşilli\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_a8af7cacfbf66cf7557c67637533408c.jpeg",
+        "alt": "Yeşilli Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:33:13.680Z",
+    "published": false
+  },
+  {
+    "id": "s54238668",
+    "slug": "bonjuklu-charm",
+    "name": "\"Bonjuklu\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_07543f883bff0f0921f33d6d9622cf9b.jpeg",
+        "alt": "Bonjuklu Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:33:06.680Z",
+    "published": false
+  },
+  {
+    "id": "s54238608",
+    "slug": "turkuaz-charm",
+    "name": "\"Turkuaz\" Charm",
+    "categoryId": "charm",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e4422042919087346639b7daf6487bd4.jpeg",
+        "alt": "Turkuaz Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:33:06.080Z",
+    "published": false
+  },
+  {
+    "id": "s54238537",
+    "slug": "blue-grey-charm",
+    "name": "\"Blue Grey\" Charm",
+    "categoryId": "charm",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_70a464842135c57c5d7682c6100329af.jpeg",
+        "alt": "Blue Grey Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:33:05.370Z",
+    "published": false
+  },
+  {
+    "id": "s54238505",
+    "slug": "pinky-charm-3",
+    "name": "\"Pinky\" Charm",
+    "categoryId": "charm",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ce1f371fc8e4116c3c7f47b2969873dc.jpeg",
+        "alt": "Pinky Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:33:05.050Z",
+    "published": false
+  },
+  {
+    "id": "s54236776",
+    "slug": "blue-flow-charm",
+    "name": "\"Blue Flow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_53e2be1576edba3e0bf45a7b0be467c6.jpeg",
+        "alt": "Blue Flow Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:47.760Z",
+    "published": false
+  },
+  {
+    "id": "s54236601",
+    "slug": "beige-charm-2",
+    "name": "\"Beige\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f61113ecd6ace0876b2ad224928bef0c.jpeg",
+        "alt": "Beige Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:46.010Z",
+    "published": false
+  },
+  {
+    "id": "s54235863",
+    "slug": "beige-charm-3",
+    "name": "\"Beige\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_66c7c2565e15b5dafb66fc112e099193.jpeg",
+        "alt": "Beige Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:38.630Z",
+    "published": false
+  },
+  {
+    "id": "s54235259",
+    "slug": "beige-charm-4",
+    "name": "\"Beige\" Charm",
+    "categoryId": "charm",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_a1638f042763db41e7300d27dd4eec3e.jpeg",
+        "alt": "Beige Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:32.590Z",
+    "published": false
+  },
+  {
+    "id": "s54234591",
+    "slug": "kirmizi-mini-mug-charm",
+    "name": "\"Kırmızı\" Mini Mug Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ac05b6dc04d9ac847cc60ffd9acbeb66.jpeg",
+        "alt": "Kırmızı Mini Mug Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:25.910Z",
+    "published": false
+  },
+  {
+    "id": "s54233927",
+    "slug": "reindeer-magnet",
+    "name": "\"Reindeer\" Magnet",
+    "categoryId": "sus",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_080cafae50bd103a87f6762e8a036d62.jpeg",
+        "alt": "Reindeer Magnet, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:19.270Z",
+    "published": false
+  },
+  {
+    "id": "s54233843",
+    "slug": "reindeer-magnet-2",
+    "name": "\"Reindeer\" Magnet",
+    "categoryId": "sus",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_5827e2e6efd63d5a08f3d855dec6f29f.jpeg",
+        "alt": "Reindeer Magnet, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:18.430Z",
+    "published": false
+  },
+  {
+    "id": "s54233583",
+    "slug": "reindeer-magnet-3",
+    "name": "\"Reindeer\" Magnet",
+    "categoryId": "sus",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_7c2eff4b0a3b8c867f70a1d3dd48b784.jpeg",
+        "alt": "Reindeer Magnet, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:15.830Z",
+    "published": false
+  },
+  {
+    "id": "s54233543",
+    "slug": "reindeer-magnet-4",
+    "name": "\"Reindeer\" Magnet",
+    "categoryId": "sus",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_a312d9afc4760b98b983e30ae4e9947a.jpeg",
+        "alt": "Reindeer Magnet, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:15.430Z",
+    "published": false
+  },
+  {
+    "id": "s54232993",
+    "slug": "christmas-tree-magnet",
+    "name": "\"Christmas Tree\" Magnet",
+    "categoryId": "sus",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_3fef355ff4a738dbdf32b6bac07bf2bd.jpeg",
+        "alt": "Christmas Tree Magnet, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:09.930Z",
+    "published": false
+  },
+  {
+    "id": "s54232830",
+    "slug": "kurabiye-adam-magnet",
+    "name": "\"Kurabiye Adam\" Magnet",
+    "categoryId": "sus",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_cc0937420bd3063f20acf50d1bf5aad7.jpeg",
+        "alt": "Kurabiye Adam Magnet, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:08.300Z",
+    "published": false
+  },
+  {
+    "id": "s54232582",
+    "slug": "kar-tanesi-magnet",
+    "name": "\"Kar Tanesi\" Magnet",
+    "categoryId": "sus",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ba26c4e27d773dd3cb5a8d4e0dd89101.jpeg",
+        "alt": "Kar Tanesi Magnet, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:05.820Z",
+    "published": false
+  },
+  {
+    "id": "s54232533",
+    "slug": "kurabiye-adam-magnet-2",
+    "name": "\"Kurabiye Adam\" Magnet",
+    "categoryId": "sus",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_09bbece8a3670fab9b9388ba4c14fd7b.jpeg",
+        "alt": "Kurabiye Adam Magnet, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:32:05.330Z",
+    "published": false
+  },
+  {
+    "id": "s54231825",
+    "slug": "red-key-charm",
+    "name": "\"Red Key\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c50f686cf545b16d5c0f6052911498ab.jpeg",
+        "alt": "Red Key Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:31:58.250Z",
+    "published": false
+  },
+  {
+    "id": "s54229098",
+    "slug": "kuzular-bardak",
+    "name": "\"Kuzular\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_a39912472d5438f8207f54d493d172fa.jpeg",
+        "alt": "Kuzular Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-19T13:31:30.980Z",
+    "published": false
+  },
+  {
+    "id": "s53752725",
+    "slug": "flowy-bardak",
+    "name": "\"Flowy\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/flowy-bardak/1.png",
+        "alt": "Flowy Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/flowy-bardak/2.png",
+        "alt": "Flowy Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/flowy-bardak/3.png",
+        "alt": "Flowy Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-26T06:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s53673051",
+    "slug": "lines-bardak",
+    "name": "\"Lines\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/lines-bardak/1.png",
+        "alt": "Lines Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/lines-bardak/2.png",
+        "alt": "Lines Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/lines-bardak/3.png",
+        "alt": "Lines Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-20T06:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s53342200",
+    "slug": "ebru-hn-ozel-siparis",
+    "name": "Ebru Hn. Ozel Siparis",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8928658daa9daae1445f7d03fb11f6b7.jpeg",
+        "alt": "Ebru Hn. Ozel Siparis, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-11-16T01:50:22.000Z",
+    "published": false
+  },
+  {
+    "id": "s53300100",
+    "slug": "the-sun-kupa",
+    "name": "\"The Sun\" Kupa",
+    "categoryId": "kupa",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/the-sun-kupa/1.png",
+        "alt": "The Sun Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/the-sun-kupa/2.png",
+        "alt": "The Sun Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/the-sun-kupa/3.png",
+        "alt": "The Sun Kupa, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/the-sun-kupa/4.png",
+        "alt": "The Sun Kupa, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-14T06:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s53298248",
+    "slug": "wrinkled-matte-purple-bardak",
+    "name": "\"Wrinkled Matte Purple\" Bardak",
+    "categoryId": "bardak",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_9fb2b536eded8d4d685dfc07fb4b036d.jpeg",
+        "alt": "Wrinkled Matte Purple Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-11-12T07:43:02.480Z",
+    "published": false
+  },
+  {
+    "id": "s53215704",
+    "slug": "blue-tears-bardak",
+    "name": "\"Blue Tears\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_85eb33cd65f287deef4d477f370039e2.jpeg",
+        "alt": "Blue Tears Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-11-09T07:29:17.040Z",
+    "published": false
+  },
+  {
+    "id": "s53215302",
+    "slug": "spiky-kupa-2",
+    "name": "\"Spiky\" Kupa",
+    "categoryId": "kupa",
+    "price": 400,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_4474e4076cb1b0d77205c601ab2a84f5.jpeg",
+        "alt": "Spiky Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-11-02T13:29:13.020Z",
+    "published": false
+  },
+  {
+    "id": "s53180175",
+    "slug": "wrinkled-mirror-bardak",
+    "name": "\"Wrinkled Mirror\" Bardak",
+    "categoryId": "bardak",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/wrinkled-mirror-bardak/1.png",
+        "alt": "Wrinkled Mirror Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/wrinkled-mirror-bardak/2.png",
+        "alt": "Wrinkled Mirror Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/wrinkled-mirror-bardak/3.png",
+        "alt": "Wrinkled Mirror Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-28T18:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s53179202",
+    "slug": "2li-kahve-seti",
+    "name": "2'li Kahve Seti",
+    "categoryId": "kupa",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e488a5c248a0c356f178a8fdbcd59039.jpeg",
+        "alt": "2'li Kahve Seti, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-25T07:23:12.020Z",
+    "published": false
+  },
+  {
+    "id": "s53043024",
+    "slug": "slug-13",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_5e10b8e019688f19e62d04b827dd08f2.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-25T07:00:30.240Z",
+    "published": false
+  },
+  {
+    "id": "s53001639",
+    "slug": "magic-bardak",
+    "name": "\"Magic\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c4e3167c2b3dab794b3b02a245a0604e.jpeg",
+        "alt": "Magic Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-17T18:53:36.390Z",
+    "published": false
+  },
+  {
+    "id": "s53001621",
+    "slug": "tomato-bardak-2",
+    "name": "\"Tomato\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_9de87e4cb56f16f77cf4c605477b3d8f.jpeg",
+        "alt": "Tomato Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-17T18:53:36.210Z",
+    "published": false
+  },
+  {
+    "id": "s53001608",
+    "slug": "kuzular-bardak-2",
+    "name": "\"Kuzular\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ea3a009d9fa036a88a4c6db9d4d6be48.jpeg",
+        "alt": "Kuzular Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-17T18:53:36.080Z",
+    "published": false
+  },
+  {
+    "id": "s52646923",
+    "slug": "spiky-kulluk",
+    "name": "Spiky Küllük",
+    "categoryId": "kulluk",
+    "price": 300,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8726b4ba6c8895a40e3de24c05308a78.jpeg",
+        "alt": "Spiky Küllük, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-16T08:41:09.230Z",
+    "published": false
+  },
+  {
+    "id": "s52605731",
+    "slug": "slug-14",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_7eda7ec8d468698d6cb08cd8ad409f2c.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-16T08:34:17.310Z",
+    "published": false
+  },
+  {
+    "id": "s52603851",
+    "slug": "slug-15",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_14b2fa0e1f6caa7510b9716580e8c2e2.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-14T02:33:58.510Z",
+    "published": false
+  },
+  {
+    "id": "s52513148",
+    "slug": "spiky-eyes-kase",
+    "name": "\"Spiky Eyes\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c7c172ccdd956c4f77ea7a6eb28ce01e.jpeg",
+        "alt": "Spiky Eyes Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-13T08:18:51.480Z",
+    "published": false
+  },
+  {
+    "id": "s52512944",
+    "slug": "please-im-a-star-vazo",
+    "name": "\"Please I'm a Star\" Vazo",
+    "categoryId": "sus",
+    "price": 1200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_fe87bafdcd56d6b5efce3fccc905fc97.jpeg",
+        "alt": "Please I'm a Star Vazo, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-12T14:18:49.440Z",
+    "published": false
+  },
+  {
+    "id": "s52512737",
+    "slug": "spiky-mirror-kulluk",
+    "name": "\"Spiky Mirror\" Küllük",
+    "categoryId": "kulluk",
+    "price": 350,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_4ea2912185ca7b4fc6514a8a6f8e5282.jpeg",
+        "alt": "Spiky Mirror Küllük, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-11T02:18:47.370Z",
+    "published": false
+  },
+  {
+    "id": "s52512681",
+    "slug": "frog-kupa",
+    "name": "\"Frog\" Kupa",
+    "categoryId": "kupa",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_303fe2134b459b295f4ec0b95665da35.jpeg",
+        "alt": "Frog Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-10T08:18:46.810Z",
+    "published": false
+  },
+  {
+    "id": "s52512655",
+    "slug": "fishies-bardak",
+    "name": "\"Fishies\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_212e320e8e811fd6249623b50f2f4fbe.jpeg",
+        "alt": "Fishies Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-10T08:18:46.550Z",
+    "published": false
+  },
+  {
+    "id": "s52512618",
+    "slug": "chaos-bardak",
+    "name": "\"Chaos\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_93b9db5ee1d618195aefc52c1468b5ae.jpeg",
+        "alt": "Chaos Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-10T08:18:46.180Z",
+    "published": false
+  },
+  {
+    "id": "s52512596",
+    "slug": "sun-kupa",
+    "name": "\"Sun\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8b2139ed182b4814e76e2aa79539607e.jpeg",
+        "alt": "Sun Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-10T08:18:45.960Z",
+    "published": false
+  },
+  {
+    "id": "s52512569",
+    "slug": "red-pepper-bardak",
+    "name": "\"Red Pepper\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_4e7bab5b98e7a38398c7589ba9d4aba7.jpeg",
+        "alt": "Red Pepper Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-10T08:18:45.690Z",
+    "published": false
+  },
+  {
+    "id": "s52512528",
+    "slug": "red-flow-kupa",
+    "name": "\"Red Flow\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_edab64219339511653b0e2a21da73b07.jpeg",
+        "alt": "Red Flow Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-10T08:18:45.280Z",
+    "published": false
+  },
+  {
+    "id": "s52488279",
+    "slug": "red-stars-bardak",
+    "name": "\"Red Stars\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_a452dd2da862c3c8858bd2c3e562b195.jpeg",
+        "alt": "Red Stars Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-10T08:14:42.790Z",
+    "published": false
+  },
+  {
+    "id": "s52488230",
+    "slug": "fishes-bardak",
+    "name": "\"Fishes\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_92a908c8525577a5535028b8ddd81885.jpeg",
+        "alt": "Fishes Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-10T08:14:42.300Z",
+    "published": false
+  },
+  {
+    "id": "s52488179",
+    "slug": "cowboy-girl-bardak",
+    "name": "\"Cowboy Girl\" Bardak",
+    "categoryId": "bardak",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e96ccbdbdd17c3b558b32cff5cf1ce38.jpeg",
+        "alt": "Cowboy Girl Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-10T08:14:41.790Z",
+    "published": false
+  },
+  {
+    "id": "s52485211",
+    "slug": "little-girl-bardak",
+    "name": "\"Little Girl\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_3a30de8329e885b8dd33b9e452991ac6.jpeg",
+        "alt": "Little Girl Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-09T14:14:12.110Z",
+    "published": false
+  },
+  {
+    "id": "s52485072",
+    "slug": "blue-lines-kupa",
+    "name": "\"Blue Lines\" Kupa",
+    "categoryId": "kupa",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_52ab6e83e38cda3167de7f03cd04f391.jpeg",
+        "alt": "Blue Lines Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-08T02:14:10.720Z",
+    "published": false
+  },
+  {
+    "id": "s52483074",
+    "slug": "black-rabbit-bardak",
+    "name": "\"Black Rabbit\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c3c815f112363f88779a4969d6e48699.jpeg",
+        "alt": "Black Rabbit Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-08T02:13:50.740Z",
+    "published": false
+  },
+  {
+    "id": "s52483064",
+    "slug": "color-fish-bardak",
+    "name": "\"Color Fish\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_216f630f02b8d670c14320285c4e037c.jpeg",
+        "alt": "Color Fish Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-08T02:13:50.640Z",
+    "published": false
+  },
+  {
+    "id": "s52483039",
+    "slug": "blue-spiky-eyes-bardak",
+    "name": "\"Blue Spiky Eyes\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0930c81b64bd8a6d454670b22d218228.jpeg",
+        "alt": "Blue Spiky Eyes Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-07T08:13:50.390Z",
+    "published": false
+  },
+  {
+    "id": "s52482952",
+    "slug": "flower-lover-bardak",
+    "name": "\"Flower Lover\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/flower-lover-bardak/1.png",
+        "alt": "Flower Lover Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/flower-lover-bardak/2.png",
+        "alt": "Flower Lover Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/flower-lover-bardak/3.png",
+        "alt": "Flower Lover Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-04T00:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s52078330",
+    "slug": "lines-kupa",
+    "name": "\"Lines\" Kupa",
+    "categoryId": "kupa",
+    "price": 460,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_4dc9c308493429d17f3929eec12e749d.jpeg",
+        "alt": "Lines Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-02T01:06:23.300Z",
+    "published": false
+  },
+  {
+    "id": "s52078114",
+    "slug": "sheep-bardak",
+    "name": "\"Sheep\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c73e6798f8321fdb7f9d43d655dca078.jpeg",
+        "alt": "Sheep Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-02T01:06:21.140Z",
+    "published": false
+  },
+  {
+    "id": "s52078109",
+    "slug": "ducks-bardak",
+    "name": "\"Ducks\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_cc6addbb95a2285fa63e33e0ee80db63.jpeg",
+        "alt": "Ducks Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-02T01:06:21.090Z",
+    "published": false
+  },
+  {
+    "id": "s52074417",
+    "slug": "karpiz-bardak",
+    "name": "\"Karpız\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0c70a217b9d18839f2142320bfbc93ef.jpeg",
+        "alt": "Karpız Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-10-01T07:05:44.170Z",
+    "published": false
+  },
+  {
+    "id": "s51912939",
+    "slug": "slug-16",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_3e4001c990e8f1ef0492fb6f41e2d6d6.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-30T15:25:29.390Z",
+    "published": false
+  },
+  {
+    "id": "s51912933",
+    "slug": "slug-17",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_19e15556c7a86c94180cd45fed8950d7.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-30T15:25:29.330Z",
+    "published": false
+  },
+  {
+    "id": "s51912928",
+    "slug": "slug-18",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0a93ead22fb7bcf56d1c200b5bae53b1.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-30T15:25:29.280Z",
+    "published": false
+  },
+  {
+    "id": "s51912917",
+    "slug": "slug-19",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_2e65e2822ee2f700c52058fe16e8a880.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-30T15:25:29.170Z",
+    "published": false
+  },
+  {
+    "id": "s51912896",
+    "slug": "slug-20",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_3973e4abc9bd340827c4d0deff3492a8.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-30T15:25:28.960Z",
+    "published": false
+  },
+  {
+    "id": "s52074264",
+    "slug": "starry-bardak",
+    "name": "\"Starry\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_a4b9fce4d0dcd58024f45d6a4b5bf4bb.jpeg",
+        "alt": "Starry Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-30T13:05:42.640Z",
+    "published": false
+  },
+  {
+    "id": "s51912878",
+    "slug": "slug-21",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_95b7914f1e5787d5da6573e587de2015.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T21:25:28.780Z",
+    "published": false
+  },
+  {
+    "id": "s51912863",
+    "slug": "slug-22",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_104a6554eaff7ff2b201705edafb26f0.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T21:25:28.630Z",
+    "published": false
+  },
+  {
+    "id": "s51912854",
+    "slug": "slug-23",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_dbfc65d4ac0b7c644a47deac212efb51.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T21:25:28.540Z",
+    "published": false
+  },
+  {
+    "id": "s51912843",
+    "slug": "slug-24",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_fb1e19846aff9e17559465a19cea8dd2.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T21:25:28.430Z",
+    "published": false
+  },
+  {
+    "id": "s51912834",
+    "slug": "slug-25",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_1987fb7269d66ad6ad5f7e3c23dfd58b.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T21:25:28.340Z",
+    "published": false
+  },
+  {
+    "id": "s51912828",
+    "slug": "slug-26",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_185fc0f5d3c0cee2e82704a04cd7b219.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T21:25:28.280Z",
+    "published": false
+  },
+  {
+    "id": "s51912817",
+    "slug": "slug-27",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_5b4ab870880bce1c2d6b1d9ffe851ad0.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T21:25:28.170Z",
+    "published": false
+  },
+  {
+    "id": "s51912805",
+    "slug": "slug-28",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_63ea0bc22daa77586e853959719ac4f2.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T21:25:28.050Z",
+    "published": false
+  },
+  {
+    "id": "s51541310",
+    "slug": "slug-29",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f48b435d1eaa57597b1aa8ba4f542635.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:33.100Z",
+    "published": false
+  },
+  {
+    "id": "s51541298",
+    "slug": "slug-30",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e6e40f4d2b053c7f5222e29dcc50b44f.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:32.980Z",
+    "published": false
+  },
+  {
+    "id": "s51541276",
+    "slug": "slug-31",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d1ab3fcdebbcd99f9d44282761c56c0d.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:32.760Z",
+    "published": false
+  },
+  {
+    "id": "s51541259",
+    "slug": "slug-32",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_39aa5e23b6f6b131b2aca476934f377c.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:32.590Z",
+    "published": false
+  },
+  {
+    "id": "s51541251",
+    "slug": "slug-33",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_4311e6064d5eb0061ce29789b03bf7ab.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:32.510Z",
+    "published": false
+  },
+  {
+    "id": "s51541239",
+    "slug": "slug-34",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8d7d76653f1a60b61a8ef379d3b9ce14.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:32.390Z",
+    "published": false
+  },
+  {
+    "id": "s51541222",
+    "slug": "slug-35",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8bcf4f70deb0967a87755b717b73af82.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:32.220Z",
+    "published": false
+  },
+  {
+    "id": "s51541205",
+    "slug": "slug-36",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_67883a1d41964d1d9dfa57661c5f7d0c.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:32.050Z",
+    "published": false
+  },
+  {
+    "id": "s51541198",
+    "slug": "slug-37",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_b5cc49978881df8069d6a4446abcecd3.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:31.980Z",
+    "published": false
+  },
+  {
+    "id": "s51541186",
+    "slug": "slug-38",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_6f7cf8dbb1d0c49976b29f9b3a2bc7e4.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:31.860Z",
+    "published": false
+  },
+  {
+    "id": "s51541180",
+    "slug": "slug-39",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_1e7d058ec2856b77eb59462c3b7c0f02.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:31.800Z",
+    "published": false
+  },
+  {
+    "id": "s51541169",
+    "slug": "slug-40",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_cb00172488d2bb21368df9005f88c806.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:31.690Z",
+    "published": false
+  },
+  {
+    "id": "s51541143",
+    "slug": "slug-41",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_56d3b86eb5e93158e91e508491641de6.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T20:23:31.430Z",
+    "published": false
+  },
+  {
+    "id": "s51469998",
+    "slug": "gred-kulluk-2",
+    "name": "\"Gred\" Küllük",
+    "categoryId": "kulluk",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_bad72585686ae12ea019224bfe17d4de.jpeg",
+        "alt": "Gred Küllük, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T02:11:39.980Z",
+    "published": false
+  },
+  {
+    "id": "s51469950",
+    "slug": "pretty-girl-kupa",
+    "name": "\"Pretty Girl\" Kupa",
+    "categoryId": "kupa",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8acc4fd51292c61700d326e86d38c3fa.jpeg",
+        "alt": "Pretty Girl Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T02:11:39.500Z",
+    "published": false
+  },
+  {
+    "id": "s51443671",
+    "slug": "brown-dots-kase",
+    "name": "\"Brown Dots\" Kase",
+    "categoryId": "kase",
+    "price": 800,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e4a0a23b68ebaa65e9eaca6fc927684e.jpeg",
+        "alt": "Brown Dots Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-29T02:07:16.710Z",
+    "published": false
+  },
+  {
+    "id": "s50905789",
+    "slug": "crackle-bardak",
+    "name": "\"Crackle\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8e1605256e1f7d55269e5171ab29b93d.jpeg",
+        "alt": "Crackle Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-27T15:24:17.890Z",
+    "published": false
+  },
+  {
+    "id": "s51443512",
+    "slug": "karamela-kase",
+    "name": "\"Karamela\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_823f694369c5d5f10bdbaa0f2f069ba1.jpeg",
+        "alt": "Karamela Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-27T14:07:15.120Z",
+    "published": false
+  },
+  {
+    "id": "s51443483",
+    "slug": "karamela-mini-bardak",
+    "name": "\"Karamela\" Mini Bardak",
+    "categoryId": "bardak",
+    "price": 400,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f45805b0091f10fdb774ad154599eb61.jpeg",
+        "alt": "Karamela Mini Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-27T14:07:14.830Z",
+    "published": false
+  },
+  {
+    "id": "s51443419",
+    "slug": "cileks-bardak",
+    "name": "\"Çileks\" Bardak",
+    "categoryId": "bardak",
+    "price": 650,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_cb69c7da1cc7c3656ccb21f1dd1e15c4.jpeg",
+        "alt": "Çileks Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-27T14:07:14.190Z",
+    "published": false
+  },
+  {
+    "id": "s51443406",
+    "slug": "fall-bardak",
+    "name": "\"Fall\" Bardak",
+    "categoryId": "bardak",
+    "price": 650,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_253de27b24dca485ffc81fa94b570284.jpeg",
+        "alt": "Fall Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-27T14:07:14.060Z",
+    "published": false
+  },
+  {
+    "id": "s51414771",
+    "slug": "karya-bardak",
+    "name": "\"Karya\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e90ad9d042610d162e96cd6d67fba169.jpeg",
+        "alt": "Karya Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-27T14:02:27.710Z",
+    "published": false
+  },
+  {
+    "id": "s51414520",
+    "slug": "buzz-bardak",
+    "name": "\"Buzz\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_69b75f50acca01b2a030fd60dfa99c65.jpeg",
+        "alt": "Buzz Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-27T14:02:25.200Z",
+    "published": false
+  },
+  {
+    "id": "s51414484",
+    "slug": "woody-bardak",
+    "name": "\"Woody\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d3dc478c5b337e1f82189caae5edea7c.jpeg",
+        "alt": "Woody Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-27T14:02:24.840Z",
+    "published": false
+  },
+  {
+    "id": "s50905705",
+    "slug": "ocean-espresso-bardagi",
+    "name": "\"Ocean\" Espresso Bardağı",
+    "categoryId": "bardak",
+    "price": 300,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 6 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/ocean-espresso-bardagi/1.png",
+        "alt": "Ocean Espresso Bardağı, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/ocean-espresso-bardagi/2.png",
+        "alt": "Ocean Espresso Bardağı, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/ocean-espresso-bardagi/3.png",
+        "alt": "Ocean Espresso Bardağı, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-27T06:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s50905434",
+    "slug": "matte-purple-espresso-bardagi",
+    "name": "\"Matte Purple\" Espresso Bardağı",
+    "categoryId": "bardak",
+    "price": 300,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 5.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/matte-purple-espresso-bardagi/1.png",
+        "alt": "Matte Purple Espresso Bardağı, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/matte-purple-espresso-bardagi/2.png",
+        "alt": "Matte Purple Espresso Bardağı, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/matte-purple-espresso-bardagi/3.png",
+        "alt": "Matte Purple Espresso Bardağı, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-25T18:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s50905386",
+    "slug": "chocolate-bardak",
+    "name": "\"Chocolate\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_76e3f5f3c932cc7da743aed28d3cc1de.jpeg",
+        "alt": "Chocolate Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-25T09:24:13.860Z",
+    "published": false
+  },
+  {
+    "id": "s50905377",
+    "slug": "blues-bardak",
+    "name": "\"Blues\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ce45df00dfc1165b7b0199cf68b6b3b9.jpeg",
+        "alt": "Blues Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-25T09:24:13.770Z",
+    "published": false
+  },
+  {
+    "id": "s50892681",
+    "slug": "dots-bardak",
+    "name": "\"Dots\" Bardak",
+    "categoryId": "bardak",
+    "price": 350,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_7c0eb6a45a7b4688ad6382c9bdc87443.jpeg",
+        "alt": "Dots Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-24T15:22:06.810Z",
+    "published": false
+  },
+  {
+    "id": "s50810776",
+    "slug": "spiky-mirror-kulluk-2",
+    "name": "\"Spiky Mirror\" Küllük",
+    "categoryId": "kulluk",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c529e611db52d9696710a49e5cd00cc3.jpeg",
+        "alt": "Spiky Mirror Küllük, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-24T15:08:27.760Z",
+    "published": false
+  },
+  {
+    "id": "s50810405",
+    "slug": "spiky-kulluk-2",
+    "name": "\"Spiky\" Küllük",
+    "categoryId": "kulluk",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ebca9019d136c34d05b340dd2c2ee08e.jpeg",
+        "alt": "Spiky Küllük, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-24T15:08:24.050Z",
+    "published": false
+  },
+  {
+    "id": "s49995925",
+    "slug": "slug-68",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_6bedf2dc29776ae874d232486fe2543c.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:39:19.250Z",
+    "published": false
+  },
+  {
+    "id": "s49995910",
+    "slug": "slug-69",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_05b641c46741d27f3d9816a585ffe9e1.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:39:19.100Z",
+    "published": false
+  },
+  {
+    "id": "s49995894",
+    "slug": "slug-70",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_babe898a91c36645c1b6870b0ba47134.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:39:18.940Z",
+    "published": false
+  },
+  {
+    "id": "s49995879",
+    "slug": "slug-71",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_5523ca6776dfc2adafe12f3800b82160.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:39:18.790Z",
+    "published": false
+  },
+  {
+    "id": "s49995869",
+    "slug": "slug-72",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_4a42a8e5f552874c5e675d2815725e5f.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:39:18.690Z",
+    "published": false
+  },
+  {
+    "id": "s49995855",
+    "slug": "slug-73",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_2a61152581b5dd05b2c36741d2261910.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:39:18.550Z",
+    "published": false
+  },
+  {
+    "id": "s49995845",
+    "slug": "slug-74",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_1725c43e2c7eb15d47eb6626042a186a.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:39:18.450Z",
+    "published": false
+  },
+  {
+    "id": "s49995837",
+    "slug": "slug-75",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_29e48395f89da44ad4f3480afc840afa.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:39:18.370Z",
+    "published": false
+  },
+  {
+    "id": "s49995818",
+    "slug": "slug-76",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_00532f6f1a1414a87074d8ba47a9b1e8.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:39:18.180Z",
+    "published": false
+  },
+  {
+    "id": "s49995813",
+    "slug": "slug-77",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_fd03799ba34d7367892bc31761cd2282.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:39:18.130Z",
+    "published": false
+  },
+  {
+    "id": "s49932869",
+    "slug": "safir-mini-bardak",
+    "name": "\"Safir\" Mini Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_1310646e303a3895407f18e98d2a9e0f.jpeg",
+        "alt": "Safir Mini Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:28:48.690Z",
+    "published": false
+  },
+  {
+    "id": "s49932856",
+    "slug": "safir-bardak",
+    "name": "\"Safir\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_b5f6b38dabe7801d0f13fc42cedeb0b4.jpeg",
+        "alt": "Safir Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:28:48.560Z",
+    "published": false
+  },
+  {
+    "id": "s49932822",
+    "slug": "olive-bardak",
+    "name": "\"Olive\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_b28b22e5a0f702abc30de39cbd35ec42.jpeg",
+        "alt": "Olive Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:28:48.220Z",
+    "published": false
+  },
+  {
+    "id": "s49932809",
+    "slug": "olive-mini-bardak",
+    "name": "\"Olive\" Mini Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_1c9f1347bfdf55ee69aa8fceec0f7f4f.jpeg",
+        "alt": "Olive Mini Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:28:48.090Z",
+    "published": false
+  },
+  {
+    "id": "s50810373",
+    "slug": "ocean-dream-kase",
+    "name": "\"Ocean Dream\" Kase",
+    "categoryId": "kase",
+    "price": 700,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_58b9f81726f3305d564b7b1b406c60ea.jpeg",
+        "alt": "Ocean Dream Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:08:23.730Z",
+    "published": false
+  },
+  {
+    "id": "s49803377",
+    "slug": "slug-78",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_3192b844b4933d771f5c55a88ed0a6ac.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:07:13.770Z",
+    "published": false
+  },
+  {
+    "id": "s49803338",
+    "slug": "slug-79",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_2894625199c1112bd2f4be67d45ed1ae.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:07:13.380Z",
+    "published": false
+  },
+  {
+    "id": "s49803291",
+    "slug": "slug-80",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_65e7c13f013dce399ff4adf3435e6332.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:07:12.910Z",
+    "published": false
+  },
+  {
+    "id": "s49803278",
+    "slug": "slug-81",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_99b5cc252f1532431e0a35a5aa17efff.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:07:12.780Z",
+    "published": false
+  },
+  {
+    "id": "s49802453",
+    "slug": "blue-dots-mini-vazo",
+    "name": "\"Blue Dots\" Mini Vazo",
+    "categoryId": "sus",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_69f9c031519421db3ddfd3db029f06ee.jpeg",
+        "alt": "Blue Dots Mini Vazo, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:07:04.530Z",
+    "published": false
+  },
+  {
+    "id": "s49802356",
+    "slug": "mini-duvar-saksisi",
+    "name": "Mini Duvar Saksısı",
+    "categoryId": "sus",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_dad2c7f0c96740ea48321f6d83901c51.jpeg",
+        "alt": "Mini Duvar Saksısı, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T15:07:03.560Z",
+    "published": false
+  },
+  {
+    "id": "s50693840",
+    "slug": "memito-kulluk",
+    "name": "\"Memito\" Küllük",
+    "categoryId": "kulluk",
+    "price": 350,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_73acce30a2fd51d766d044192ab65176.jpeg",
+        "alt": "Memito Küllük, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:48:58.400Z",
+    "published": false
+  },
+  {
+    "id": "s50546492",
+    "slug": "slug-42",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_052a1fd8aa1f9cfc450569f02d0209cd.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:24.920Z",
+    "published": false
+  },
+  {
+    "id": "s50546471",
+    "slug": "slug-43",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_fb27e1a03c56f64eb018daf4426b3c52.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:24.710Z",
+    "published": false
+  },
+  {
+    "id": "s50546448",
+    "slug": "slug-44",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_1971fdbd3db878b455dc36dd95675faa.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:24.480Z",
+    "published": false
+  },
+  {
+    "id": "s50546422",
+    "slug": "slug-45",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_752981980612085ed2345a54e5d8a133.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:24.220Z",
+    "published": false
+  },
+  {
+    "id": "s50546391",
+    "slug": "slug-46",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8286150c08da48d1eefd738e6c25b8fb.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:23.910Z",
+    "published": false
+  },
+  {
+    "id": "s50546362",
+    "slug": "slug-47",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0226e599677209e71d562d005baccd8d.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:23.620Z",
+    "published": false
+  },
+  {
+    "id": "s50546332",
+    "slug": "slug-48",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_af086671650acc083fd6627bb9abb1d5.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:23.320Z",
+    "published": false
+  },
+  {
+    "id": "s50546061",
+    "slug": "slug-49",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0406f64ae88c783e19e59a23dbf2dfab.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:20.610Z",
+    "published": false
+  },
+  {
+    "id": "s50546033",
+    "slug": "slug-50",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_6146b2e537a48b1bb786e79ea2f918b6.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:20.330Z",
+    "published": false
+  },
+  {
+    "id": "s50545992",
+    "slug": "slug-51",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e8b2992df88fec63197368e8c7f640ce.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:19.920Z",
+    "published": false
+  },
+  {
+    "id": "s50545961",
+    "slug": "slug-52",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c323d5ef3ea0b4b0e4386048fa73a2df.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:19.610Z",
+    "published": false
+  },
+  {
+    "id": "s50545929",
+    "slug": "slug-53",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_79bfb470cb018353610b00dd9d7ca1d6.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:19.290Z",
+    "published": false
+  },
+  {
+    "id": "s50545842",
+    "slug": "slug-54",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_36e161621a8e1875201296fde949d908.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:18.420Z",
+    "published": false
+  },
+  {
+    "id": "s50545811",
+    "slug": "slug-55",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_a2e81dc5b75096d671bc2593cae823e8.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:18.110Z",
+    "published": false
+  },
+  {
+    "id": "s50545788",
+    "slug": "slug-56",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_355b889cfcb3837ff7225ed34c4926ee.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:17.880Z",
+    "published": false
+  },
+  {
+    "id": "s50545758",
+    "slug": "slug-57",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_72eefccc0ca13d3b4e836e34a6c157af.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:17.580Z",
+    "published": false
+  },
+  {
+    "id": "s50545725",
+    "slug": "mother-slug",
+    "name": "Mother Slug",
+    "categoryId": "slugs",
+    "price": 400,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_7f58ae0fd9b564a3fc26e321b6ed266d.jpeg",
+        "alt": "Mother Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:17.250Z",
+    "published": false
+  },
+  {
+    "id": "s50545669",
+    "slug": "slug-58",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_06d58407295fd925fb33758b3e927d7c.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:16.690Z",
+    "published": false
+  },
+  {
+    "id": "s50545650",
+    "slug": "slug-59",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_1e8573bd796317b113f92ca13ef758a5.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:16.500Z",
+    "published": false
+  },
+  {
+    "id": "s50545641",
+    "slug": "slug-60",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_dad3a57c7d759a10e44c16350a3ff58a.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T14:24:16.410Z",
+    "published": false
+  },
+  {
+    "id": "s50275580",
+    "slug": "slug-61",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_b820fdc5450c78bcf7d423cddc026466.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T13:39:15.800Z",
+    "published": false
+  },
+  {
+    "id": "s50275577",
+    "slug": "slug-62",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_12d52e1d40d3e980fa5b96acc34825fd.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T13:39:15.770Z",
+    "published": false
+  },
+  {
+    "id": "s50103747",
+    "slug": "slug-63",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f866a461718c40f9b8cfee87711484ab.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T13:10:37.470Z",
+    "published": false
+  },
+  {
+    "id": "s50103596",
+    "slug": "slug-64",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_89d66754e8be85ae241dac728a0874ee.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T13:10:35.960Z",
+    "published": false
+  },
+  {
+    "id": "s50103578",
+    "slug": "slug-65",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0be6dd4fa2724498f6a9a9732aeeb8aa.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T13:10:35.780Z",
+    "published": false
+  },
+  {
+    "id": "s50103562",
+    "slug": "slug-66",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_21308b2451e152f9d2679108908cf79a.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T13:10:35.620Z",
+    "published": false
+  },
+  {
+    "id": "s50103550",
+    "slug": "slug-67",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_02ec7189f8e459263d321cf610f46825.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-21T13:10:35.500Z",
+    "published": false
+  },
+  {
+    "id": "s49802285",
+    "slug": "pembik-kase",
+    "name": "\"Pembik\" Kase",
+    "categoryId": "kase",
+    "price": 400,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/pembik-kase/1.png",
+        "alt": "Pembik Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/pembik-kase/2.png",
+        "alt": "Pembik Kase, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/pembik-kase/3.png",
+        "alt": "Pembik Kase, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-21T06:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s49802259",
+    "slug": "nights-kase",
+    "name": "\"Nights\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_09698791a81508949e594b8bf21abd5e.jpeg",
+        "alt": "Nights Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-20T21:07:02.590Z",
+    "published": false
+  },
+  {
+    "id": "s49802126",
+    "slug": "summer-diet-kase",
+    "name": "\"Summer Diet\" Kase",
+    "categoryId": "kase",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_13aa50b8a257b82d3f6db1e0ceb569cd.jpeg",
+        "alt": "Summer Diet Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-20T21:07:01.260Z",
+    "published": false
+  },
+  {
+    "id": "s49802088",
+    "slug": "non-player-player",
+    "name": "\"Non-Player Player\"",
+    "categoryId": "sus",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ad3206f475e84a874dd4693bf7b7809f.jpeg",
+        "alt": "Non-Player Player, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-20T21:07:00.880Z",
+    "published": false
+  },
+  {
+    "id": "s49801703",
+    "slug": "flowy-bardak-2",
+    "name": "\"Flowy\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/flowy-bardak-2/1.png",
+        "alt": "Flowy Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/flowy-bardak-2/2.png",
+        "alt": "Flowy Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/flowy-bardak-2/3.png",
+        "alt": "Flowy Bardak, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/flowy-bardak-2/4.png",
+        "alt": "Flowy Bardak, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-20T12:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s49801288",
+    "slug": "sea-side-bardak",
+    "name": "\"Sea Side\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/sea-side-bardak/1.png",
+        "alt": "Sea Side Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/sea-side-bardak/2.png",
+        "alt": "Sea Side Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/sea-side-bardak/3.png",
+        "alt": "Sea Side Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-19T18:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s49801226",
+    "slug": "pinky-bardak-2",
+    "name": "\"Pinky\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_557c5579889b0d6cccf8da2e260c8dc9.jpeg",
+        "alt": "Pinky Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-19T09:06:52.260Z",
+    "published": false
+  },
+  {
+    "id": "s49800987",
+    "slug": "matte-blue-bardak",
+    "name": "\"Matte Blue\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_44136785b699350bc05db9c0a5229fc5.jpeg",
+        "alt": "Matte Blue Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T15:06:49.870Z",
+    "published": false
+  },
+  {
+    "id": "s49612622",
+    "slug": "slug-82",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_cc4534839560f8d94b10c7ea4a78451b.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:35:26.220Z",
+    "published": false
+  },
+  {
+    "id": "s49612614",
+    "slug": "slug-83",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_1f80274f47ac0ac0e6e20fc9d1c92cbd.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:35:26.140Z",
+    "published": false
+  },
+  {
+    "id": "s49612601",
+    "slug": "slug-84",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_99fcf664d852cbb6e57c593ada3e24e3.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:35:26.010Z",
+    "published": false
+  },
+  {
+    "id": "s49612589",
+    "slug": "slug-85",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_88aa68a1d7217186a0ec0e2962c10527.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:35:25.890Z",
+    "published": false
+  },
+  {
+    "id": "s49612575",
+    "slug": "slug-86",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_aa0fa1bee99bfb1f7a4c536991ac2fb2.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:35:25.750Z",
+    "published": false
+  },
+  {
+    "id": "s49612567",
+    "slug": "slug-87",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_5af6d6ebcef32caa4074e4f5864d07e1.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:35:25.670Z",
+    "published": false
+  },
+  {
+    "id": "s49612555",
+    "slug": "slug-88",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_92e66260750b0cec03226a1d8816b743.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:35:25.550Z",
+    "published": false
+  },
+  {
+    "id": "s49612549",
+    "slug": "slug-89",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0abaf2fe712167df5d62f2e48448efcb.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:35:25.490Z",
+    "published": false
+  },
+  {
+    "id": "s49612538",
+    "slug": "slug-90",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_05a84397267fe72ca41d7da4aa5ecd4e.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:35:25.380Z",
+    "published": false
+  },
+  {
+    "id": "s49612523",
+    "slug": "slug-91",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_2435ef368d2f9ad94d760f682d0a0283.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:35:25.230Z",
+    "published": false
+  },
+  {
+    "id": "s49455995",
+    "slug": "blackie-kupa",
+    "name": "\"Blackie\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_a926712c7a5a887872ae557449cecc66.jpeg",
+        "alt": "Blackie Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:09:19.950Z",
+    "published": false
+  },
+  {
+    "id": "s49455976",
+    "slug": "blue-love-kupa-kucuk",
+    "name": "\"Blue Love\" Kupa (Küçük)",
+    "categoryId": "kupa",
+    "price": 370,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_6da516757b6786b600abbcd3c9dca9f0.jpeg",
+        "alt": "Blue Love Kupa (Küçük), el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:09:19.760Z",
+    "published": false
+  },
+  {
+    "id": "s49455953",
+    "slug": "2li-mavi-kupa-kucuk",
+    "name": "2'li Mavi Kupa (Küçük)",
+    "categoryId": "kupa",
+    "price": 650,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f004bf55ff92e68ddde2e43ac3a42e15.jpeg",
+        "alt": "2'li Mavi Kupa (Küçük), el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:09:19.530Z",
+    "published": false
+  },
+  {
+    "id": "s49455930",
+    "slug": "sea-vibes-kupa",
+    "name": "\"Sea Vibes\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_cd6ae19e2e488fbaba661af0a7060b86.jpeg",
+        "alt": "Sea Vibes Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:09:19.300Z",
+    "published": false
+  },
+  {
+    "id": "s49455915",
+    "slug": "fishy-bardak",
+    "name": "\"Fishy\" Bardak",
+    "categoryId": "bardak",
+    "price": 580,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c2bcb6a38007e17161c4370f0157f1c1.jpeg",
+        "alt": "Fishy Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-18T14:09:19.150Z",
+    "published": false
+  },
+  {
+    "id": "s49455881",
+    "slug": "cherry-berry-bardak",
+    "name": "\"Cherry Berry\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0d2d65a3defcdd1b2d16ac818736a5eb.jpeg",
+        "alt": "Cherry Berry Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T20:09:18.810Z",
+    "published": false
+  },
+  {
+    "id": "s49301470",
+    "slug": "slug-92",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c48a9d7fab9e3763a442f922185ee8e6.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T19:43:34.700Z",
+    "published": false
+  },
+  {
+    "id": "s49301451",
+    "slug": "slug-93",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d17c8612e8f1464221745501b8088490.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T19:43:34.510Z",
+    "published": false
+  },
+  {
+    "id": "s49301437",
+    "slug": "slug-94",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f7d9c9702899a540486e103940618a9b.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T19:43:34.370Z",
+    "published": false
+  },
+  {
+    "id": "s49301412",
+    "slug": "slug-95",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_3205212be9d5048f5cb5ce807b0ac6cc.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T19:43:34.120Z",
+    "published": false
+  },
+  {
+    "id": "s49301399",
+    "slug": "slug-96",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 200,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_07cabd666de39998431c0213efc7761b.jpeg",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T19:43:33.990Z",
+    "published": false
+  },
+  {
+    "id": "s49301353",
+    "slug": "crystal-kupa",
+    "name": "\"Crystal\" Kupa",
+    "categoryId": "kupa",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_7846e39e36c7f7c597fba8446200d22c.jpeg",
+        "alt": "Crystal Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T19:43:33.530Z",
+    "published": false
+  },
+  {
+    "id": "s49301331",
+    "slug": "animos-kupa",
+    "name": "\"Animos\" Kupa",
+    "categoryId": "kupa",
+    "price": 540,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d3ae793fee5f19cb70feed2d2779ac88.jpeg",
+        "alt": "Animos Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T19:43:33.310Z",
+    "published": false
+  },
+  {
+    "id": "s49301312",
+    "slug": "gojo-kupa",
+    "name": "\"Gojo\" Kupa",
+    "categoryId": "kupa",
+    "price": 570,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_fe8495ce5ebad415cca2fad86eec0cca.jpeg",
+        "alt": "Gojo Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T19:43:33.120Z",
+    "published": false
+  },
+  {
+    "id": "s49301298",
+    "slug": "late-night-bardak",
+    "name": "\"Late Night\" Bardak",
+    "categoryId": "bardak",
+    "price": 530,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_bc8c1b693821f7713e6fab9d9cd10715.jpeg",
+        "alt": "Late Night Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T19:43:32.980Z",
+    "published": false
+  },
+  {
+    "id": "s49301286",
+    "slug": "pembi-kupa",
+    "name": "\"Pembi\" Kupa",
+    "categoryId": "kupa",
+    "price": 540,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8754572a11f0374e1f1f4aa7f3225302.jpeg",
+        "alt": "Pembi Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T19:43:32.860Z",
+    "published": false
+  },
+  {
+    "id": "s49301249",
+    "slug": "konfeti-kupa",
+    "name": "\"Konfeti\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c249fb564a9722605a14bae3572662ed.jpeg",
+        "alt": "Konfeti Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:43:32.490Z",
+    "published": false
+  },
+  {
+    "id": "s49068450",
+    "slug": "berry-kupa",
+    "name": "\"Berry\" Kupa",
+    "categoryId": "kupa",
+    "price": 480,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_11abd7b2c9c3bb58e66a7f93b8e6537f.jpeg",
+        "alt": "Berry Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:04:44.500Z",
+    "published": false
+  },
+  {
+    "id": "s49068428",
+    "slug": "green-leopar-kase",
+    "name": "\"Green Leopar\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ece43b8e5c9ed9700e5c7790dec01729.jpeg",
+        "alt": "Green Leopar Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:04:44.280Z",
+    "published": false
+  },
+  {
+    "id": "s49068408",
+    "slug": "sluuugss-kase",
+    "name": "\"Sluuugss\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_dcb7b9264040cbcd6ed7b7a0c06b4c3c.jpeg",
+        "alt": "Sluuugss Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:04:44.080Z",
+    "published": false
+  },
+  {
+    "id": "s49068389",
+    "slug": "sista-2li-kupa",
+    "name": "\"Sista\" 2'li Kupa",
+    "categoryId": "kupa",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_5ac5e9833fbea23414bb3ec76060cf2f.jpeg",
+        "alt": "Sista 2'li Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:04:43.890Z",
+    "published": false
+  },
+  {
+    "id": "s49068361",
+    "slug": "red-flow-kupa-2",
+    "name": "\"Red Flow\" Kupa",
+    "categoryId": "kupa",
+    "price": 520,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_6e51d45b21d16565b7e5df11e77a16bc.jpeg",
+        "alt": "Red Flow Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:04:43.610Z",
+    "published": false
+  },
+  {
+    "id": "s49068347",
+    "slug": "pink-stuff-kupa",
+    "name": "\"Pink Stuff\" Kupa",
+    "categoryId": "kupa",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e5919d961704e18d4c723c49a76e4c4f.jpeg",
+        "alt": "Pink Stuff Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:04:43.470Z",
+    "published": false
+  },
+  {
+    "id": "s49068322",
+    "slug": "chilli-bardak",
+    "name": "\"Chilli\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_84d1cb6c740faff4053139e1bdf918b3.jpeg",
+        "alt": "Chilli Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:04:43.220Z",
+    "published": false
+  },
+  {
+    "id": "s49068291",
+    "slug": "donald-duck-bardak",
+    "name": "\"Donald Duck\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_eea1e52cc48310819a73a1aac97ace30.jpeg",
+        "alt": "Donald Duck Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:04:42.910Z",
+    "published": false
+  },
+  {
+    "id": "s49068281",
+    "slug": "apple-kupa",
+    "name": "\"Apple\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ce89f2ebd153a22854266c96e0d645bd.jpeg",
+        "alt": "Apple Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:04:42.810Z",
+    "published": false
+  },
+  {
+    "id": "s49068251",
+    "slug": "froggs-bardak",
+    "name": "\"Froggs\" Bardak",
+    "categoryId": "bardak",
+    "price": 540,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d58e992d90d3401ba2b854c0c61517ab.jpeg",
+        "alt": "Froggs Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-17T01:04:42.510Z",
+    "published": false
+  },
+  {
+    "id": "s48511504",
+    "slug": "bubbly-fishes-bardak",
+    "name": "\"Bubbly Fishes\" Bardak",
+    "categoryId": "bardak",
+    "price": 540,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e1d0f22145aa61af3e42327642974f5c.JPG",
+        "alt": "Bubbly Fishes Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-16T08:18:35.040Z",
+    "published": false
+  },
+  {
+    "id": "s48511469",
+    "slug": "espressy-bardak",
+    "name": "\"Espressy\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_2b3ad67b606d3b5a0eafdfa341ecbf81.JPG",
+        "alt": "Espressy Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-16T08:18:34.690Z",
+    "published": false
+  },
+  {
+    "id": "s48511458",
+    "slug": "fishy-kupa",
+    "name": "\"Fishy\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_79f6f9c9e47b62f222182b64542192bf.JPG",
+        "alt": "Fishy Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-16T08:18:34.580Z",
+    "published": false
+  },
+  {
+    "id": "s48511443",
+    "slug": "stars-tabak",
+    "name": "\"Stars\" Tabak",
+    "categoryId": "kase",
+    "price": 340,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c9607bdd0395d8ecc2ff390a07b0992b.JPG",
+        "alt": "Stars Tabak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-16T08:18:34.430Z",
+    "published": false
+  },
+  {
+    "id": "s48511427",
+    "slug": "galaxy-takilik",
+    "name": "\"Galaxy\" Takılık",
+    "categoryId": "sus",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0ce9e0c2d997b084c7218d6fe950616d.JPG",
+        "alt": "Galaxy Takılık, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-16T08:18:34.270Z",
+    "published": false
+  },
+  {
+    "id": "s48511417",
+    "slug": "pinky-takilik",
+    "name": "\"Pinky\" Takılık",
+    "categoryId": "sus",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_954e8257aa7ab40468df2ccefe9e6871.JPG",
+        "alt": "Pinky Takılık, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-16T08:18:34.170Z",
+    "published": false
+  },
+  {
+    "id": "s48511403",
+    "slug": "greed-takilik",
+    "name": "\"Greed\" Takılık",
+    "categoryId": "sus",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0ea9dffc8134f68951e8de78e397fb87.JPG",
+        "alt": "Greed Takılık, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-16T08:18:34.030Z",
+    "published": false
+  },
+  {
+    "id": "s48511384",
+    "slug": "blue-takilik",
+    "name": "\"Blue\" Takılık",
+    "categoryId": "sus",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d6a74fbfbc6f4f3d7669cc0f2bd9e425.JPG",
+        "alt": "Blue Takılık, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-16T08:18:33.840Z",
+    "published": false
+  },
+  {
+    "id": "s49068212",
+    "slug": "fissh-kase",
+    "name": "\"Fissh\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c1ace54c60e861ef185a545c0814e7f5.jpeg",
+        "alt": "Fissh Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-16T07:04:42.120Z",
+    "published": false
+  },
+  {
+    "id": "s47328995",
+    "slug": "muddy-kase",
+    "name": "Muddy Kase",
+    "categoryId": "kase",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_fd9fd7d52b0dfbdc5e33e71a9b658602.JPG",
+        "alt": "Muddy Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:48:09.950Z",
+    "published": false
+  },
+  {
+    "id": "s47328980",
+    "slug": "blueish-kase",
+    "name": "Blueish Kase",
+    "categoryId": "kase",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_bdb0dfeae821524de67f5750fd1fb28c.JPG",
+        "alt": "Blueish Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:48:09.800Z",
+    "published": false
+  },
+  {
+    "id": "s47328517",
+    "slug": "nova-kase",
+    "name": "Nova Kase",
+    "categoryId": "kase",
+    "price": 700,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e573fa236eb0e0908823a852320dd050.JPG",
+        "alt": "Nova Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:48:05.170Z",
+    "published": false
+  },
+  {
+    "id": "s47328417",
+    "slug": "yarn-trace-bardak",
+    "name": "Yarn Trace Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8af374b93bf99dba370c10983b8cdc89.JPG",
+        "alt": "Yarn Trace Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:48:04.170Z",
+    "published": false
+  },
+  {
+    "id": "s47328220",
+    "slug": "semi-blue-matte-bardak",
+    "name": "Semi-Blue Matte Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_df2659db801cbe0fc26f2a45886f3047.JPG",
+        "alt": "Semi-Blue Matte Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:48:02.200Z",
+    "published": false
+  },
+  {
+    "id": "s48267388",
+    "slug": "pool-kase",
+    "name": "\"Pool\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_331975a1db337da1e028c3bfd8ae6d55.jpeg",
+        "alt": "Pool Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:37:53.880Z",
+    "published": false
+  },
+  {
+    "id": "s48267365",
+    "slug": "brat-kupa",
+    "name": "\"brat\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c9bca75df53a6c17648ca0d50c99269e.jpeg",
+        "alt": "brat Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:37:53.650Z",
+    "published": false
+  },
+  {
+    "id": "s48267357",
+    "slug": "karpuz-kupa",
+    "name": "\"Karpuz\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ccaddb994b73ff8473aabe7876e281c1.jpeg",
+        "alt": "Karpuz Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:37:53.570Z",
+    "published": false
+  },
+  {
+    "id": "s48267341",
+    "slug": "apples-kupa",
+    "name": "\"Apples\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_407201d073f83925ce688fb6a29d1391.jpeg",
+        "alt": "Apples Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:37:53.410Z",
+    "published": false
+  },
+  {
+    "id": "s48106243",
+    "slug": "ducks-kupa",
+    "name": "\"Ducks\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_9063f80e1258f3e59c68e417d9e962e4.jpeg",
+        "alt": "Ducks Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:11:02.430Z",
+    "published": false
+  },
+  {
+    "id": "s48106220",
+    "slug": "weird-stars-kupa",
+    "name": "\"Weird Stars\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_792dfe5a51cd74420f725ed670fd1b46.jpeg",
+        "alt": "Weird Stars Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:11:02.200Z",
+    "published": false
+  },
+  {
+    "id": "s48106209",
+    "slug": "mee-kupa",
+    "name": "\"Mee\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c34bfa1e5e07cbdfd87050cca055d2a7.jpeg",
+        "alt": "Mee Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:11:02.090Z",
+    "published": false
+  },
+  {
+    "id": "s48106200",
+    "slug": "dijital-sirk-kupa",
+    "name": "\"Dijital Sirk\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_b3934fc719dc9f2ffcc75e33c33938dd.jpeg",
+        "alt": "Dijital Sirk Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T13:11:02.000Z",
+    "published": false
+  },
+  {
+    "id": "s48020134",
+    "slug": "summer-bardak",
+    "name": "\"Summer\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8b333b9f1befd53212955eba87b3b5df.JPG",
+        "alt": "Summer Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:41.340Z",
+    "published": false
+  },
+  {
+    "id": "s48020119",
+    "slug": "tomato-bardak-3",
+    "name": "\"Tomato\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8d50168a52b1d6f7dcc304977d8eb021.JPG",
+        "alt": "Tomato Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:41.190Z",
+    "published": false
+  },
+  {
+    "id": "s48020102",
+    "slug": "porti-head-bardak",
+    "name": "\"Porti-Head\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8669ee77a7f1a5a326e11df3256dfd97.JPG",
+        "alt": "Porti-Head Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:41.020Z",
+    "published": false
+  },
+  {
+    "id": "s48020077",
+    "slug": "house-bardak",
+    "name": "\"House\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f6f8b83da2ec41aca41eaa0e12d92eff.JPG",
+        "alt": "House Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:40.770Z",
+    "published": false
+  },
+  {
+    "id": "s48020061",
+    "slug": "pride-bardak",
+    "name": "\"Pride\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_87ed3d9a4c44254181df5e0b201cce5b.JPG",
+        "alt": "Pride Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:40.610Z",
+    "published": false
+  },
+  {
+    "id": "s48020044",
+    "slug": "cat-frames-bardak",
+    "name": "\"Cat Frames\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0d30d7463a4ad7282687090c5ed9442e.JPG",
+        "alt": "Cat Frames Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:40.440Z",
+    "published": false
+  },
+  {
+    "id": "s48019989",
+    "slug": "fruit-heads-bardak",
+    "name": "\"Fruit Heads\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_6737e5056699a3e63eb3ba5571b247ce.JPG",
+        "alt": "Fruit Heads Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:39.890Z",
+    "published": false
+  },
+  {
+    "id": "s48019968",
+    "slug": "dama-bardak",
+    "name": "\"Dama\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_43fa9581e2876b7719d11b3dc01d01ad.JPG",
+        "alt": "Dama Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:39.680Z",
+    "published": false
+  },
+  {
+    "id": "s48019905",
+    "slug": "meow-bardak",
+    "name": "\"Meow\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_ba21a353871250f5cf2f87bbf3a8ad29.JPG",
+        "alt": "Meow Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:39.050Z",
+    "published": false
+  },
+  {
+    "id": "s48019887",
+    "slug": "kuzular-bardak-3",
+    "name": "\"Kuzular\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_05063d0fa05b0dbbf61f3e1c4a046332.JPG",
+        "alt": "Kuzular Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:38.870Z",
+    "published": false
+  },
+  {
+    "id": "s48019860",
+    "slug": "kuzular-bardak-4",
+    "name": "\"Kuzular\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_2172d7c60cb85928d6e43d6d87d76ea3.JPG",
+        "alt": "Kuzular Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:38.600Z",
+    "published": false
+  },
+  {
+    "id": "s48019811",
+    "slug": "weird-fishes-bardak",
+    "name": "\"Weird Fishes\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_4aaf712d7d6e9f2b99c46744f0b63822.JPG",
+        "alt": "Weird Fishes Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:38.110Z",
+    "published": false
+  },
+  {
+    "id": "s48019767",
+    "slug": "ducks-kupa-2",
+    "name": "\"Ducks\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_976085526a5d38ecb08770d433c3447e.JPG",
+        "alt": "Ducks Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:37.670Z",
+    "published": false
+  },
+  {
+    "id": "s48019755",
+    "slug": "leopar-kase",
+    "name": "\"Leopar\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_bc0747b5ed60accb8a02f99117b91f48.JPG",
+        "alt": "Leopar Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:37.550Z",
+    "published": false
+  },
+  {
+    "id": "s48019736",
+    "slug": "cactus-kase",
+    "name": "\"Cactus\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_43fa3e1b3549d2979a3fd9c12ebce8d3.JPG",
+        "alt": "Cactus Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:37.360Z",
+    "published": false
+  },
+  {
+    "id": "s48019710",
+    "slug": "purple-lines-kupa",
+    "name": "\"Purple Lines\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_10d2d129aa329550951d384840991d2b.JPG",
+        "alt": "Purple Lines Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:37.100Z",
+    "published": false
+  },
+  {
+    "id": "s48019694",
+    "slug": "cactus-kupa",
+    "name": "\"Cactus\" Kupa",
+    "categoryId": "kupa",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e4336be60a039671b4c626561d574663.JPG",
+        "alt": "Cactus Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:36.940Z",
+    "published": false
+  },
+  {
+    "id": "s48019671",
+    "slug": "snail-kupa",
+    "name": "\"Snail\" Kupa",
+    "categoryId": "kupa",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_0d5299c744982bb07fb597dbaecfc2b0.JPG",
+        "alt": "Snail Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-15T12:56:36.710Z",
+    "published": false
+  },
+  {
+    "id": "s47328155",
+    "slug": "purple-dots-matte-buyuk-kase",
+    "name": "Purple Dots Matte Büyük Kase",
+    "categoryId": "kase",
+    "price": 750,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5 cm · Çap: 21.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/purple-dots-matte-buyuk-kase/1.png",
+        "alt": "Purple Dots Matte Büyük Kase, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-15T06:00:00.000Z",
+    "published": false
+  },
+  {
+    "id": "s46669282",
+    "slug": "dotted-bardak",
+    "name": "\"Dotted\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_e1608e27a9f695a641f3ca99fd0c3ddf.JPG",
+        "alt": "Dotted Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T20:44:52.820Z",
+    "published": false
+  },
+  {
+    "id": "s47072350",
+    "slug": "mud-tabak",
+    "name": "\"Mud\" Tabak",
+    "categoryId": "kase",
+    "price": 390,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f428235ebae55f252199f82ab084f081.jpeg",
+        "alt": "Mud Tabak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T19:05:23.500Z",
+    "published": false
+  },
+  {
+    "id": "s47072277",
+    "slug": "mud-bardak",
+    "name": "\"Mud\" Bardak",
+    "categoryId": "bardak",
+    "price": 430,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_fe7807d183a42d0a808803d975880cf1.jpeg",
+        "alt": "Mud Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T19:05:22.770Z",
+    "published": false
+  },
+  {
+    "id": "s47019301",
+    "slug": "bermuda-kase",
+    "name": "\"Bermuda\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_7335b196ac3880d2c455c032b47155c8.JPG",
+        "alt": "Bermuda Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T18:56:33.010Z",
+    "published": false
+  },
+  {
+    "id": "s47019160",
+    "slug": "grey-kupa",
+    "name": "\"Grey\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_7b1a51f8b4fb8603bf82ef0bcd1e1c0e.JPG",
+        "alt": "Grey Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T18:56:31.600Z",
+    "published": false
+  },
+  {
+    "id": "s47019074",
+    "slug": "laci-kupa",
+    "name": "\"Laci\" Kupa",
+    "categoryId": "kupa",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_6839aa8a1ef0341765b52965758ccecf.JPG",
+        "alt": "Laci Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T18:56:30.740Z",
+    "published": false
+  },
+  {
+    "id": "s47018998",
+    "slug": "rainy-bardak",
+    "name": "\"Rainy\" Bardak",
+    "categoryId": "bardak",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f0971fe0fd8d9141639267f3cea45193.JPG",
+        "alt": "Rainy Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T18:56:29.980Z",
+    "published": false
+  },
+  {
+    "id": "s45917910",
+    "slug": "clay-red-v005-exe-bardak",
+    "name": "\"clay//red_v005.exe\" bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_9845e0ebcba180e8663fa02544f4ca04.JPG",
+        "alt": "clay//red_v005.exe bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T03:26:19.100Z",
+    "published": false
+  },
+  {
+    "id": "s45917759",
+    "slug": "clay-red-v003-exe-bardak",
+    "name": "\"clay//red_v003.exe\" bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_eec28ec15b75c0a9f221033bb727792b.JPG",
+        "alt": "clay//red_v003.exe bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T03:26:17.590Z",
+    "published": false
+  },
+  {
+    "id": "s45917702",
+    "slug": "reflect-bardak",
+    "name": "\"Reflect\" Bardak",
+    "categoryId": "bardak",
+    "price": 340,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_9e40673ad934b7a1d139dc433086550b.JPG",
+        "alt": "Reflect Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T03:26:17.020Z",
+    "published": false
+  },
+  {
+    "id": "s45829799",
+    "slug": "blue-heart-kupa",
+    "name": "\"Blue Heart\" Kupa",
+    "categoryId": "kupa",
+    "price": 400,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_cc5a7a6ad07132582c4559063668568f.JPG",
+        "alt": "Blue Heart Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T03:11:37.990Z",
+    "published": false
+  },
+  {
+    "id": "s46588283",
+    "slug": "imperfect-buyuk-kase",
+    "name": "\"Imperfect\" Büyük Kase",
+    "categoryId": "kase",
+    "price": 850,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_db02f97f25d31b8399741be487908c83.JPG",
+        "alt": "Imperfect Büyük Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T02:31:22.830Z",
+    "published": false
+  },
+  {
+    "id": "s46130857",
+    "slug": "clay-red-v011-exe-bardak",
+    "name": "\"clay//red_v011.exe\" bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c0aa7c3b2ebbb3c3e42de06a70d40517.JPG",
+        "alt": "clay//red_v011.exe bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T01:15:08.570Z",
+    "published": false
+  },
+  {
+    "id": "s46130792",
+    "slug": "clay-red-v010-exe-bardak",
+    "name": "\"clay//red_v010.exe\" bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_6b4c60731dba84ff9508bf025bd0dcf6.JPG",
+        "alt": "clay//red_v010.exe bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T01:15:07.920Z",
+    "published": false
+  },
+  {
+    "id": "s46130741",
+    "slug": "clay-red-v009-exe-kase",
+    "name": "\"clay//red_v009.exe\" kase",
+    "categoryId": "kase",
+    "price": 400,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d309e86e0648cee9b25d78cc64b29491.JPG",
+        "alt": "clay//red_v009.exe kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T01:15:07.410Z",
+    "published": false
+  },
+  {
+    "id": "s46130721",
+    "slug": "clay-red-v008-exe-kase",
+    "name": "\"clay//red_v008.exe\" kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_4f337ec1574e885f079cf99f523e77d0.JPG",
+        "alt": "clay//red_v008.exe kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-14T01:15:07.210Z",
+    "published": false
+  },
+  {
+    "id": "s42689061",
+    "slug": "purpy-kupa",
+    "name": "\"Purpy\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d447cfd8dcb3a4df2d09f77858d160dd.jpeg",
+        "alt": "Purpy Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-12T14:48:10.610Z",
+    "published": false
+  },
+  {
+    "id": "s44665542",
+    "slug": "bluegreen-bardak",
+    "name": "\"BlueGreen\" Bardak",
+    "categoryId": "bardak",
+    "price": 400,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_babca845763a8fc72c586d1f096de99e.JPG",
+        "alt": "BlueGreen Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-12T14:44:15.420Z",
+    "published": false
+  },
+  {
+    "id": "s42495197",
+    "slug": "spaced-kase",
+    "name": "\"Spaced\" Kase",
+    "categoryId": "kase",
+    "price": 650,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_c35d05827de8312a907982c77372511c.JPG",
+        "alt": "Spaced Kase, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-12T14:15:51.970Z",
+    "published": false
+  },
+  {
+    "id": "s34466434",
+    "slug": "raspberry-bardak",
+    "name": "Raspberry Bardak",
+    "categoryId": "bardak",
+    "price": 400,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_f19d4c6e6a6999894eeb86fe609e2b47.jpeg",
+        "alt": "Raspberry Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-12T14:11:04.340Z",
+    "published": false
+  },
+  {
+    "id": "s45339424",
+    "slug": "mesmerize-bardak",
+    "name": "\"Mesmerize\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_8bb32a4330c2141c9a09043185f1242e.jpeg",
+        "alt": "Mesmerize Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-12T13:49:54.240Z",
+    "published": false
+  },
+  {
+    "id": "s45326146",
+    "slug": "spiral-snake-bardak",
+    "name": "\"Spiral Snake\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_d2710fcdccca246925326ffdbef06b47.JPG",
+        "alt": "Spiral Snake Bardak, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-12T13:47:41.460Z",
+    "published": false
+  },
+  {
+    "id": "s41073022",
+    "slug": "octopus-kupa",
+    "name": "\"Octopus\" Kupa",
+    "categoryId": "kupa",
+    "price": 540,
+    "stock": 0,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "https://cdn.shopier.app/pictures_large/cybersatelier_32caa565911c6386fc9520ab2bcf2e46.JPG",
+        "alt": "Octopus Kupa, el yapımı seramik",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-09-12T13:05:30.220Z",
+    "published": false
+  }
+]

@@ -1,7 +1,6 @@
 import type { Api } from "../types";
-import { categories } from "./categories";
 import { content } from "./content";
-import { events } from "./events";
+import { categories, events } from "@/lib/content";
 import { orders } from "./orders";
 import { products } from "./products";
 

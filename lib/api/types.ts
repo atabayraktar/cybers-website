@@ -66,6 +66,37 @@ export type SiteContent = {
   heroImages: { src: string; alt: string }[];
   showcaseProductIds: string[];
   aboutNotes: { who: string; text: string }[];
+  postcards: Postcard[];
+};
+/** Empty `src`: the postcard shows its placeholder. */
+export type Postcard = { src: string; alt: string; caption: string };
+export type SocialName = "Instagram" | "TikTok" | "Mail" | "Shopier";
+/** Shape of content/site.json. */
+export type SiteData = {
+  infoBar: { id: string; text: string; on: boolean }[];
+  heroImages: { src: string; alt: string }[];
+  showcaseIds: string[];
+  notes: { who: string; text: string }[];
+  postcards: Postcard[];
+  texts: { footer: string; noEvents: string; care: string };
+  socials: { label: SocialName; handle: string; href: string }[];
+  shipping: { freeFrom: number; standard: number; express: number };
+  seller: Record<
+    | "name"
+    | "brand"
+    | "taxOffice"
+    | "taxNo"
+    | "mersis"
+    | "address"
+    | "phone"
+    | "email"
+    | "kep"
+    | "chamber"
+    | "chamberRules"
+    | "returnAddress",
+    string
+  >;
+  delivery: Record<"carrier" | "returnCarrier" | "dispatch" | "standard" | "express", string>;
 };
 
 export interface Api {

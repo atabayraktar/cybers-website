@@ -1,0 +1,4292 @@
+[
+  {
+    "id": "s54664980",
+    "slug": "red-flow-charm",
+    "name": "\"Red Flow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 15.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/red-flow-charm/1.webp",
+        "alt": "Red Flow Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/red-flow-charm/2.webp",
+        "alt": "Red Flow Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54664961",
+    "slug": "bright-purple-charm",
+    "name": "\"Bright Purple\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 13.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/bright-purple-charm/1.webp",
+        "alt": "Bright Purple Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/bright-purple-charm/2.webp",
+        "alt": "Bright Purple Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T11:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54664937",
+    "slug": "black-pinky-charm",
+    "name": "\"Black Pinky\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 14 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/black-pinky-charm/1.webp",
+        "alt": "Black Pinky Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/black-pinky-charm/2.webp",
+        "alt": "Black Pinky Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T10:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54664928",
+    "slug": "soft-blue-yellow-charm",
+    "name": "\"Soft Blue Yellow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 10 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/soft-blue-yellow-charm/1.webp",
+        "alt": "Soft Blue Yellow Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/soft-blue-yellow-charm/2.webp",
+        "alt": "Soft Blue Yellow Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T09:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54664826",
+    "slug": "pinky-red-charm",
+    "name": "\"Pinky Red\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/pinky-red-charm/1.webp",
+        "alt": "Pinky Red Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/pinky-red-charm/2.webp",
+        "alt": "Pinky Red Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T08:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54664719",
+    "slug": "orange-pinky-charm",
+    "name": "\"Orange Pinky\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/orange-pinky-charm/1.webp",
+        "alt": "Orange Pinky Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/orange-pinky-charm/2.webp",
+        "alt": "Orange Pinky Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T07:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54664575",
+    "slug": "turunc-siyah-charm",
+    "name": "\"Turunç Siyah\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 13.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/turunc-siyah-charm/1.webp",
+        "alt": "Turunç Siyah Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/turunc-siyah-charm/2.webp",
+        "alt": "Turunç Siyah Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54664526",
+    "slug": "blackie-charm",
+    "name": "\"Blackie\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 12.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/blackie-charm/1.webp",
+        "alt": "Blackie Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/blackie-charm/2.webp",
+        "alt": "Blackie Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T05:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54664503",
+    "slug": "soft-yellow-charm",
+    "name": "\"Soft Yellow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/soft-yellow-charm/1.webp",
+        "alt": "Soft Yellow Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/soft-yellow-charm/2.webp",
+        "alt": "Soft Yellow Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T04:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54572285",
+    "slug": "mini-juice-juice-box",
+    "name": "\"Mini Juice\" Juice Box",
+    "categoryId": "sus",
+    "price": 350,
+    "stock": 1,
+    "sizeText": "Uzunluk: 5 cm x 3.5 cm x 2.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/mini-juice-juice-box/1.webp",
+        "alt": "Mini Juice Juice Box, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/mini-juice-juice-box/2.webp",
+        "alt": "Mini Juice Juice Box, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/mini-juice-juice-box/3.webp",
+        "alt": "Mini Juice Juice Box, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/mini-juice-juice-box/4.webp",
+        "alt": "Mini Juice Juice Box, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T03:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54491485",
+    "slug": "orange-charm-2",
+    "name": "\"Orange\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/orange-charm-2/1.webp",
+        "alt": "Orange Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/orange-charm-2/2.webp",
+        "alt": "Orange Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T02:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54491454",
+    "slug": "pinky-charm",
+    "name": "\"Pinky\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/pinky-charm/1.webp",
+        "alt": "Pinky Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/pinky-charm/2.webp",
+        "alt": "Pinky Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T01:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54491410",
+    "slug": "lilac-flow-charm",
+    "name": "\"Lilac Flow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 16 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/lilac-flow-charm/1.webp",
+        "alt": "Lilac Flow Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/lilac-flow-charm/2.webp",
+        "alt": "Lilac Flow Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-26T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54491350",
+    "slug": "red-flow-charm-2",
+    "name": "\"Red Flow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 14 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/red-flow-charm-2/1.webp",
+        "alt": "Red Flow Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/red-flow-charm-2/2.webp",
+        "alt": "Red Flow Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T23:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54465923",
+    "slug": "turunc-charm",
+    "name": "\"Turunç\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/turunc-charm/1.webp",
+        "alt": "Turunç Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/turunc-charm/2.webp",
+        "alt": "Turunç Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T22:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54465901",
+    "slug": "morlu-charm",
+    "name": "\"Morlu\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/morlu-charm/1.webp",
+        "alt": "Morlu Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/morlu-charm/2.webp",
+        "alt": "Morlu Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T21:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54465516",
+    "slug": "marin-charm",
+    "name": "\"Marin\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 12 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/marin-charm/1.webp",
+        "alt": "Marin Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/marin-charm/2.webp",
+        "alt": "Marin Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T20:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54444903",
+    "slug": "grass-charm",
+    "name": "\"Grass\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/grass-charm/1.webp",
+        "alt": "Grass Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/grass-charm/2.webp",
+        "alt": "Grass Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T19:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54444889",
+    "slug": "button-charm",
+    "name": "\"Button\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/button-charm/1.webp",
+        "alt": "Button Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/button-charm/2.webp",
+        "alt": "Button Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54444875",
+    "slug": "mocha-charm",
+    "name": "\"Mocha\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/mocha-charm/1.webp",
+        "alt": "Mocha Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/mocha-charm/2.webp",
+        "alt": "Mocha Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T17:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54444860",
+    "slug": "olive-flow-charm",
+    "name": "\"Olive Flow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 12 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/olive-flow-charm/1.webp",
+        "alt": "Olive Flow Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/olive-flow-charm/2.webp",
+        "alt": "Olive Flow Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T16:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54444804",
+    "slug": "red-flow-charm-3",
+    "name": "\"Red Flow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/red-flow-charm-3/1.webp",
+        "alt": "Red Flow Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/red-flow-charm-3/2.webp",
+        "alt": "Red Flow Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T15:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54273721",
+    "slug": "blue-star-charm",
+    "name": "\"Blue Star\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/blue-star-charm/1.webp",
+        "alt": "Blue Star Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-star-charm/2.webp",
+        "alt": "Blue Star Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T14:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54273342",
+    "slug": "red-flow-charm-4",
+    "name": "\"Red Flow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 12 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/red-flow-charm-4/1.webp",
+        "alt": "Red Flow Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/red-flow-charm-4/2.webp",
+        "alt": "Red Flow Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T13:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54273314",
+    "slug": "blue-green-charm",
+    "name": "\"Blue Green\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 17 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/blue-green-charm/1.webp",
+        "alt": "Blue Green Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-green-charm/2.webp",
+        "alt": "Blue Green Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54273226",
+    "slug": "bright-red-charm",
+    "name": "\"Bright Red\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/bright-red-charm/1.webp",
+        "alt": "Bright Red Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/bright-red-charm/2.webp",
+        "alt": "Bright Red Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T11:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54272835",
+    "slug": "rainbow-charm-3",
+    "name": "\"Rainbow\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/rainbow-charm-3/1.webp",
+        "alt": "Rainbow Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/rainbow-charm-3/2.webp",
+        "alt": "Rainbow Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54272528",
+    "slug": "red-pink-charm",
+    "name": "\"Red Pink\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/red-pink-charm/1.webp",
+        "alt": "Red Pink Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/red-pink-charm/2.webp",
+        "alt": "Red Pink Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T09:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54239498",
+    "slug": "greeny-charm",
+    "name": "\"Greeny\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 12.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/greeny-charm/1.webp",
+        "alt": "Greeny Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/greeny-charm/2.webp",
+        "alt": "Greeny Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T08:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54238637",
+    "slug": "soft-blue-charm-6",
+    "name": "\"Soft Blue\" Charm",
+    "categoryId": "charm",
+    "price": 200,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 10 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/soft-blue-charm-6/1.webp",
+        "alt": "Soft Blue Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/soft-blue-charm-6/2.webp",
+        "alt": "Soft Blue Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T07:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54238458",
+    "slug": "grey-charm",
+    "name": "\"Grey\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "images": [
+      {
+        "src": "/products/grey-charm/1.webp",
+        "alt": "Grey Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/grey-charm/2.webp",
+        "alt": "Grey Charm, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54237318",
+    "slug": "turkuaz-charm-2",
+    "name": "\"Turkuaz\" Charm",
+    "categoryId": "charm",
+    "price": 200,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/turkuaz-charm-2/1.webp",
+        "alt": "Turkuaz Charm, el yapımı",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T05:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54237205",
+    "slug": "blue-charm",
+    "name": "\"Blue\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/blue-charm/1.webp",
+        "alt": "Blue Charm, el yapımı",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T04:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54237082",
+    "slug": "orange-charm-3",
+    "name": "\"Orange\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/orange-charm-3/1.webp",
+        "alt": "Orange Charm, el yapımı",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T03:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54236509",
+    "slug": "pastel-orange-charm",
+    "name": "\"Pastel Orange\" Charm",
+    "categoryId": "charm",
+    "price": 200,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/pastel-orange-charm/1.webp",
+        "alt": "Pastel Orange Charm, el yapımı",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T02:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54234666",
+    "slug": "sari-mini-mug-charm",
+    "name": "\"Sarı\" Mini Mug Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/sari-mini-mug-charm/1.webp",
+        "alt": "Sarı Mini Mug Charm, el yapımı",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T01:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54234630",
+    "slug": "lilac-mini-mug-charm",
+    "name": "\"Lilac\" Mini Mug Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/lilac-mini-mug-charm/1.webp",
+        "alt": "Lilac Mini Mug Charm, el yapımı",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-25T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54234568",
+    "slug": "turunc-mini-mug-charm",
+    "name": "\"Turunç\" Mini Mug Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/turunc-mini-mug-charm/1.webp",
+        "alt": "Turunç Mini Mug Charm, el yapımı",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T23:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54234520",
+    "slug": "laci-mini-mug-charm",
+    "name": "\"Laci\" Mini Mug Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/laci-mini-mug-charm/1.jpg",
+        "alt": "Laci Mini Mug Charm, el yapımı",
+        "transparent": false
+      }
+    ],
+    "createdAt": "2026-12-24T22:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54231997",
+    "slug": "orange-key-charm",
+    "name": "\"Orange Key\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/orange-key-charm/1.webp",
+        "alt": "Orange Key Charm, el yapımı",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T21:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54231408",
+    "slug": "green-key-charm",
+    "name": "\"Green Key\" Charm",
+    "categoryId": "charm",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/green-key-charm/1.webp",
+        "alt": "Green Key Charm, el yapımı",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T20:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54229926",
+    "slug": "donuts-bardak",
+    "name": "\"Donuts\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/donuts-bardak/1.webp",
+        "alt": "Donuts Bardak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T19:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54229671",
+    "slug": "no-cell-phones-bardak",
+    "name": "\"No Cell Phones\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/no-cell-phones-bardak/1.webp",
+        "alt": "No Cell Phones Bardak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54228916",
+    "slug": "new-year-bardak",
+    "name": "\"New Year\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/new-year-bardak/1.webp",
+        "alt": "New Year Bardak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T17:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54228780",
+    "slug": "moody-cats-bardak",
+    "name": "\"Moody Cats\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/moody-cats-bardak/1.webp",
+        "alt": "Moody Cats Bardak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T16:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54228684",
+    "slug": "dirty-socks-bardak",
+    "name": "\"Dirty Socks\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/dirty-socks-bardak/1.webp",
+        "alt": "Dirty Socks Bardak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T15:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54228616",
+    "slug": "merry-christmas-bardak",
+    "name": "\"Merry Christmas\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/merry-christmas-bardak/1.webp",
+        "alt": "Merry Christmas Bardak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T14:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54228271",
+    "slug": "sushiii-bardak",
+    "name": "\"Sushiii\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/sushiii-bardak/1.webp",
+        "alt": "Sushiii Bardak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T13:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54228187",
+    "slug": "cool-flowy-bardak",
+    "name": "\"Cool Flowy\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/cool-flowy-bardak/1.webp",
+        "alt": "Cool Flowy Bardak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54228086",
+    "slug": "frog-boi-bardak",
+    "name": "\"Frog Boi\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/frog-boi-bardak/1.webp",
+        "alt": "Frog Boi Bardak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T11:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s54228012",
+    "slug": "new-year-bardak-2",
+    "name": "\"New Year\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/new-year-bardak-2/1.webp",
+        "alt": "New Year Bardak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-24T10:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53838231",
+    "slug": "wrinkled-bardak",
+    "name": "\"Wrinkled\" Bardak",
+    "categoryId": "bardak",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/wrinkled-bardak/1.png",
+        "alt": "Wrinkled Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/wrinkled-bardak/2.png",
+        "alt": "Wrinkled Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/wrinkled-bardak/3.png",
+        "alt": "Wrinkled Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53838205",
+    "slug": "dumb-bitch-juice-bardak",
+    "name": "\"Dumb Bitch Juice\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/dumb-bitch-juice-bardak/1.png",
+        "alt": "Dumb Bitch Juice Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/dumb-bitch-juice-bardak/2.png",
+        "alt": "Dumb Bitch Juice Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/dumb-bitch-juice-bardak/3.png",
+        "alt": "Dumb Bitch Juice Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-08T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53838166",
+    "slug": "ayna-bardak",
+    "name": "\"Ayna\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/ayna-bardak/1.png",
+        "alt": "Ayna Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/ayna-bardak/2.png",
+        "alt": "Ayna Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/ayna-bardak/3.png",
+        "alt": "Ayna Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-07T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53838144",
+    "slug": "curaps-kupa",
+    "name": "\"Çuraps\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/curaps-kupa/1.png",
+        "alt": "Çuraps Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/curaps-kupa/2.png",
+        "alt": "Çuraps Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/curaps-kupa/3.png",
+        "alt": "Çuraps Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-06T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53838102",
+    "slug": "jellyfish-fields-bardak",
+    "name": "\"Jellyfish Fields\" Bardak",
+    "categoryId": "bardak",
+    "price": 650,
+    "stock": 0,
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/jellyfish-fields-bardak/1-v2.png",
+        "alt": "Jellyfish Fields Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/jellyfish-fields-bardak/2.png",
+        "alt": "Jellyfish Fields Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/jellyfish-fields-bardak/3.png",
+        "alt": "Jellyfish Fields Bardak, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/jellyfish-fields-bardak/4.png",
+        "alt": "Jellyfish Fields Bardak, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-06T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53838078",
+    "slug": "wrinkled-bardak-2",
+    "name": "\"Wrinkled\" Bardak",
+    "categoryId": "bardak",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/wrinkled-bardak-2/1.png",
+        "alt": "Wrinkled Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/wrinkled-bardak-2/2.png",
+        "alt": "Wrinkled Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/wrinkled-bardak-2/3.png",
+        "alt": "Wrinkled Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-05T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53838056",
+    "slug": "game-meow-bardak",
+    "name": "\"Game-Meow\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/game-meow-bardak/1.png",
+        "alt": "Game-Meow Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/game-meow-bardak/2.png",
+        "alt": "Game-Meow Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/game-meow-bardak/3.png",
+        "alt": "Game-Meow Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-04T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53838026",
+    "slug": "smiley-bardak",
+    "name": "\"Smiley\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/smiley-bardak/1.png",
+        "alt": "Smiley Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/smiley-bardak/2.png",
+        "alt": "Smiley Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/smiley-bardak/3.png",
+        "alt": "Smiley Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-03T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53753031",
+    "slug": "funny-socks-kupa",
+    "name": "\"Funny Socks\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "Yükseklik: 6 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/funny-socks-kupa/1.png",
+        "alt": "Funny Socks Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/funny-socks-kupa/2.png",
+        "alt": "Funny Socks Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/funny-socks-kupa/3.png",
+        "alt": "Funny Socks Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53753006",
+    "slug": "sheep-kase",
+    "name": "\"Sheep\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "Yükseklik: 4 cm · Çap: 12 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/sheep-kase/1.png",
+        "alt": "Sheep Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/sheep-kase/2.png",
+        "alt": "Sheep Kase, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-02T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752994",
+    "slug": "silly-goose-kase",
+    "name": "\"Silly Goose\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "Yükseklik: 4 cm · Çap: 12 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/silly-goose-kase/1.png",
+        "alt": "Silly Goose Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/silly-goose-kase/2.png",
+        "alt": "Silly Goose Kase, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-12-01T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752974",
+    "slug": "sebzeli-kase",
+    "name": "\"Sebzeli\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 0,
+    "sizeText": "Yükseklik: 4 cm · Çap: 12 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/sebzeli-kase/1.png",
+        "alt": "Sebzeli Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/sebzeli-kase/2.png",
+        "alt": "Sebzeli Kase, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-30T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752959",
+    "slug": "smiley-bardak-2",
+    "name": "\"Smiley\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/smiley-bardak-2/1.png",
+        "alt": "Smiley Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/smiley-bardak-2/2.png",
+        "alt": "Smiley Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/smiley-bardak-2/3.png",
+        "alt": "Smiley Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-30T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752905",
+    "slug": "totoro-kupa",
+    "name": "\"Totoro\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/totoro-kupa/1.png",
+        "alt": "Totoro Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/totoro-kupa/2.png",
+        "alt": "Totoro Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/totoro-kupa/3.png",
+        "alt": "Totoro Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-29T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752820",
+    "slug": "party-people-bardak",
+    "name": "\"Party People\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/party-people-bardak/1.png",
+        "alt": "Party People Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/party-people-bardak/2.png",
+        "alt": "Party People Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/party-people-bardak/3.png",
+        "alt": "Party People Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752793",
+    "slug": "red-wrinkled-bardak",
+    "name": "\"Red Wrinkled\" Bardak",
+    "categoryId": "bardak",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/red-wrinkled-bardak/1.png",
+        "alt": "Red Wrinkled Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/red-wrinkled-bardak/2.png",
+        "alt": "Red Wrinkled Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/red-wrinkled-bardak/3.png",
+        "alt": "Red Wrinkled Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-27T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752755",
+    "slug": "dumb-bitch-juice-bardak-2",
+    "name": "\"Dumb Bitch Juice\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/dumb-bitch-juice-bardak-2/1-v3.png",
+        "alt": "Dumb Bitch Juice Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/dumb-bitch-juice-bardak-2/2.png",
+        "alt": "Dumb Bitch Juice Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/dumb-bitch-juice-bardak-2/3.png",
+        "alt": "Dumb Bitch Juice Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752687",
+    "slug": "smiley-bardak-3",
+    "name": "\"Smiley\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/smiley-bardak-3/1.png",
+        "alt": "Smiley Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/smiley-bardak-3/2.png",
+        "alt": "Smiley Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/smiley-bardak-3/3.png",
+        "alt": "Smiley Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-25T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752663",
+    "slug": "teeth-bardak",
+    "name": "\"Teeth\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "Yükseklik: 5 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/teeth-bardak/1.png",
+        "alt": "Teeth Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/teeth-bardak/2.png",
+        "alt": "Teeth Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/teeth-bardak/3.png",
+        "alt": "Teeth Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-24T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752641",
+    "slug": "pinky-kupa",
+    "name": "\"Pinky\" Kupa",
+    "categoryId": "kupa",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/pinky-kupa/1.png",
+        "alt": "Pinky Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/pinky-kupa/2.png",
+        "alt": "Pinky Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/pinky-kupa/3.png",
+        "alt": "Pinky Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-24T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53673667",
+    "slug": "people-bardak",
+    "name": "\"People\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/people-bardak/1.png",
+        "alt": "People Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/people-bardak/2.png",
+        "alt": "People Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/people-bardak/3.png",
+        "alt": "People Bardak, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/people-bardak/4.png",
+        "alt": "People Bardak, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-23T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53673563",
+    "slug": "cow-bardak",
+    "name": "\"Cow\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/cow-bardak/1.png",
+        "alt": "Cow Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/cow-bardak/2.png",
+        "alt": "Cow Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/cow-bardak/3.png",
+        "alt": "Cow Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-22T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53673474",
+    "slug": "carrots-bardak",
+    "name": "\"Carrots\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/carrots-bardak/1-v2.png",
+        "alt": "Carrots Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/carrots-bardak/2.png",
+        "alt": "Carrots Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/carrots-bardak/3.png",
+        "alt": "Carrots Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-21T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53673254",
+    "slug": "butterflies-bardak",
+    "name": "\"Butterflies\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/butterflies-bardak/1-v3.png",
+        "alt": "Butterflies Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/butterflies-bardak/2.png",
+        "alt": "Butterflies Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/butterflies-bardak/3.png",
+        "alt": "Butterflies Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-21T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53346574",
+    "slug": "tomato-bardak",
+    "name": "\"Tomato\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/tomato-bardak/1.png",
+        "alt": "Tomato Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/tomato-bardak/2-v2.png",
+        "alt": "Tomato Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/tomato-bardak/3.png",
+        "alt": "Tomato Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-19T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53346554",
+    "slug": "smiley-bardak-4",
+    "name": "\"Smiley\" Bardak",
+    "categoryId": "bardak",
+    "price": 360,
+    "stock": 0,
+    "sizeText": "Yükseklik: 5 cm · Çap: 6.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/smiley-bardak-4/1.png",
+        "alt": "Smiley Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/smiley-bardak-4/2.png",
+        "alt": "Smiley Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/smiley-bardak-4/3.png",
+        "alt": "Smiley Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-18T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53345843",
+    "slug": "biig-slug",
+    "name": "Biig Slug",
+    "categoryId": "slugs",
+    "price": 650,
+    "stock": 1,
+    "sizeText": "Uzunluk: 11.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/biig-slug/1.png",
+        "alt": "Biig Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/biig-slug/2.png",
+        "alt": "Biig Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/biig-slug/3.png",
+        "alt": "Biig Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-18T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53345762",
+    "slug": "huuge-slug",
+    "name": "Huuge Slug",
+    "categoryId": "slugs",
+    "price": 900,
+    "stock": 0,
+    "sizeText": "Uzunluk: 17 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/huuge-slug/1.png",
+        "alt": "Huuge Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/huuge-slug/2.png",
+        "alt": "Huuge Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/huuge-slug/3.png",
+        "alt": "Huuge Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-17T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53345669",
+    "slug": "huuge-slug-2",
+    "name": "Huuge Slug",
+    "categoryId": "slugs",
+    "price": 900,
+    "stock": 0,
+    "sizeText": "Uzunluk: 17 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/huuge-slug-2/1.png",
+        "alt": "Huuge Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/huuge-slug-2/2.png",
+        "alt": "Huuge Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/huuge-slug-2/3.png",
+        "alt": "Huuge Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-16T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53300295",
+    "slug": "green-gecko-kupa",
+    "name": "\"Green Gecko\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/green-gecko-kupa/1.png",
+        "alt": "Green Gecko Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/green-gecko-kupa/2.png",
+        "alt": "Green Gecko Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/green-gecko-kupa/3.png",
+        "alt": "Green Gecko Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-15T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53300224",
+    "slug": "pinky-eyes-kupa",
+    "name": "\"Pinky Eyes\" Kupa",
+    "categoryId": "kupa",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/pinky-eyes-kupa/1.png",
+        "alt": "Pinky Eyes Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/pinky-eyes-kupa/2.png",
+        "alt": "Pinky Eyes Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/pinky-eyes-kupa/3.png",
+        "alt": "Pinky Eyes Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-15T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53299965",
+    "slug": "antique-eyes-kupa",
+    "name": "\"Antique Eyes\" Kupa",
+    "categoryId": "kupa",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/antique-eyes-kupa/1.png",
+        "alt": "Antique Eyes Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/antique-eyes-kupa/2.png",
+        "alt": "Antique Eyes Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/antique-eyes-kupa/3.png",
+        "alt": "Antique Eyes Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-13T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53298323",
+    "slug": "bug-bardak",
+    "name": "\"Bug\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/bug-bardak/1.png",
+        "alt": "Bug Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/bug-bardak/2.png",
+        "alt": "Bug Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/bug-bardak/3.png",
+        "alt": "Bug Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-12T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53298211",
+    "slug": "pineapple-bardak",
+    "name": "\"Pineapple\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 0,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/pineapple-bardak/1.png",
+        "alt": "Pineapple Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/pineapple-bardak/2.png",
+        "alt": "Pineapple Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/pineapple-bardak/3.png",
+        "alt": "Pineapple Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-12T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53298058",
+    "slug": "bikini-bottom-bardak",
+    "name": "\"Bikini Bottom\" Bardak",
+    "categoryId": "bardak",
+    "price": 650,
+    "stock": 0,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/bikini-bottom-bardak/1.png",
+        "alt": "Bikini Bottom Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/bikini-bottom-bardak/2.png",
+        "alt": "Bikini Bottom Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/bikini-bottom-bardak/3.png",
+        "alt": "Bikini Bottom Bardak, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/bikini-bottom-bardak/4.png",
+        "alt": "Bikini Bottom Bardak, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-11T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215779",
+    "slug": "flow-bardak",
+    "name": "\"Flow\" Bardak",
+    "categoryId": "bardak",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/flow-bardak/1.png",
+        "alt": "Flow Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/flow-bardak/2.png",
+        "alt": "Flow Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/flow-bardak/3.png",
+        "alt": "Flow Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-10T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215755",
+    "slug": "green-wash-bardak",
+    "name": "\"Green Wash\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/green-wash-bardak/1.png",
+        "alt": "Green Wash Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/green-wash-bardak/2.png",
+        "alt": "Green Wash Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/green-wash-bardak/3.png",
+        "alt": "Green Wash Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-09T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215676",
+    "slug": "mint-bardak",
+    "name": "\"Mint\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5 cm · Çap: 6.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/mint-bardak/1.png",
+        "alt": "Mint Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/mint-bardak/2.png",
+        "alt": "Mint Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/mint-bardak/3.png",
+        "alt": "Mint Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-09T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215616",
+    "slug": "purple-fever-bardak",
+    "name": "\"Purple Fever\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/purple-fever-bardak/1.png",
+        "alt": "Purple Fever Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/purple-fever-bardak/2.png",
+        "alt": "Purple Fever Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/purple-fever-bardak/3.png",
+        "alt": "Purple Fever Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-08T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215550",
+    "slug": "blue-flow-bardak",
+    "name": "\"Blue Flow\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/blue-flow-bardak/1.png",
+        "alt": "Blue Flow Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-flow-bardak/2.png",
+        "alt": "Blue Flow Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-flow-bardak/3.png",
+        "alt": "Blue Flow Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-07T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215508",
+    "slug": "pink-dream-bardak",
+    "name": "\"Pink Dream\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/pink-dream-bardak/1.png",
+        "alt": "Pink Dream Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/pink-dream-bardak/2.png",
+        "alt": "Pink Dream Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/pink-dream-bardak/3.png",
+        "alt": "Pink Dream Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-06T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215446",
+    "slug": "lemon-bardak",
+    "name": "\"Lemon\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/lemon-bardak/1.png",
+        "alt": "Lemon Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/lemon-bardak/2.png",
+        "alt": "Lemon Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/lemon-bardak/3.png",
+        "alt": "Lemon Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-06T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215412",
+    "slug": "pinky-bardak",
+    "name": "\"Pinky\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/pinky-bardak/1.png",
+        "alt": "Pinky Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/pinky-bardak/2.png",
+        "alt": "Pinky Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/pinky-bardak/3.png",
+        "alt": "Pinky Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-05T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215391",
+    "slug": "ancient-bardak",
+    "name": "\"Ancient\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 10 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/ancient-bardak/1.png",
+        "alt": "Ancient Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/ancient-bardak/2.png",
+        "alt": "Ancient Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/ancient-bardak/3.png",
+        "alt": "Ancient Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-04T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215365",
+    "slug": "blueish-bardak",
+    "name": "\"Blueish\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/blueish-bardak/1.png",
+        "alt": "Blueish Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/blueish-bardak/2.png",
+        "alt": "Blueish Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/blueish-bardak/3.png",
+        "alt": "Blueish Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-03T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215334",
+    "slug": "blue-dream-bardak",
+    "name": "\"Blue Dream\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/blue-dream-bardak/1.png",
+        "alt": "Blue Dream Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-dream-bardak/2.png",
+        "alt": "Blue Dream Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-dream-bardak/3.png",
+        "alt": "Blue Dream Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-03T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215263",
+    "slug": "flow-bardak-2",
+    "name": "\"Flow\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5 cm · Çap: 6.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/flow-bardak-2/1.png",
+        "alt": "Flow Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/flow-bardak-2/2.png",
+        "alt": "Flow Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/flow-bardak-2/3.png",
+        "alt": "Flow Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-02T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215235",
+    "slug": "gogh-bardak",
+    "name": "\"Gogh\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/gogh-bardak/1.png",
+        "alt": "Gogh Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/gogh-bardak/2.png",
+        "alt": "Gogh Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/gogh-bardak/3.png",
+        "alt": "Gogh Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-11-01T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215208",
+    "slug": "blue-dots-bardak",
+    "name": "\"Blue Dots\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/blue-dots-bardak/1.png",
+        "alt": "Blue Dots Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-dots-bardak/2.png",
+        "alt": "Blue Dots Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-dots-bardak/3.png",
+        "alt": "Blue Dots Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-31T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215183",
+    "slug": "midnight-bardak",
+    "name": "\"Midnight\" Bardak",
+    "categoryId": "bardak",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/midnight-bardak/1.png",
+        "alt": "Midnight Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/midnight-bardak/2.png",
+        "alt": "Midnight Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/midnight-bardak/3.png",
+        "alt": "Midnight Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-31T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215144",
+    "slug": "spiky-kupa",
+    "name": "\"Spiky\" Kupa",
+    "categoryId": "kupa",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "Yükseklik: 4.5 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/spiky-kupa/1.png",
+        "alt": "Spiky Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/spiky-kupa/2.png",
+        "alt": "Spiky Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/spiky-kupa/3.png",
+        "alt": "Spiky Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-30T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53215121",
+    "slug": "starry-kupa",
+    "name": "\"Starry\" Kupa",
+    "categoryId": "kupa",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "Yükseklik: 5 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/starry-kupa/1.png",
+        "alt": "Starry Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/starry-kupa/2.png",
+        "alt": "Starry Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/starry-kupa/3.png",
+        "alt": "Starry Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-29T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53180095",
+    "slug": "purple-wrinkled-bardak",
+    "name": "\"Purple Wrinkled\" Bardak",
+    "categoryId": "bardak",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/purple-wrinkled-bardak/1.png",
+        "alt": "Purple Wrinkled Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/purple-wrinkled-bardak/2.png",
+        "alt": "Purple Wrinkled Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/purple-wrinkled-bardak/3.png",
+        "alt": "Purple Wrinkled Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-28T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53179760",
+    "slug": "sun-kase",
+    "name": "\"Sun\" Kase",
+    "categoryId": "kase",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Yükseklik: 4 cm · Çap: 12 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/sun-kase/1.png",
+        "alt": "Sun Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/sun-kase/2.png",
+        "alt": "Sun Kase, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-27T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53179744",
+    "slug": "purpy-flower-kase",
+    "name": "\"Purpy Flower\" Kase",
+    "categoryId": "kase",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Yükseklik: 4 cm · Çap: 12 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/purpy-flower-kase/1.png",
+        "alt": "Purpy Flower Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/purpy-flower-kase/2.png",
+        "alt": "Purpy Flower Kase, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-26T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53179555",
+    "slug": "green-flowers-bardak",
+    "name": "\"Green Flowers\" Bardak",
+    "categoryId": "bardak",
+    "price": 530,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/green-flowers-bardak/1.png",
+        "alt": "Green Flowers Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/green-flowers-bardak/2.png",
+        "alt": "Green Flowers Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/green-flowers-bardak/3.png",
+        "alt": "Green Flowers Bardak, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/green-flowers-bardak/4.png",
+        "alt": "Green Flowers Bardak, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-25T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53043011",
+    "slug": "slug",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "Uzunluk: 9.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-25T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53042992",
+    "slug": "slug-2",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "Uzunluk: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-2/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-2/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-2/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-24T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53042963",
+    "slug": "slug-3",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "Uzunluk: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-3/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-3/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-3/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-23T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53042950",
+    "slug": "slug-4",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "Uzunluk: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-4/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-4/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-4/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-22T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53042941",
+    "slug": "slug-5",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "Uzunluk: 6 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-5/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-5/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-5/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-22T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53042930",
+    "slug": "slug-6",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "Uzunluk: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-6/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-6/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-6/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-21T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53042917",
+    "slug": "slug-7",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 0,
+    "sizeText": "Uzunluk: 6 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-7/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-7/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-7/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-20T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53042910",
+    "slug": "slug-8",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "Uzunluk: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-8/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-8/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-8/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-19T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53001696",
+    "slug": "spiral-kupa",
+    "name": "\"Spiral\" Kupa",
+    "categoryId": "kupa",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/spiral-kupa/1.png",
+        "alt": "Spiral Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/spiral-kupa/2.png",
+        "alt": "Spiral Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/spiral-kupa/3.png",
+        "alt": "Spiral Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-19T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53001669",
+    "slug": "visne-kupa",
+    "name": "\"Vişne\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/visne-kupa/1.png",
+        "alt": "Vişne Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/visne-kupa/2.png",
+        "alt": "Vişne Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/visne-kupa/3.png",
+        "alt": "Vişne Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-18T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53001579",
+    "slug": "zebra-kupa",
+    "name": "\"Zebra\" Kupa",
+    "categoryId": "kupa",
+    "price": 500,
+    "stock": 0,
+    "sizeText": "Yükseklik: 6 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/zebra-kupa/1-v2.png",
+        "alt": "Zebra Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/zebra-kupa/2.png",
+        "alt": "Zebra Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/zebra-kupa/3.png",
+        "alt": "Zebra Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-17T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53001553",
+    "slug": "spiky-stars-kupa",
+    "name": "\"Spiky Stars\" Kupa",
+    "categoryId": "kupa",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/spiky-stars-kupa/1.png",
+        "alt": "Spiky Stars Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/spiky-stars-kupa/2-v2.png",
+        "alt": "Spiky Stars Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/spiky-stars-kupa/3.png",
+        "alt": "Spiky Stars Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-16T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52605713",
+    "slug": "slug-9",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "Uzunluk: 6 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-9/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-9/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-9/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-16T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52605693",
+    "slug": "slug-10",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "Uzunluk: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-10/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-10/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-10/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-15T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52605679",
+    "slug": "slug-11",
+    "name": "\"Slug\"",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "Uzunluk: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-11/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-11/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-11/3.png",
+        "alt": "Slug, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-14T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52513162",
+    "slug": "blue-dots-kase",
+    "name": "\"Blue Dots\" Kase",
+    "categoryId": "kase",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 12 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/blue-dots-kase/1.png",
+        "alt": "Blue Dots Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-dots-kase/2.png",
+        "alt": "Blue Dots Kase, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-dots-kase/3.png",
+        "alt": "Blue Dots Kase, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-13T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52513137",
+    "slug": "pinky-kase",
+    "name": "\"Pinky\" Kase",
+    "categoryId": "kase",
+    "price": 650,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 12 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/pinky-kase/1.png",
+        "alt": "Pinky Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/pinky-kase/2.png",
+        "alt": "Pinky Kase, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/pinky-kase/3.png",
+        "alt": "Pinky Kase, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-13T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52512810",
+    "slug": "shadow-vazo",
+    "name": "\"Shadow\" Vazo",
+    "categoryId": "sus",
+    "price": 1200,
+    "stock": 1,
+    "sizeText": "Yükseklik: 15 cm · Çap: 10 cm · Ağız Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/shadow-vazo/1.png",
+        "alt": "Shadow Vazo, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/shadow-vazo/2.png",
+        "alt": "Shadow Vazo, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-12T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52512768",
+    "slug": "flowers-kase",
+    "name": "\"Flowers\" Kase",
+    "categoryId": "kase",
+    "price": 850,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8.5 cm · Çap: 18 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/flowers-kase/1.png",
+        "alt": "Flowers Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/flowers-kase/2.png",
+        "alt": "Flowers Kase, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/flowers-kase/3.png",
+        "alt": "Flowers Kase, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-11T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52512715",
+    "slug": "peri-kulluk",
+    "name": "\"Peri\" Küllük",
+    "categoryId": "kulluk",
+    "price": 350,
+    "stock": 0,
+    "sizeText": "Yükseklik: 1 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/peri-kulluk/1.png",
+        "alt": "Peri Küllük, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/peri-kulluk/2.png",
+        "alt": "Peri Küllük, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-10T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52487942",
+    "slug": "poti-bardak",
+    "name": "\"Pöti\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/poti-bardak/1.png",
+        "alt": "Pöti Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/poti-bardak/2.png",
+        "alt": "Pöti Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/poti-bardak/3.png",
+        "alt": "Pöti Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-10T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52485140",
+    "slug": "gemini-bardak",
+    "name": "\"Gemini\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/gemini-bardak/1.png",
+        "alt": "Gemini Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/gemini-bardak/2.png",
+        "alt": "Gemini Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/gemini-bardak/3.png",
+        "alt": "Gemini Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-09T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52485110",
+    "slug": "matte-purple-bardak",
+    "name": "\"Matte Purple\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/matte-purple-bardak/1.png",
+        "alt": "Matte Purple Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/matte-purple-bardak/2.png",
+        "alt": "Matte Purple Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/matte-purple-bardak/3-v2.png",
+        "alt": "Matte Purple Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-08T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52483051",
+    "slug": "poppy-bardak",
+    "name": "\"Poppy\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8 cm · Çap: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/poppy-bardak/1.png",
+        "alt": "Poppy Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/poppy-bardak/2.png",
+        "alt": "Poppy Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/poppy-bardak/3.png",
+        "alt": "Poppy Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-07T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52483026",
+    "slug": "greenish-bardak",
+    "name": "\"Greenish\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 10 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/greenish-bardak/1.png",
+        "alt": "Greenish Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/greenish-bardak/2.png",
+        "alt": "Greenish Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/greenish-bardak/3.png",
+        "alt": "Greenish Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-07T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52482999",
+    "slug": "gemini-bardak-2",
+    "name": "\"Gemini\" Bardak",
+    "categoryId": "bardak",
+    "price": 400,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/gemini-bardak-2/1.png",
+        "alt": "Gemini Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/gemini-bardak-2/2.png",
+        "alt": "Gemini Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/gemini-bardak-2/3.png",
+        "alt": "Gemini Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-06T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52482988",
+    "slug": "color-dots-bardak",
+    "name": "\"Color Dots\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/color-dots-bardak/1.png",
+        "alt": "Color Dots Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/color-dots-bardak/2.png",
+        "alt": "Color Dots Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/color-dots-bardak/3.png",
+        "alt": "Color Dots Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-05T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52482974",
+    "slug": "kizil-cizgi-bardak",
+    "name": "\"Kızıl Çizgi\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 8.5 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/kizil-cizgi-bardak/1.png",
+        "alt": "Kızıl Çizgi Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/kizil-cizgi-bardak/2.png",
+        "alt": "Kızıl Çizgi Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/kizil-cizgi-bardak/3.png",
+        "alt": "Kızıl Çizgi Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-04T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52482940",
+    "slug": "blue-lines-bardak",
+    "name": "\"Blue Lines\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 10 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/blue-lines-bardak/1.png",
+        "alt": "Blue Lines Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-lines-bardak/2.png",
+        "alt": "Blue Lines Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-lines-bardak/3.png",
+        "alt": "Blue Lines Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-03T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52079147",
+    "slug": "sakura-bardak",
+    "name": "\"Sakura\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/sakura-bardak/1-v2.png",
+        "alt": "Sakura Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/sakura-bardak/2-v2.png",
+        "alt": "Sakura Bardak, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-02T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52074593",
+    "slug": "rainbow-kupa",
+    "name": "\"Rainbow\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/rainbow-kupa/1.png",
+        "alt": "Rainbow Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/rainbow-kupa/2-v2.png",
+        "alt": "Rainbow Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/rainbow-kupa/3.png",
+        "alt": "Rainbow Kupa, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/rainbow-kupa/4.png",
+        "alt": "Rainbow Kupa, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-01T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s52074379",
+    "slug": "lilac-stars-bardak",
+    "name": "\"Lilac Stars\" Bardak",
+    "categoryId": "bardak",
+    "price": 550,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/lilac-stars-bardak/1.png",
+        "alt": "Lilac Stars Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/lilac-stars-bardak/2.png",
+        "alt": "Lilac Stars Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/lilac-stars-bardak/3.png",
+        "alt": "Lilac Stars Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-10-01T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s51912888",
+    "slug": "slug-12",
+    "name": "Slug",
+    "categoryId": "slugs",
+    "price": 250,
+    "stock": 1,
+    "sizeText": "Uzunluk: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/slug-12/1.png",
+        "alt": "Slug, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/slug-12/2.png",
+        "alt": "Slug, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-30T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s51470010",
+    "slug": "gred-kulluk",
+    "name": "\"Gred\" Küllük",
+    "categoryId": "kulluk",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 2.5 cm · Çap: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/gred-kulluk/1.png",
+        "alt": "Gred Küllük, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/gred-kulluk/2.png",
+        "alt": "Gred Küllük, 2. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-29T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s51443576",
+    "slug": "deep-sea-kase",
+    "name": "\"Deep Sea\" Kase",
+    "categoryId": "kase",
+    "price": 650,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 10.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/deep-sea-kase/1.png",
+        "alt": "Deep Sea Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/deep-sea-kase/2.png",
+        "alt": "Deep Sea Kase, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/deep-sea-kase/3.png",
+        "alt": "Deep Sea Kase, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-28T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s51443548",
+    "slug": "pretty-blue-kase",
+    "name": "\"Pretty Blue\" Kase",
+    "categoryId": "kase",
+    "price": 600,
+    "stock": 1,
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 11.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/pretty-blue-kase/1.png",
+        "alt": "Pretty Blue Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/pretty-blue-kase/2.png",
+        "alt": "Pretty Blue Kase, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/pretty-blue-kase/3.png",
+        "alt": "Pretty Blue Kase, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-28T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s50905670",
+    "slug": "golge-kase",
+    "name": "\"Gölge\" Kase",
+    "categoryId": "kase",
+    "price": 560,
+    "stock": 1,
+    "sizeText": "Yükseklik: 4 cm · Çap: 12 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/golge-kase/1.png",
+        "alt": "Gölge Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/golge-kase/2.png",
+        "alt": "Gölge Kase, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/golge-kase/3.png",
+        "alt": "Gölge Kase, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-26T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s50905369",
+    "slug": "flowers-bardak",
+    "name": "\"Flowers\" Bardak",
+    "categoryId": "bardak",
+    "price": 450,
+    "stock": 1,
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/flowers-bardak/1.png",
+        "alt": "Flowers Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/flowers-bardak/2.png",
+        "alt": "Flowers Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/flowers-bardak/3-v2.png",
+        "alt": "Flowers Bardak, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/flowers-bardak/4.png",
+        "alt": "Flowers Bardak, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-25T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s50810401",
+    "slug": "olive-kulluk",
+    "name": "\"Olive\" Küllük",
+    "categoryId": "kulluk",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "Yükseklik: 3.5 cm · Çap: 10 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/olive-kulluk/1.png",
+        "alt": "Olive Küllük, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/olive-kulluk/2.png",
+        "alt": "Olive Küllük, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/olive-kulluk/3.png",
+        "alt": "Olive Küllük, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-24T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s50810394",
+    "slug": "icecream-kase",
+    "name": "\"IceCream\" Kase",
+    "categoryId": "kase",
+    "price": 850,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6 cm · Çap: 17.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/icecream-kase/1.png",
+        "alt": "IceCream Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/icecream-kase/2.png",
+        "alt": "IceCream Kase, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/icecream-kase/3.png",
+        "alt": "IceCream Kase, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/icecream-kase/4.png",
+        "alt": "IceCream Kase, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-23T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s50810385",
+    "slug": "red-greenish-kase",
+    "name": "\"Red Greenish\" Kase",
+    "categoryId": "kase",
+    "price": 850,
+    "stock": 1,
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 17.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/red-greenish-kase/1.png",
+        "alt": "Red Greenish Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/red-greenish-kase/2.png",
+        "alt": "Red Greenish Kase, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/red-greenish-kase/3.png",
+        "alt": "Red Greenish Kase, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/red-greenish-kase/4.png",
+        "alt": "Red Greenish Kase, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-22T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s50810379",
+    "slug": "bluered-kase",
+    "name": "\"BlueRed\" Kase",
+    "categoryId": "kase",
+    "price": 700,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 12 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/bluered-kase/1.png",
+        "alt": "BlueRed Kase, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/bluered-kase/2.png",
+        "alt": "BlueRed Kase, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/bluered-kase/3.png",
+        "alt": "BlueRed Kase, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/bluered-kase/4.png",
+        "alt": "BlueRed Kase, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-22T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s49801049",
+    "slug": "soft-pink-bardak",
+    "name": "\"Soft Pink\" Bardak",
+    "categoryId": "bardak",
+    "price": 560,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/soft-pink-bardak/1.png",
+        "alt": "Soft Pink Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/soft-pink-bardak/2.png",
+        "alt": "Soft Pink Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/soft-pink-bardak/3.png",
+        "alt": "Soft Pink Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-19T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s49455904",
+    "slug": "love-teeth-bardak",
+    "name": "\"Love Teeth\" Bardak",
+    "categoryId": "bardak",
+    "price": 580,
+    "stock": 1,
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/love-teeth-bardak/1.png",
+        "alt": "Love Teeth Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/love-teeth-bardak/2.png",
+        "alt": "Love Teeth Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/love-teeth-bardak/3.png",
+        "alt": "Love Teeth Bardak, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/love-teeth-bardak/4.png",
+        "alt": "Love Teeth Bardak, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-18T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s49301264",
+    "slug": "koral-bardak",
+    "name": "\"Koral\" Bardak",
+    "categoryId": "bardak",
+    "price": 540,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/koral-bardak/1.png",
+        "alt": "Koral Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/koral-bardak/2.png",
+        "alt": "Koral Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/koral-bardak/3.png",
+        "alt": "Koral Bardak, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-17T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s49068235",
+    "slug": "under-water-bardak",
+    "name": "\"Under Water\" Bardak",
+    "categoryId": "bardak",
+    "price": 540,
+    "stock": 1,
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/under-water-bardak/1.png",
+        "alt": "Under Water Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/under-water-bardak/2.png",
+        "alt": "Under Water Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/under-water-bardak/3.png",
+        "alt": "Under Water Bardak, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/under-water-bardak/4.png",
+        "alt": "Under Water Bardak, 4. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/under-water-bardak/5.png",
+        "alt": "Under Water Bardak, 5. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-16T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s48511375",
+    "slug": "shine-takilik",
+    "name": "\"Shine\" Takılık",
+    "categoryId": "sus",
+    "price": 500,
+    "stock": 1,
+    "sizeText": "Ölçüler: 20cm x 16cm x 1cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/shine-takilik/1.png",
+        "alt": "Shine Takılık, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-16T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s46588371",
+    "slug": "pink-tabak",
+    "name": "\"Pink\" Tabak",
+    "categoryId": "kase",
+    "price": 400,
+    "stock": 1,
+    "sizeText": "Yükseklik: 2 cm · Çap: 20 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/pink-tabak/1.png",
+        "alt": "Pink Tabak, el yapımı seramik",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-14T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s45339475",
+    "slug": "galaxy-vazo",
+    "name": "\"Galaxy\" Vazo",
+    "categoryId": "sus",
+    "price": 1900,
+    "stock": 1,
+    "sizeText": "Yükseklik: 16 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/galaxy-vazo/1.png",
+        "alt": "Galaxy Vazo, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/galaxy-vazo/2.png",
+        "alt": "Galaxy Vazo, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/galaxy-vazo/3.png",
+        "alt": "Galaxy Vazo, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-13T18:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s45339465",
+    "slug": "cutie-pie-vazo",
+    "name": "\"Cutie Pie\" Vazo",
+    "categoryId": "sus",
+    "price": 1900,
+    "stock": 1,
+    "sizeText": "Yükseklik: 16cm · Ağız Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/cutie-pie-vazo/1.png",
+        "alt": "Cutie Pie Vazo, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/cutie-pie-vazo/2.png",
+        "alt": "Cutie Pie Vazo, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/cutie-pie-vazo/3.png",
+        "alt": "Cutie Pie Vazo, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/cutie-pie-vazo/4.png",
+        "alt": "Cutie Pie Vazo, 4. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-13T00:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752935",
+    "slug": "poro-kupa",
+    "name": "\"Poro\" Kupa",
+    "categoryId": "kupa",
+    "price": 450,
+    "stock": 0,
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 7 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/poro-kupa/1.png",
+        "alt": "Poro Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/poro-kupa/2.png",
+        "alt": "Poro Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/poro-kupa/3.png",
+        "alt": "Poro Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-12T06:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752866",
+    "slug": "no-face-kupa",
+    "name": "\"No Face\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/no-face-kupa/1.png",
+        "alt": "No Face Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/no-face-kupa/2.png",
+        "alt": "No Face Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/no-face-kupa/3.png",
+        "alt": "No Face Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-11T12:00:00.000Z",
+    "published": true
+  },
+  {
+    "id": "s53752843",
+    "slug": "gidik-kiz-kupa",
+    "name": "\"Gidik Kız\" Kupa",
+    "categoryId": "kupa",
+    "price": 550,
+    "stock": 0,
+    "sizeText": "Yükseklik: 6 cm · Çap: 8 cm",
+    "description": "",
+    "images": [
+      {
+        "src": "/products/gidik-kiz-kupa/1.png",
+        "alt": "Gidik Kız Kupa, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/gidik-kiz-kupa/2.png",
+        "alt": "Gidik Kız Kupa, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/gidik-kiz-kupa/3.png",
+        "alt": "Gidik Kız Kupa, 3. görsel",
+        "transparent": true
+      }
+    ],
+    "createdAt": "2026-09-10T18:00:00.000Z",
+    "published": true
+  }
+]

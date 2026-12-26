@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { categories } from "@/lib/api/mock/categories";
+import { categories } from "@/lib/content";
 import { products } from "@/lib/api/mock/products";
 import { filterProducts, parseQuery, toggleSlug } from "./query";
 

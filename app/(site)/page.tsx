@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { LiveAbout, LiveEvents, LiveShowcase } from "@/components/home/LiveSections";
+import { About } from "@/components/home/About";
+import { Events } from "@/components/home/Events";
+import { Showcase } from "@/components/home/Showcase";
 import { Contact } from "@/components/home/Contact";
 import { Hero } from "@/components/home/Hero";
 import { api } from "@/lib/api";
@@ -33,9 +35,9 @@ export default async function Home() {
         }}
       />
       <Hero images={content.heroImages} />
-      <LiveShowcase products={showcase} />
-      <LiveAbout notes={content.aboutNotes} />
-      <LiveEvents events={events} />
+      <Showcase products={showcase} />
+      <About notes={content.aboutNotes} postcards={content.postcards} />
+      <Events events={events} />
       <Contact />
     </>
   );
