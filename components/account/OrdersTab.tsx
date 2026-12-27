@@ -1,6 +1,6 @@
 "use client";
 import { formatTL } from "@/lib/cart/calc";
-import { useAccount } from "@/lib/store/account";
+import { useMyOrders } from "@/lib/account/useMyOrders";
 import { OrderTimeline } from "./OrderTimeline";
 
 /** Readable as text on the cream page (4.5:1 or more), unlike the pastel pool. */
@@ -8,7 +8,14 @@ const COLORS = ["#b84200", "#6b3fd4", "#0b7a4b", "#b8177f", "#1f5fbf", "#8a5a00"
 const color = (i: number) => COLORS[i % COLORS.length];
 
 export function OrdersTab() {
-  const orders = useAccount((s) => s.orders);
+  const { orders, error } = useMyOrders();
+  if (error)
+    return (
+      <p role="alert" className="font-mono text-sm">
+        {error}
+      </p>
+    );
+  if (!orders) return <p className="font-mono text-sm">yükleniyor…</p>;
   if (orders.length === 0) return <p className="font-mono text-sm">henüz siparişin yok.</p>;
   return (
     <ul className="flex flex-col gap-5">

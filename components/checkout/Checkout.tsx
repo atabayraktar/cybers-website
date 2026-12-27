@@ -4,9 +4,7 @@ import { useState } from "react";
 import { EmptyCart } from "@/components/cart/EmptyCart";
 import { Button } from "@/components/ui/Button";
 import { formatTL, shippingFee, subtotal } from "@/lib/cart/calc";
-import { buildOrder } from "@/lib/checkout/order";
 import type { AddressInput } from "@/lib/checkout/validate";
-import { useAccount } from "@/lib/store/account";
 import { useAuth } from "@/lib/store/auth";
 import { useAuthUi } from "@/lib/store/authUi";
 import { useCart } from "@/lib/store/cart";
@@ -64,18 +62,11 @@ export function Checkout() {
     </Step>
   );
 
-  /** Demo mode only (no iyzico keys): records the order without a card. */
-  function place() {
-    if (!address) return;
-    const order = buildOrder({
-      products,
-      address,
-      count: useAccount.getState().orders.length,
-    });
+  /** Test payment, in development without iyzico keys only. */
+  async function payDemo(id: string) {
     setPlacing(true);
-    useAccount.getState().placeOrder(order);
-    useCart.setState({ ids: [] });
-    router.push(`/odeme/tamamlandi?siparis=${order.id}`);
+    await fetch("/api/odeme/deneme", { method: "POST", body: JSON.stringify({ id }) });
+    router.push(`/odeme/tamamlandi?siparis=${id}`);
   }
 
   return (
@@ -123,7 +114,7 @@ export function Checkout() {
           "ödeme",
           undefined,
           address && open === "payment" && (
-            <PaymentStep ids={ids} address={address} onDemoPay={place} />
+            <PaymentStep ids={ids} address={address} onDemoPay={payDemo} />
           ),
         )}
       </div>

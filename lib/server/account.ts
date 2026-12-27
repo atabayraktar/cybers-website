@@ -25,7 +25,7 @@ export class Problem extends Error {
 }
 
 type Db = Pick<Env, "DB">;
-type Services = Pick<Env, "DB" | "EMAIL">;
+export type Services = Pick<Env, "DB" | "EMAIL">;
 type Body = Record<string, unknown>;
 type UserRow = User & { id: string; password_hash: string };
 
@@ -280,6 +280,8 @@ export async function removeAccount(env: Db, u: UserRow, b: Body) {
     throw new Problem("Şifre yanlış.");
   // written out, not left to ON DELETE CASCADE
   await env.DB.batch([
+    // the law wants sales records kept; they only lose their tie to the member
+    env.DB.prepare("UPDATE orders SET user_id = NULL WHERE user_id = ?").bind(u.id),
     env.DB.prepare("DELETE FROM sessions WHERE user_id = ?").bind(u.id),
     env.DB.prepare("DELETE FROM addresses WHERE user_id = ?").bind(u.id),
     env.DB.prepare("DELETE FROM codes WHERE email = ?").bind(u.email),

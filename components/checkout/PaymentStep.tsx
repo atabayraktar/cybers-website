@@ -2,13 +2,13 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
-import { savePending } from "@/lib/checkout/pending";
+import { visitorKey } from "@/lib/checkout/visitor";
 import type { AddressInput } from "@/lib/checkout/validate";
 
 type Init =
   | { mode: "loading" }
   | { mode: "iyzico"; content: string }
-  | { mode: "demo" }
+  | { mode: "demo"; order: string }
   | { mode: "error"; message: string };
 
 const PayLogo = () => (
@@ -34,28 +34,35 @@ export function PaymentStep({
 }: {
   ids: string[];
   address: AddressInput;
-  onDemoPay: () => void;
+  onDemoPay: (order: string) => void;
 }) {
   const [init, setInit] = useState<Init>({ mode: "loading" });
   const host = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const ctrl = new AbortController();
-    const basketId = `B${Date.now().toString(36)}`;
-    savePending({ basketId, ids, address });
-    fetch("/api/odeme/iyzico", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ids, address, basketId }),
-      signal: ctrl.signal,
-    })
-      .then((r) => r.json() as Promise<Init>)
-      .then(setInit)
-      .catch((e) => {
-        if (!ctrl.signal.aborted)
-          setInit({ mode: "error", message: e instanceof Error ? e.message : "Bağlantı hatası." });
-      });
-    return () => ctrl.abort();
+    // a moment later: React's double mount in development must not hold the pieces twice
+    const start = setTimeout(() => {
+      fetch("/api/odeme/iyzico", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ids, address, visitor: visitorKey() }),
+        signal: ctrl.signal,
+      })
+        .then((r) => r.json() as Promise<Init>)
+        .then(setInit)
+        .catch((e) => {
+          if (!ctrl.signal.aborted)
+            setInit({
+              mode: "error",
+              message: e instanceof Error ? e.message : "Bağlantı hatası.",
+            });
+        });
+    }, 0);
+    return () => {
+      clearTimeout(start);
+      ctrl.abort();
+    };
   }, [ids, address]);
 
   useEffect(() => {
@@ -99,7 +106,7 @@ export function PaymentStep({
           label="demo ödemeyi tamamla"
           pastel={3}
           className="self-start"
-          onClick={onDemoPay}
+          onClick={() => onDemoPay(init.order)}
         />
       </div>
     );

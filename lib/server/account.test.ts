@@ -1,37 +1,8 @@
 // @vitest-environment node
-import { readFileSync } from "node:fs";
-import { createRequire } from "node:module";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import * as account from "./account";
+import { fakeEnv } from "./testEnv";
 
-// vite does not know node:sqlite yet, so it is loaded by hand
-const { DatabaseSync } = createRequire(import.meta.url)("node:sqlite");
-
-/** The few D1 calls the code uses, on an in-memory SQLite (D1 is SQLite too). */
-function fakeEnv() {
-  const db = new DatabaseSync(":memory:");
-  db.exec(readFileSync("migrations/0001_account.sql", "utf8"));
-  const prepare = (sql: string) => {
-    const make = (args: unknown[]) => ({
-      bind: (...a: unknown[]) => make(a),
-      first: async () => db.prepare(sql).get(...args) ?? null,
-      all: async () => ({ results: db.prepare(sql).all(...args) }),
-      run: async () => ({ meta: { changes: Number(db.prepare(sql).run(...args).changes) } }),
-    });
-    return make([]);
-  };
-  const mails: { to: string; subject: string; text: string }[] = [];
-  const env = {
-    DB: {
-      prepare,
-      batch: async (l: { run: () => Promise<unknown> }[]) => {
-        for (const s of l) await s.run();
-      },
-    },
-    EMAIL: { send: async (m: (typeof mails)[number]) => void mails.push(m) },
-  } as unknown as Parameters<typeof account.signup>[0];
-  return { env, mails };
-}
 let env: ReturnType<typeof fakeEnv>["env"];
 let mails: ReturnType<typeof fakeEnv>["mails"];
 beforeEach(() => {

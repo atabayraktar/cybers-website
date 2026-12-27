@@ -5,16 +5,15 @@ import { Button } from "@/components/ui/Button";
 import { Glitch } from "@/components/ui/Glitch";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { formatTL } from "@/lib/cart/calc";
-import { useAccount } from "@/lib/store/account";
 import { useAuth } from "@/lib/store/auth";
 import { useAuthUi } from "@/lib/store/authUi";
-import { useHydrated } from "@/lib/store/catalog";
-import { useIyzicoResult } from "./useIyzicoResult";
+import { useOrderResult } from "./useOrderResult";
 
-export function Thanks({ orderId, paymentToken }: { orderId?: string; paymentToken?: string }) {
-  const hydrated = useHydrated();
-  const payment = useIyzicoResult(orderId ? undefined : paymentToken);
-  const order = useAccount((s) => s.orders.find((o) => o.id === orderId));
+export function Thanks({ orderId, failed }: { orderId?: string; failed?: boolean }) {
+  const result = useOrderResult(orderId);
+  const order = result.status === "found" ? result.order : null;
+  const refund = order?.status === "refund";
+  const unpaid = !refund && (order ? ["pending", "expired"].includes(order.status) : failed);
   const user = useAuth((s) => s.user);
   return (
     <div className="lane-pad stickers-alive relative flex flex-col items-start gap-6 overflow-hidden py-16 max-lg:pt-6">
@@ -32,19 +31,24 @@ export function Thanks({ orderId, paymentToken }: { orderId?: string; paymentTok
       </div>
       <Glitch>
         <h1 className="font-display text-[clamp(2.5rem,9vw,8rem)] leading-none">
-          <ScrambleText text={payment.status === "failed" ? "olmadı :(" : "teşekkürler!"} />
+          <ScrambleText text={unpaid || refund ? "olmadı :(" : "teşekkürler!"} />
         </h1>
       </Glitch>
-      {payment.status === "checking" ? (
+      {result.status === "loading" ? (
         <p className="font-mono text-sm">ödeme doğrulanıyor…</p>
-      ) : payment.status === "failed" ? (
+      ) : refund ? (
+        <p role="alert" className="max-w-prose font-mono text-sm">
+          ödemen alındı ama parça sen öderken satıldı. paranı iade edeceğiz, sipariş numaran:{" "}
+          <strong>{order.number}</strong>
+        </p>
+      ) : unpaid ? (
         <div className="flex flex-col items-start gap-4 font-mono text-sm">
           <p role="alert" className="text-[#d92d20]">
-            ödeme tamamlanmadı: {payment.message} sepetin duruyor, tekrar deneyebilirsin.
+            ödeme tamamlanmadı. sepetin duruyor, tekrar deneyebilirsin.
           </p>
           <Button label="ödemeye dön" href="/odeme" pastel={2} />
         </div>
-      ) : !hydrated ? null : order ? (
+      ) : order ? (
         <div className="flex max-w-prose flex-col gap-3 font-mono text-sm">
           <p>
             sipariş numaran: <strong>{order.number}</strong>
@@ -56,19 +60,20 @@ export function Thanks({ orderId, paymentToken }: { orderId?: string; paymentTok
               </li>
             ))}
           </ul>
+          <p>toplam: {formatTL(order.total)}</p>
           <p>
-            toplam: {formatTL(order.total)} ·{" "}
-            {order.shipping.method === "express" ? "hızlı" : "standart"} kargo
+            {user
+              ? "siparişini hesabından takip edebilirsin."
+              : "ayrıntıları mailine gönderdik. kargoya verince tekrar yazacağız."}
           </p>
-          <p>Siparişini profilinden takip edebilirsin</p>
-          <Button
-            label="siparişlerimi gör"
-            pastel={3}
-            className="self-start"
-            onClick={() =>
-              user ? useAuthUi.getState().openProfile("orders") : useAuthUi.getState().openAuth()
-            }
-          />
+          {user && (
+            <Button
+              label="siparişlerimi gör"
+              pastel={3}
+              className="self-start"
+              onClick={() => useAuthUi.getState().openProfile("orders")}
+            />
+          )}
         </div>
       ) : (
         <div className="flex flex-col items-start gap-4 font-mono text-sm">

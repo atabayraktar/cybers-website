@@ -3,7 +3,7 @@
 Bu dosya kaldığımız yeri tutar. Yeni oturumda önce burayı oku, biten işi işaretle.
 Son güncelleme: 27 Aralık 2026
 
-**Şu an neredeyiz:** Site https://cybers.studio adresinde. Gerçek üyelik yayında (D1 + mail kodu). Sırada: ürünler, stok ve siparişler veritabanına, sonra `admin.cybers.studio`.
+**Şu an neredeyiz:** Site https://cybers.studio adresinde. Gerçek üyelik yayında (D1 + mail kodu). Sipariş ve stok kodu hazır (`lib/server/orders.ts`), yayına alınmadan önce `npm run db:live` ve `npm run db:seed -- --remote` çalışmalı. Sırada: sayfaları ve paneli veritabanına bağlamak, sonra `admin.cybers.studio`.
 
 ## Kararlar
 
@@ -35,11 +35,11 @@ Son güncelleme: 27 Aralık 2026
 - [ ] `content/*.json` içeriğini veritabanına, ürün görsellerini R2'ye taşı
 - [x] Üyelik: kayıt, giriş, mail kodu, şifremi unuttum, adresler, hesabı silme; şifreler sadece hash olarak; deneme sınırı (`lib/server/account.ts`, tablo değişikliği `migrations/`, uygulama `npm run db:live`)
 - [x] Örnek siparişler, sahte giriş ve kart kaydetme kaldırıldı
-- [ ] Sipariş: fiyat ve stok sunucuda hesaplanır, üyesiz sipariş de olur
+- [x] Sipariş: fiyat ve stok sunucuda hesaplanır, üyesiz sipariş de olur
 - [ ] Shopier API'si ürünlere 403 veriyor; Shopier'den erişim istenmeli
-- [ ] Stok: ödeme sırasında kısa süreli ayırma, aynı tek parça iki kişiye satılamaz
+- [x] Stok: ödeme sırasında 30 dakika ayırma, aynı tek parça iki kişiye satılamaz
 - [ ] Shopier ile stok eşitleme (sitede satılınca Shopier'de, orada satılınca sitede düşer); önce Shopier API'sinin buna izin verdiğini doğrula
-- [ ] Mail: üyelik doğrulama, sipariş alındı, kargoya verildi, iade; atölyeye "yeni sipariş"
+- [x] Mail: üyelik doğrulama, sipariş alındı, kargoya verildi; atölyeye "yeni sipariş" ve "iade gerekiyor"
 - [ ] `admin.cybers.studio`: Cloudflare Access ile sadece izinli mailler girer, sunucu da ayrıca kontrol eder
 - [ ] Panel: ürün, stok, sipariş durumu, üyeler, etkinlik, yazılar, görsel yükleme; telefondan kullanılır; kaydedince canlıya geçer
 - [x] KVKK ve gizlilik metinleri üyeliğe göre güncellendi (siparişler gelince tekrar bak)
@@ -56,6 +56,7 @@ Son güncelleme: 27 Aralık 2026
 
 - [ ] (Ata) Başvuru: site kendi domaininde ve yasal sayfalar dolu olunca. Şirket, kaydın sahibi adına
 - [ ] Önce test (sandbox) anahtarlarıyla dene: başarılı, başarısız, yarıda kalan ödeme, iade
+- [ ] Müşteri ödeyip sayfayı kapatırsa: süresi dolan siparişi bırakmadan önce iyzico'ya sor ya da iyzico bildirimi (webhook) kullan
 - [ ] Gerçek anahtarları Cloudflare'de gizli değişken olarak gir, küçük tutarlı gerçek bir alışveriş ve iade yap
 
 ## 5. Açılış

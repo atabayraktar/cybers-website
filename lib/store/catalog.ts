@@ -3,7 +3,6 @@ import { useEffect, useMemo, useSyncExternalStore } from "react";
 import { create } from "zustand";
 import { api } from "@/lib/api";
 import type { Product } from "@/lib/api/types";
-import { useAccount } from "./account";
 import { useAuth } from "./auth";
 import { useCart } from "./cart";
 import { useFavorites } from "./favorites";
@@ -38,7 +37,6 @@ function startHydration() {
     useCart.persist.rehydrate(),
     useFavorites.persist.rehydrate(),
     useAuth.persist.rehydrate(),
-    useAccount.persist.rehydrate(),
   ]).then(() => {
     hydrated = true;
     listeners.forEach((l) => l());
