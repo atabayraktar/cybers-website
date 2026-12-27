@@ -37,7 +37,10 @@ export function Products() {
       ),
     [products, cat, q],
   );
-  const list = found.filter(STATUS[status]);
+  // sold pieces at the bottom, as in the shop
+  const list = found
+    .filter(STATUS[status])
+    .sort((a, b) => Number(b.stock > 0) - Number(a.stock > 0));
 
   function add() {
     const id = `p${Date.now().toString(36)}`;
