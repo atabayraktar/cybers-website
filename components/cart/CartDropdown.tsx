@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState, ViewTransition } from "react";
-import { productSlot } from "@/lib/theme/slots";
+import { ground } from "@/lib/theme/ground";
 import { formatTL, cartTotal } from "@/lib/cart/calc";
 import { useCart } from "@/lib/store/cart";
 import { useCartUi } from "@/lib/store/cartUi";
@@ -77,7 +77,7 @@ export function CartDropdown() {
                 <Link
                   href={`/shop/${p.slug}`}
                   aria-label={p.name}
-                  style={{ background: `var(--c-${productSlot(p.id)})` }}
+                  style={{ background: ground(p) }}
                   className="relative size-14 shrink-0 land:size-11 rounded-(--r)"
                 >
                   <Image

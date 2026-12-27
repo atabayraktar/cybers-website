@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/Button";
 import type { Product } from "@/lib/api/types";
 import { formatTL } from "@/lib/cart/calc";
 import { useAdmin } from "@/lib/store/admin";
+import { onColor } from "@/lib/theme/contrast";
 import { ProductDrawer } from "./ProductDrawer";
 import { Chips, pastel } from "./ui";
 
@@ -119,7 +120,10 @@ function Card({ p, on, onOpen }: { p: Product; on: boolean; onOpen: () => void }
       <button
         type="button"
         onClick={onOpen}
-        style={{ background: pastel(hash(p.id)) }}
+        style={{
+          background: img?.bg ?? pastel(hash(p.id)),
+          color: img?.bg && onColor(img.bg),
+        }}
         className={`group flex h-full w-full flex-col text-left outline-2 transition-[outline-color] duration-150 ${on ? "outline-ink" : "outline-transparent hover:outline-ink"}`}
       >
         <span className="relative block aspect-square w-full overflow-hidden">

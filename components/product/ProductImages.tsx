@@ -1,11 +1,11 @@
 "use client";
-import Image from "next/image";
 import { useEffect, useRef, useState, useSyncExternalStore, ViewTransition } from "react";
 import { Lightbox } from "./Lightbox";
+import { ProductPhoto } from "./ProductPhoto";
 import { FavoriteButton } from "@/components/shop/FavoriteButton";
 import type { Product } from "@/lib/api/types";
 import { DETAIL_SIZES } from "@/lib/product/detailImage";
-import { productSlot } from "@/lib/theme/slots";
+import { ground } from "@/lib/theme/ground";
 
 const LG = "(min-width: 80rem)";
 /** Desktop column and mobile swiper are both mounted; only the visible one may own the shared morph name. */
@@ -34,24 +34,21 @@ function Frame({
   morph: boolean;
   onOpen: (i: number) => void;
 }) {
-  const img = product.images[i];
   const frame = (
     <button
       type="button"
       aria-label={`${i + 1}. fotoğrafı tam ekran aç`}
       onClick={() => onOpen(i)}
-      // every photo sits on the product's colour (shuffled per visit, same as its card)
-      style={{ background: `var(--c-${productSlot(product.id)})` }}
+      // a photo goes on in its own backdrop colour, a cut-out sits on its card's
+      style={{ background: ground(product, i) }}
       className={`relative block aspect-[4/5] w-full cursor-zoom-in ${product.stock === 0 ? "opacity-50 grayscale" : ""}`}
     >
-      <Image
-        src={img.src}
-        alt={img.alt}
-        fill
+      <ProductPhoto
+        image={product.images[i]}
         loading={priority ? "eager" : "lazy"}
         fetchPriority={priority ? "high" : undefined}
         sizes={DETAIL_SIZES}
-        className={img.transparent ? "object-contain p-[10%]" : "object-cover"}
+        cutout="object-contain p-[10%]"
       />
     </button>
   );

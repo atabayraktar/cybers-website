@@ -4,7 +4,7 @@
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import sharp from "sharp";
-import { cutout } from "../lib/admin/cutout.ts";
+import { backdrop } from "../lib/admin/backdrop.ts";
 
 const token = process.env.SHOPIER_TOKEN;
 if (!token) {
@@ -64,18 +64,25 @@ for (const p of products.filter((x) => /^s\d+$/.test(x.id) && x.stock > 0 && !x.
     const pic = await fetch(media[n].url);
     if (!pic.ok) continue;
     const input = Buffer.from(await pic.arrayBuffer());
-    // follow the cover: a product shown on its original backdrop keeps it in every photo
-    const cut = p.images[0].transparent
-      ? await cutout(input, { solid: p.categoryId === "bardak" })
-      : null;
-    const transparent = !!cut && cut.share > 0.03 && cut.share < 0.9;
-    const image = transparent
-      ? cut.image
-      : await sharp(input).rotate().resize(1400, 1400, { fit: "inside" }).webp().toBuffer();
-    const src = `/products/${p.slug}/${n + 1}.webp`;
+    const image = await sharp(input)
+      .rotate()
+      .resize(1400, 1400, { fit: "inside", withoutEnlargement: true })
+      .webp({ quality: 88 })
+      .toBuffer();
+    const { data, info } = await sharp(image)
+      .removeAlpha()
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+    const bg = backdrop(data, info.width, info.height, 3);
+    const src = `/products/${p.slug}/foto-${n + 1}.webp`;
     await mkdir(`public/products/${p.slug}`, { recursive: true });
     await writeFile(`public${src}`, image);
-    p.images.push({ src, alt: `${p.name.replace(/"/g, "")}, ${n + 1}. görsel`, transparent });
+    p.images.push({
+      src,
+      alt: `${p.name.replace(/"/g, "")}, ${n + 1}. görsel`,
+      transparent: false,
+      bg,
+    });
   }
   filled++;
   console.log(`${p.name} | ${p.sizeText || "ÖLÇÜ YOK"} | ${p.images.length} fotoğraf`);

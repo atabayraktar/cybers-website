@@ -55,7 +55,6 @@ export function ProductDrawer({ id, onClose }: { id: string | null; onClose: () 
 function Editor({ p, onClose }: { p: Product; onClose: () => void }) {
   const categories = useAdmin((s) => s.draft!.categories);
   const isNew = useAdmin((s) => !s.saved!.products.some((x) => x.id === p.id));
-  const [cutting, setCutting] = useState<number | null>(null);
   const [sure, setSure] = useState(false);
   const set = (v: Partial<Product>) => useAdmin.getState().patchProduct(p.id, v);
 
@@ -94,14 +93,23 @@ function Editor({ p, onClose }: { p: Product; onClose: () => void }) {
         <ul className="grid grid-cols-3 gap-2">
           {p.images.map((im, i) => (
             <li key={im.src} className="flex flex-col gap-1">
-              <span className="relative block aspect-4/5 border-2 border-ink bg-[#ffb3e6]">
+              <span
+                className="relative block aspect-4/5 border-2 border-ink bg-[#ffb3e6]"
+                style={{ background: im.bg }}
+              >
                 <Image
                   src={im.src}
                   alt={im.alt}
                   fill
                   unoptimized
                   sizes="9rem"
-                  className={im.transparent ? "object-contain p-[8%]" : "object-cover"}
+                  className={
+                    im.bg
+                      ? "object-contain"
+                      : im.transparent
+                        ? "object-contain p-[8%]"
+                        : "object-cover"
+                  }
                 />
                 {i === 0 && (
                   <span className="absolute bottom-1 left-1 bg-ink px-1.5 py-0.5 font-mono text-[10px] text-white">
@@ -117,21 +125,12 @@ function Editor({ p, onClose }: { p: Product; onClose: () => void }) {
                   disabled={i === 0}
                   onClick={() => set({ images: moveItem(p.images, i, -1) })}
                 />
-                {!im.transparent && (
-                  <IconButton
-                    small
-                    icon="scissors"
-                    label="Arka planı sil"
-                    onClick={() => setCutting(cutting === i ? null : i)}
-                  />
-                )}
                 <IconButton
                   small
                   danger
                   icon="trash"
                   label="Fotoğrafı kaldır"
                   onClick={() => {
-                    setCutting(null);
                     set({ images: p.images.filter((_, k) => k !== i) });
                   }}
                 />
@@ -139,25 +138,13 @@ function Editor({ p, onClose }: { p: Product; onClose: () => void }) {
             </li>
           ))}
         </ul>
-        {cutting !== null && p.images[cutting] ? (
-          <PhotoAdder
-            key={p.images[cutting].src}
-            cutting
-            name={p.name}
-            source={p.images[cutting].src}
-            onCancel={() => setCutting(null)}
-            onDone={(r) => {
-              set({ images: p.images.map((x, k) => (k === cutting ? { ...x, ...r } : x)) });
-              setCutting(null);
-            }}
-          />
-        ) : (
-          <PhotoAdder
-            cutting
-            name={p.name}
-            onDone={(r) => set({ images: [...p.images, { ...r, alt: alt(p.images.length) }] })}
-          />
-        )}
+        <PhotoAdder
+          product
+          name={p.name}
+          onDone={(r) =>
+            set({ images: [...p.images, { ...r, transparent: false, alt: alt(p.images.length) }] })
+          }
+        />
       </section>
 
       <Field label="ürün adı" value={p.name} onChange={(e) => rename(e.target.value)} />

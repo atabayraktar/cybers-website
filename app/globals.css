@@ -425,6 +425,14 @@ html[data-filtering]::view-transition-old(*) {
   }
 }
 
+/* A square product photo on its own backdrop colour: the last few pixels fade, so no edge shows. */
+.melt {
+  mask-image:
+    linear-gradient(to bottom, #0000, #000 4%, #000 96%, #0000),
+    linear-gradient(to right, #0000, #000 4%, #000 96%, #0000);
+  mask-composite: intersect;
+}
+
 /* Stickers: transparent cut-outs with a soft shadow, seeded angle from --r-N (set by the head script). */
 .sticker {
   display: inline-block;

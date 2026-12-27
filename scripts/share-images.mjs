@@ -9,7 +9,7 @@ const H = 630;
 const GROUNDS = ["#ff8a8a", "#fff06b", "#c9b6ff", "#a8d8ff", "#ffc59e", "#ffb3e6", "#bdf5d8"];
 const LOGO = readFileSync("public/brand/cybers-logo.svg", "utf8");
 /** Bump when the drawing code changes, so cached pictures are made again. */
-export const SHARE_VERSION = "share1";
+export const SHARE_VERSION = "share2";
 
 const hash = (s) => [...s].reduce((n, c) => (Math.imul(n, 31) + c.charCodeAt(0)) >>> 0, 7);
 export const groundFor = (id) => GROUNDS[hash(id) % GROUNDS.length];
@@ -21,7 +21,7 @@ const logo = (color, width) =>
     .toBuffer();
 
 /** One piece: fitted into box x box, turned, white die-cut edge (optional), soft shadow, centred on x, y. */
-async function piece({ src, x, y, box, turn = 0, edge = 0, photo = false }) {
+async function piece({ src, x, y, box, turn = 0, edge = 0, photo = false, flat = false }) {
   const clear = { r: 0, g: 0, b: 0, alpha: 0 };
   const pad = 40;
   let img = sharp(await sharp(src).rotate().toBuffer())
@@ -45,8 +45,9 @@ async function piece({ src, x, y, box, turn = 0, edge = 0, photo = false }) {
       .toBuffer();
   const layers = [];
   const shadow = await tint(sharp(alpha).blur(9).linear(0.32, 0), "#000");
-  layers.push({ input: shadow, dy: 12 });
-  if (edge && !photo)
+  // flat: the photo lies on its own backdrop colour, so nothing marks its edge
+  if (!flat) layers.push({ input: shadow, dy: 12 });
+  if (edge && !photo && !flat)
     layers.push({ input: await tint(sharp(alpha).blur(edge).linear(9, -60), "#fff"), dy: 0 });
   layers.push({ input: turned.data, dy: 0 });
   const left = Math.round(x - width / 2);
@@ -122,18 +123,28 @@ const cut = (p, spot) => {
   return { src: `public${src}`, edge: 5, photo: !transparent, ...spot };
 };
 
+const dark = (hex) =>
+  !!hex &&
+  [0.299, 0.587, 0.114].reduce(
+    (s, k, i) => s + k * parseInt(hex.slice(1 + i * 2, 3 + i * 2), 16),
+    0,
+  ) < 120;
+
 export const productShare = (p) =>
   scene({
-    ground: groundFor(p.id),
-    ink: "#111",
+    // a photo with its studio backdrop: that colour everywhere, so the photo has no frame
+    ground: p.images[0].bg ?? groundFor(p.id),
+    ink: dark(p.images[0].bg) ? "#fff" : "#111",
     pieces: [
       ...corners(p.id),
-      cut(p, {
-        x: 600,
-        y: 315,
-        box: p.images[0].transparent ? 520 : 470,
-        turn: hash(p.id) % 2 ? 5 : -5,
-      }),
+      p.images[0].bg
+        ? { src: `public${p.images[0].src}`, x: 600, y: 315, box: 630, flat: true }
+        : cut(p, {
+            x: 600,
+            y: 315,
+            box: p.images[0].transparent ? 520 : 470,
+            turn: hash(p.id) % 2 ? 5 : -5,
+          }),
     ],
   });
 

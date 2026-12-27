@@ -38,13 +38,12 @@ export function Dashboard() {
   const tiles = [
     [live.filter((p) => p.stock > 0).length, "satışta", "/admin/urunler"],
     [live.filter((p) => p.stock === 0).length, "tükendi", "/admin/urunler"],
-    [d.products.length - live.length, "gizli", "/admin/urunler"],
     [d.events.filter((e) => !isPast(e)).length, "yaklaşan etkinlik", "/admin/etkinlikler"],
   ] as const;
   const missing = todo(d);
   return (
     <div className="flex flex-col gap-6">
-      <ul className="grid grid-cols-2 gap-3 xl:grid-cols-4">
+      <ul className="grid grid-cols-2 gap-3 max-sm:*:last:col-span-2 sm:grid-cols-3">
         {tiles.map(([n, label, href], i) => (
           <li key={label}>
             <Link

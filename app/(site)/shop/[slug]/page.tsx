@@ -13,7 +13,7 @@ import { formatTL } from "@/lib/cart/calc";
 import { categoryPath, ldJson, plainName, productDescription, productLd, share } from "@/lib/seo";
 import { getShop, productPicture } from "@/lib/server/shop";
 
-import { productColor } from "@/lib/theme/nameColors";
+import { titleColor } from "@/lib/theme/ground";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -88,7 +88,7 @@ export default async function Page({ params }: Params) {
               )}
             </nav>
             <h1
-              style={{ color: productColor(p.id) }}
+              style={{ color: titleColor(p) }}
               className="font-name text-[clamp(1.75rem,3.2vw,3rem)] leading-[1.1] font-bold"
             >
               <ScrambleText text={p.name} />

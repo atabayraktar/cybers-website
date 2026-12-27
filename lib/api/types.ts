@@ -1,4 +1,10 @@
-export type ProductImage = { src: string; alt: string; transparent: boolean };
+export type ProductImage = {
+  src: string;
+  alt: string;
+  transparent: boolean;
+  /** The photo's own studio backdrop, hex. The card, the frame and the product's title take it. */
+  bg?: string;
+};
 export type Product = {
   id: string;
   slug: string;

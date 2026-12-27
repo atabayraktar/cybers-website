@@ -10,14 +10,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/red-flow-charm/1.webp",
+        "src": "/products/red-flow-charm/foto-1.webp",
         "alt": "Red Flow Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a57b03"
       },
       {
-        "src": "/products/red-flow-charm/2.webp",
+        "src": "/products/red-flow-charm/foto-2.webp",
         "alt": "Red Flow Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a57b03"
       }
     ],
     "createdAt": "2026-12-26T12:00:00.000Z",
@@ -34,14 +36,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/bright-purple-charm/1.webp",
+        "src": "/products/bright-purple-charm/foto-1.webp",
         "alt": "Bright Purple Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#58632f"
       },
       {
-        "src": "/products/bright-purple-charm/2.webp",
+        "src": "/products/bright-purple-charm/foto-2.webp",
         "alt": "Bright Purple Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#58632f"
       }
     ],
     "createdAt": "2026-12-26T11:00:00.000Z",
@@ -58,14 +62,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/black-pinky-charm/1.webp",
+        "src": "/products/black-pinky-charm/foto-1.webp",
         "alt": "Black Pinky Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#fd851e"
       },
       {
-        "src": "/products/black-pinky-charm/2.webp",
+        "src": "/products/black-pinky-charm/foto-2.webp",
         "alt": "Black Pinky Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#fd851e"
       }
     ],
     "createdAt": "2026-12-26T10:00:00.000Z",
@@ -82,14 +88,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/soft-blue-yellow-charm/1.webp",
+        "src": "/products/soft-blue-yellow-charm/foto-1.webp",
         "alt": "Soft Blue Yellow Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#345268"
       },
       {
-        "src": "/products/soft-blue-yellow-charm/2.webp",
+        "src": "/products/soft-blue-yellow-charm/foto-2.webp",
         "alt": "Soft Blue Yellow Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#345268"
       }
     ],
     "createdAt": "2026-12-26T09:00:00.000Z",
@@ -106,14 +114,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/pinky-red-charm/1.webp",
+        "src": "/products/pinky-red-charm/foto-1.webp",
         "alt": "Pinky Red Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#9f99cd"
       },
       {
-        "src": "/products/pinky-red-charm/2.webp",
+        "src": "/products/pinky-red-charm/foto-2.webp",
         "alt": "Pinky Red Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#9f99cd"
       }
     ],
     "createdAt": "2026-12-26T08:00:00.000Z",
@@ -130,14 +140,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/orange-pinky-charm/1.webp",
+        "src": "/products/orange-pinky-charm/foto-1.webp",
         "alt": "Orange Pinky Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       },
       {
-        "src": "/products/orange-pinky-charm/2.webp",
+        "src": "/products/orange-pinky-charm/foto-2.webp",
         "alt": "Orange Pinky Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       }
     ],
     "createdAt": "2026-12-26T07:00:00.000Z",
@@ -154,14 +166,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/turunc-siyah-charm/1.webp",
+        "src": "/products/turunc-siyah-charm/foto-1.webp",
         "alt": "Turunç Siyah Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#10b5f3"
       },
       {
-        "src": "/products/turunc-siyah-charm/2.webp",
+        "src": "/products/turunc-siyah-charm/foto-2.webp",
         "alt": "Turunç Siyah Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#10b5f3"
       }
     ],
     "createdAt": "2026-12-26T06:00:00.000Z",
@@ -178,14 +192,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/blackie-charm/1.webp",
+        "src": "/products/blackie-charm/foto-1.webp",
         "alt": "Blackie Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#ffffff"
       },
       {
-        "src": "/products/blackie-charm/2.webp",
+        "src": "/products/blackie-charm/foto-2.webp",
         "alt": "Blackie Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#ffffff"
       }
     ],
     "createdAt": "2026-12-26T05:00:00.000Z",
@@ -202,14 +218,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/soft-yellow-charm/1.webp",
+        "src": "/products/soft-yellow-charm/foto-1.webp",
         "alt": "Soft Yellow Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#653a6d"
       },
       {
-        "src": "/products/soft-yellow-charm/2.webp",
+        "src": "/products/soft-yellow-charm/foto-2.webp",
         "alt": "Soft Yellow Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#653a6d"
       }
     ],
     "createdAt": "2026-12-26T04:00:00.000Z",
@@ -226,24 +244,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/mini-juice-juice-box/1.webp",
+        "src": "/products/mini-juice-juice-box/foto-1.webp",
         "alt": "Mini Juice Juice Box, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d9d59"
       },
       {
-        "src": "/products/mini-juice-juice-box/2.webp",
+        "src": "/products/mini-juice-juice-box/foto-2.webp",
         "alt": "Mini Juice Juice Box, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d9d59"
       },
       {
-        "src": "/products/mini-juice-juice-box/3.webp",
+        "src": "/products/mini-juice-juice-box/foto-3.webp",
         "alt": "Mini Juice Juice Box, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d9d59"
       },
       {
-        "src": "/products/mini-juice-juice-box/4.webp",
+        "src": "/products/mini-juice-juice-box/foto-4.webp",
         "alt": "Mini Juice Juice Box, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d9d59"
       }
     ],
     "createdAt": "2026-12-26T03:00:00.000Z",
@@ -260,14 +282,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/orange-charm-2/1.webp",
+        "src": "/products/orange-charm-2/foto-1.webp",
         "alt": "Orange Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#1d396f"
       },
       {
-        "src": "/products/orange-charm-2/2.webp",
+        "src": "/products/orange-charm-2/foto-2.webp",
         "alt": "Orange Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#1d396f"
       }
     ],
     "createdAt": "2026-12-26T02:00:00.000Z",
@@ -284,14 +308,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/pinky-charm/1.webp",
+        "src": "/products/pinky-charm/foto-1.webp",
         "alt": "Pinky Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4baf74"
       },
       {
-        "src": "/products/pinky-charm/2.webp",
+        "src": "/products/pinky-charm/foto-2.webp",
         "alt": "Pinky Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4baf74"
       }
     ],
     "createdAt": "2026-12-26T01:00:00.000Z",
@@ -308,14 +334,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/lilac-flow-charm/1.webp",
+        "src": "/products/lilac-flow-charm/foto-1.webp",
         "alt": "Lilac Flow Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d9d59"
       },
       {
-        "src": "/products/lilac-flow-charm/2.webp",
+        "src": "/products/lilac-flow-charm/foto-2.webp",
         "alt": "Lilac Flow Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d9d59"
       }
     ],
     "createdAt": "2026-12-26T00:00:00.000Z",
@@ -332,14 +360,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/red-flow-charm-2/1.webp",
+        "src": "/products/red-flow-charm-2/foto-1.webp",
         "alt": "Red Flow Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#beb7b7"
       },
       {
-        "src": "/products/red-flow-charm-2/2.webp",
+        "src": "/products/red-flow-charm-2/foto-2.webp",
         "alt": "Red Flow Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#beb7b7"
       }
     ],
     "createdAt": "2026-12-25T23:00:00.000Z",
@@ -356,14 +386,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/turunc-charm/1.webp",
+        "src": "/products/turunc-charm/foto-1.webp",
         "alt": "Turunç Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#f0c4ca"
       },
       {
-        "src": "/products/turunc-charm/2.webp",
+        "src": "/products/turunc-charm/foto-2.webp",
         "alt": "Turunç Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#f0c4ca"
       }
     ],
     "createdAt": "2026-12-25T22:00:00.000Z",
@@ -380,14 +412,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/morlu-charm/1.webp",
+        "src": "/products/morlu-charm/foto-1.webp",
         "alt": "Morlu Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#fdc600"
       },
       {
-        "src": "/products/morlu-charm/2.webp",
+        "src": "/products/morlu-charm/foto-2.webp",
         "alt": "Morlu Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#fdc600"
       }
     ],
     "createdAt": "2026-12-25T21:00:00.000Z",
@@ -404,14 +438,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/marin-charm/1.webp",
+        "src": "/products/marin-charm/foto-1.webp",
         "alt": "Marin Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a85443"
       },
       {
-        "src": "/products/marin-charm/2.webp",
+        "src": "/products/marin-charm/foto-2.webp",
         "alt": "Marin Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a85443"
       }
     ],
     "createdAt": "2026-12-25T20:00:00.000Z",
@@ -428,14 +464,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/grass-charm/1.webp",
+        "src": "/products/grass-charm/foto-1.webp",
         "alt": "Grass Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a63c5b"
       },
       {
-        "src": "/products/grass-charm/2.webp",
+        "src": "/products/grass-charm/foto-2.webp",
         "alt": "Grass Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a63c5b"
       }
     ],
     "createdAt": "2026-12-25T19:00:00.000Z",
@@ -452,14 +490,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/button-charm/1.webp",
+        "src": "/products/button-charm/foto-1.webp",
         "alt": "Button Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c8202e"
       },
       {
-        "src": "/products/button-charm/2.webp",
+        "src": "/products/button-charm/foto-2.webp",
         "alt": "Button Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c8202e"
       }
     ],
     "createdAt": "2026-12-25T18:00:00.000Z",
@@ -476,14 +516,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/mocha-charm/1.webp",
+        "src": "/products/mocha-charm/foto-1.webp",
         "alt": "Mocha Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#544c2a"
       },
       {
-        "src": "/products/mocha-charm/2.webp",
+        "src": "/products/mocha-charm/foto-2.webp",
         "alt": "Mocha Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#544c2a"
       }
     ],
     "createdAt": "2026-12-25T17:00:00.000Z",
@@ -500,14 +542,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/olive-flow-charm/1.webp",
+        "src": "/products/olive-flow-charm/foto-1.webp",
         "alt": "Olive Flow Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#0f316a"
       },
       {
-        "src": "/products/olive-flow-charm/2.webp",
+        "src": "/products/olive-flow-charm/foto-2.webp",
         "alt": "Olive Flow Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#0f316a"
       }
     ],
     "createdAt": "2026-12-25T16:00:00.000Z",
@@ -524,14 +568,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/red-flow-charm-3/1.webp",
+        "src": "/products/red-flow-charm-3/foto-1.webp",
         "alt": "Red Flow Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#9f99cd"
       },
       {
-        "src": "/products/red-flow-charm-3/2.webp",
+        "src": "/products/red-flow-charm-3/foto-2.webp",
         "alt": "Red Flow Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#9f99cd"
       }
     ],
     "createdAt": "2026-12-25T15:00:00.000Z",
@@ -548,14 +594,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/blue-star-charm/1.webp",
+        "src": "/products/blue-star-charm/foto-1.webp",
         "alt": "Blue Star Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#232414"
       },
       {
-        "src": "/products/blue-star-charm/2.webp",
+        "src": "/products/blue-star-charm/foto-2.webp",
         "alt": "Blue Star Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#232414"
       }
     ],
     "createdAt": "2026-12-25T14:00:00.000Z",
@@ -572,14 +620,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/red-flow-charm-4/1.webp",
+        "src": "/products/red-flow-charm-4/foto-1.webp",
         "alt": "Red Flow Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#008cb3"
       },
       {
-        "src": "/products/red-flow-charm-4/2.webp",
+        "src": "/products/red-flow-charm-4/foto-2.webp",
         "alt": "Red Flow Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#008cb3"
       }
     ],
     "createdAt": "2026-12-25T13:00:00.000Z",
@@ -596,14 +646,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/blue-green-charm/1.webp",
+        "src": "/products/blue-green-charm/foto-1.webp",
         "alt": "Blue Green Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#61187c"
       },
       {
-        "src": "/products/blue-green-charm/2.webp",
+        "src": "/products/blue-green-charm/foto-2.webp",
         "alt": "Blue Green Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#61187c"
       }
     ],
     "createdAt": "2026-12-25T12:00:00.000Z",
@@ -620,14 +672,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/bright-red-charm/1.webp",
+        "src": "/products/bright-red-charm/foto-1.webp",
         "alt": "Bright Red Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#534b29"
       },
       {
-        "src": "/products/bright-red-charm/2.webp",
+        "src": "/products/bright-red-charm/foto-2.webp",
         "alt": "Bright Red Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#534b29"
       }
     ],
     "createdAt": "2026-12-25T11:00:00.000Z",
@@ -644,14 +698,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/rainbow-charm-3/1.webp",
+        "src": "/products/rainbow-charm-3/foto-1.webp",
         "alt": "Rainbow Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#5f5699"
       },
       {
-        "src": "/products/rainbow-charm-3/2.webp",
+        "src": "/products/rainbow-charm-3/foto-2.webp",
         "alt": "Rainbow Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#5f5699"
       }
     ],
     "createdAt": "2026-12-25T10:00:00.000Z",
@@ -668,14 +724,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/red-pink-charm/1.webp",
+        "src": "/products/red-pink-charm/foto-1.webp",
         "alt": "Red Pink Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d9d59"
       },
       {
-        "src": "/products/red-pink-charm/2.webp",
+        "src": "/products/red-pink-charm/foto-2.webp",
         "alt": "Red Pink Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d9d59"
       }
     ],
     "createdAt": "2026-12-25T09:00:00.000Z",
@@ -692,14 +750,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/greeny-charm/1.webp",
+        "src": "/products/greeny-charm/foto-1.webp",
         "alt": "Greeny Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       },
       {
-        "src": "/products/greeny-charm/2.webp",
+        "src": "/products/greeny-charm/foto-2.webp",
         "alt": "Greeny Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       }
     ],
     "createdAt": "2026-12-25T08:00:00.000Z",
@@ -716,14 +776,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/soft-blue-charm-6/1.webp",
+        "src": "/products/soft-blue-charm-6/foto-1.webp",
         "alt": "Soft Blue Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#6a0012"
       },
       {
-        "src": "/products/soft-blue-charm-6/2.webp",
+        "src": "/products/soft-blue-charm-6/foto-2.webp",
         "alt": "Soft Blue Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#6a0012"
       }
     ],
     "createdAt": "2026-12-25T07:00:00.000Z",
@@ -740,14 +802,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/grey-charm/1.webp",
+        "src": "/products/grey-charm/foto-1.webp",
         "alt": "Grey Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#231d43"
       },
       {
-        "src": "/products/grey-charm/2.webp",
+        "src": "/products/grey-charm/foto-2.webp",
         "alt": "Grey Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#231d43"
       }
     ],
     "createdAt": "2026-12-25T06:00:00.000Z",
@@ -764,14 +828,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/turkuaz-charm-2/1.webp",
+        "src": "/products/turkuaz-charm-2/foto-1.webp",
         "alt": "Turkuaz Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d26386"
       },
       {
-        "src": "/products/turkuaz-charm-2/2.webp",
+        "src": "/products/turkuaz-charm-2/foto-2.webp",
         "alt": "Turkuaz Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d26386"
       }
     ],
     "createdAt": "2026-12-25T05:00:00.000Z",
@@ -788,14 +854,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/blue-charm/1.webp",
+        "src": "/products/blue-charm/foto-1.webp",
         "alt": "Blue Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#953b27"
       },
       {
-        "src": "/products/blue-charm/2.webp",
+        "src": "/products/blue-charm/foto-2.webp",
         "alt": "Blue Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#953b27"
       }
     ],
     "createdAt": "2026-12-25T04:00:00.000Z",
@@ -812,14 +880,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/orange-charm-3/1.webp",
+        "src": "/products/orange-charm-3/foto-1.webp",
         "alt": "Orange Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7fa5ba"
       },
       {
-        "src": "/products/orange-charm-3/2.webp",
+        "src": "/products/orange-charm-3/foto-2.webp",
         "alt": "Orange Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7fa5ba"
       }
     ],
     "createdAt": "2026-12-25T03:00:00.000Z",
@@ -836,14 +906,16 @@
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
-        "src": "/products/pastel-orange-charm/1.webp",
+        "src": "/products/pastel-orange-charm/foto-1.webp",
         "alt": "Pastel Orange Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#678601"
       },
       {
-        "src": "/products/pastel-orange-charm/2.webp",
+        "src": "/products/pastel-orange-charm/foto-2.webp",
         "alt": "Pastel Orange Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#678601"
       }
     ],
     "createdAt": "2026-12-25T02:00:00.000Z",
@@ -860,9 +932,10 @@
     "description": "",
     "images": [
       {
-        "src": "/products/sari-mini-mug-charm/1.webp",
+        "src": "/products/sari-mini-mug-charm/foto-1.webp",
         "alt": "Sarı Mini Mug Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#512759"
       }
     ],
     "createdAt": "2026-12-25T01:00:00.000Z",
@@ -879,9 +952,10 @@
     "description": "",
     "images": [
       {
-        "src": "/products/lilac-mini-mug-charm/1.webp",
+        "src": "/products/lilac-mini-mug-charm/foto-1.webp",
         "alt": "Lilac Mini Mug Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#215654"
       }
     ],
     "createdAt": "2026-12-25T00:00:00.000Z",
@@ -898,9 +972,10 @@
     "description": "",
     "images": [
       {
-        "src": "/products/turunc-mini-mug-charm/1.webp",
+        "src": "/products/turunc-mini-mug-charm/foto-1.webp",
         "alt": "Turunç Mini Mug Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#215654"
       }
     ],
     "createdAt": "2026-12-24T23:00:00.000Z",
@@ -917,9 +992,10 @@
     "description": "",
     "images": [
       {
-        "src": "/products/laci-mini-mug-charm/1.jpg",
+        "src": "/products/laci-mini-mug-charm/foto-1.webp",
         "alt": "Laci Mini Mug Charm, el yapımı",
-        "transparent": false
+        "transparent": false,
+        "bg": "#a4997a"
       }
     ],
     "createdAt": "2026-12-24T22:00:00.000Z",
@@ -936,14 +1012,16 @@
     "description": "Arka tarafı sırsızdır. (ikinci görsel)",
     "images": [
       {
-        "src": "/products/orange-key-charm/1.webp",
+        "src": "/products/orange-key-charm/foto-1.webp",
         "alt": "Orange Key Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#462827"
       },
       {
-        "src": "/products/orange-key-charm/2.webp",
+        "src": "/products/orange-key-charm/foto-2.webp",
         "alt": "Orange Key Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#462827"
       }
     ],
     "createdAt": "2026-12-24T21:00:00.000Z",
@@ -960,14 +1038,16 @@
     "description": "Arka tarafı sırsızdır. (ikinci görsel)",
     "images": [
       {
-        "src": "/products/green-key-charm/1.webp",
+        "src": "/products/green-key-charm/foto-1.webp",
         "alt": "Green Key Charm, el yapımı",
-        "transparent": true
+        "transparent": false,
+        "bg": "#ef9b54"
       },
       {
-        "src": "/products/green-key-charm/2.webp",
+        "src": "/products/green-key-charm/foto-2.webp",
         "alt": "Green Key Charm, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#ef9b54"
       }
     ],
     "createdAt": "2026-12-24T20:00:00.000Z",
@@ -984,19 +1064,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/donuts-bardak/1.webp",
+        "src": "/products/donuts-bardak/foto-1.webp",
         "alt": "Donuts Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#8ca546"
       },
       {
-        "src": "/products/donuts-bardak/2.webp",
+        "src": "/products/donuts-bardak/foto-2.webp",
         "alt": "Donuts Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#8ca546"
       },
       {
-        "src": "/products/donuts-bardak/3.webp",
+        "src": "/products/donuts-bardak/foto-3.webp",
         "alt": "Donuts Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#8ca546"
       }
     ],
     "createdAt": "2026-12-24T19:00:00.000Z",
@@ -1013,19 +1096,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/no-cell-phones-bardak/1.webp",
+        "src": "/products/no-cell-phones-bardak/foto-1.webp",
         "alt": "No Cell Phones Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#2b4e75"
       },
       {
-        "src": "/products/no-cell-phones-bardak/2.webp",
+        "src": "/products/no-cell-phones-bardak/foto-2.webp",
         "alt": "No Cell Phones Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#2b4e75"
       },
       {
-        "src": "/products/no-cell-phones-bardak/3.webp",
+        "src": "/products/no-cell-phones-bardak/foto-3.webp",
         "alt": "No Cell Phones Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#2b4e75"
       }
     ],
     "createdAt": "2026-12-24T18:00:00.000Z",
@@ -1042,19 +1128,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/new-year-bardak/1.webp",
+        "src": "/products/new-year-bardak/foto-1.webp",
         "alt": "New Year Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c26a1f"
       },
       {
-        "src": "/products/new-year-bardak/2.webp",
+        "src": "/products/new-year-bardak/foto-2.webp",
         "alt": "New Year Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c26a1f"
       },
       {
-        "src": "/products/new-year-bardak/3.webp",
+        "src": "/products/new-year-bardak/foto-3.webp",
         "alt": "New Year Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c26a1f"
       }
     ],
     "createdAt": "2026-12-24T17:00:00.000Z",
@@ -1071,19 +1160,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/moody-cats-bardak/1.webp",
+        "src": "/products/moody-cats-bardak/foto-1.webp",
         "alt": "Moody Cats Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7b6b87"
       },
       {
-        "src": "/products/moody-cats-bardak/2.webp",
+        "src": "/products/moody-cats-bardak/foto-2.webp",
         "alt": "Moody Cats Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7b6b87"
       },
       {
-        "src": "/products/moody-cats-bardak/3.webp",
+        "src": "/products/moody-cats-bardak/foto-3.webp",
         "alt": "Moody Cats Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7b6b87"
       }
     ],
     "createdAt": "2026-12-24T16:00:00.000Z",
@@ -1100,19 +1192,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/dirty-socks-bardak/1.webp",
+        "src": "/products/dirty-socks-bardak/foto-1.webp",
         "alt": "Dirty Socks Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3b73af"
       },
       {
-        "src": "/products/dirty-socks-bardak/2.webp",
+        "src": "/products/dirty-socks-bardak/foto-2.webp",
         "alt": "Dirty Socks Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3b73af"
       },
       {
-        "src": "/products/dirty-socks-bardak/3.webp",
+        "src": "/products/dirty-socks-bardak/foto-3.webp",
         "alt": "Dirty Socks Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3b73af"
       }
     ],
     "createdAt": "2026-12-24T15:00:00.000Z",
@@ -1129,24 +1224,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/merry-christmas-bardak/1.webp",
+        "src": "/products/merry-christmas-bardak/foto-1.webp",
         "alt": "Merry Christmas Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c84950"
       },
       {
-        "src": "/products/merry-christmas-bardak/2.webp",
+        "src": "/products/merry-christmas-bardak/foto-2.webp",
         "alt": "Merry Christmas Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c84950"
       },
       {
-        "src": "/products/merry-christmas-bardak/3.webp",
+        "src": "/products/merry-christmas-bardak/foto-3.webp",
         "alt": "Merry Christmas Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c84950"
       },
       {
-        "src": "/products/merry-christmas-bardak/4.webp",
+        "src": "/products/merry-christmas-bardak/foto-4.webp",
         "alt": "Merry Christmas Bardak, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c84950"
       }
     ],
     "createdAt": "2026-12-24T14:00:00.000Z",
@@ -1163,19 +1262,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/sushiii-bardak/1.webp",
+        "src": "/products/sushiii-bardak/foto-1.webp",
         "alt": "Sushiii Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#fe9350"
       },
       {
-        "src": "/products/sushiii-bardak/2.webp",
+        "src": "/products/sushiii-bardak/foto-2.webp",
         "alt": "Sushiii Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#fe9350"
       },
       {
-        "src": "/products/sushiii-bardak/3.webp",
+        "src": "/products/sushiii-bardak/foto-3.webp",
         "alt": "Sushiii Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#fe9350"
       }
     ],
     "createdAt": "2026-12-24T13:00:00.000Z",
@@ -1192,19 +1294,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/cool-flowy-bardak/1.webp",
+        "src": "/products/cool-flowy-bardak/foto-1.webp",
         "alt": "Cool Flowy Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#978fa4"
       },
       {
-        "src": "/products/cool-flowy-bardak/2.webp",
+        "src": "/products/cool-flowy-bardak/foto-2.webp",
         "alt": "Cool Flowy Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#978fa4"
       },
       {
-        "src": "/products/cool-flowy-bardak/3.webp",
+        "src": "/products/cool-flowy-bardak/foto-3.webp",
         "alt": "Cool Flowy Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#978fa4"
       }
     ],
     "createdAt": "2026-12-24T12:00:00.000Z",
@@ -1221,19 +1326,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/frog-boi-bardak/1.webp",
+        "src": "/products/frog-boi-bardak/foto-1.webp",
         "alt": "Frog Boi Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b0c561"
       },
       {
-        "src": "/products/frog-boi-bardak/2.webp",
+        "src": "/products/frog-boi-bardak/foto-2.webp",
         "alt": "Frog Boi Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b0c561"
       },
       {
-        "src": "/products/frog-boi-bardak/3.webp",
+        "src": "/products/frog-boi-bardak/foto-3.webp",
         "alt": "Frog Boi Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b0c561"
       }
     ],
     "createdAt": "2026-12-24T11:00:00.000Z",
@@ -1250,24 +1358,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/new-year-bardak-2/1.webp",
+        "src": "/products/new-year-bardak-2/foto-1.webp",
         "alt": "New Year Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d86c73"
       },
       {
-        "src": "/products/new-year-bardak-2/2.webp",
+        "src": "/products/new-year-bardak-2/foto-2.webp",
         "alt": "New Year Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d86c73"
       },
       {
-        "src": "/products/new-year-bardak-2/3.webp",
+        "src": "/products/new-year-bardak-2/foto-3.webp",
         "alt": "New Year Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d86c73"
       },
       {
-        "src": "/products/new-year-bardak-2/4.webp",
+        "src": "/products/new-year-bardak-2/foto-4.webp",
         "alt": "New Year Bardak, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d86c73"
       }
     ],
     "createdAt": "2026-12-24T10:00:00.000Z",
@@ -1284,19 +1396,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/wrinkled-bardak/1.png",
+        "src": "/products/wrinkled-bardak/foto-1.webp",
         "alt": "Wrinkled Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       },
       {
-        "src": "/products/wrinkled-bardak/2.png",
+        "src": "/products/wrinkled-bardak/foto-2.webp",
         "alt": "Wrinkled Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       },
       {
-        "src": "/products/wrinkled-bardak/3.png",
+        "src": "/products/wrinkled-bardak/foto-3.webp",
         "alt": "Wrinkled Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       }
     ],
     "createdAt": "2026-12-09T00:00:00.000Z",
@@ -1313,19 +1428,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/dumb-bitch-juice-bardak/1.png",
+        "src": "/products/dumb-bitch-juice-bardak/foto-1.webp",
         "alt": "Dumb Bitch Juice Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d638e"
       },
       {
-        "src": "/products/dumb-bitch-juice-bardak/2.png",
+        "src": "/products/dumb-bitch-juice-bardak/foto-2.webp",
         "alt": "Dumb Bitch Juice Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d638e"
       },
       {
-        "src": "/products/dumb-bitch-juice-bardak/3.png",
+        "src": "/products/dumb-bitch-juice-bardak/foto-3.webp",
         "alt": "Dumb Bitch Juice Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7d638e"
       }
     ],
     "createdAt": "2026-12-08T06:00:00.000Z",
@@ -1342,19 +1460,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/ayna-bardak/1.png",
+        "src": "/products/ayna-bardak/foto-1.webp",
         "alt": "Ayna Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#411314"
       },
       {
-        "src": "/products/ayna-bardak/2.png",
+        "src": "/products/ayna-bardak/foto-2.webp",
         "alt": "Ayna Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#411314"
       },
       {
-        "src": "/products/ayna-bardak/3.png",
+        "src": "/products/ayna-bardak/foto-3.webp",
         "alt": "Ayna Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#411314"
       }
     ],
     "createdAt": "2026-12-07T12:00:00.000Z",
@@ -1371,19 +1492,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/curaps-kupa/1.png",
+        "src": "/products/curaps-kupa/foto-1.webp",
         "alt": "Çuraps Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#545a34"
       },
       {
-        "src": "/products/curaps-kupa/2.png",
+        "src": "/products/curaps-kupa/foto-2.webp",
         "alt": "Çuraps Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#545a34"
       },
       {
-        "src": "/products/curaps-kupa/3.png",
+        "src": "/products/curaps-kupa/foto-3.webp",
         "alt": "Çuraps Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#545a34"
       }
     ],
     "createdAt": "2026-12-06T18:00:00.000Z",
@@ -1400,24 +1524,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/jellyfish-fields-bardak/1-v2.png",
+        "src": "/products/jellyfish-fields-bardak/foto-1.webp",
         "alt": "Jellyfish Fields Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#792d37"
       },
       {
-        "src": "/products/jellyfish-fields-bardak/2.png",
+        "src": "/products/jellyfish-fields-bardak/foto-2.webp",
         "alt": "Jellyfish Fields Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#792d37"
       },
       {
-        "src": "/products/jellyfish-fields-bardak/3.png",
+        "src": "/products/jellyfish-fields-bardak/foto-3.webp",
         "alt": "Jellyfish Fields Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#792d37"
       },
       {
-        "src": "/products/jellyfish-fields-bardak/4.png",
+        "src": "/products/jellyfish-fields-bardak/foto-4.webp",
         "alt": "Jellyfish Fields Bardak, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#792d37"
       }
     ],
     "createdAt": "2026-12-06T00:00:00.000Z",
@@ -1434,19 +1562,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/wrinkled-bardak-2/1.png",
+        "src": "/products/wrinkled-bardak-2/foto-1.webp",
         "alt": "Wrinkled Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b07977"
       },
       {
-        "src": "/products/wrinkled-bardak-2/2.png",
+        "src": "/products/wrinkled-bardak-2/foto-2.webp",
         "alt": "Wrinkled Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b07977"
       },
       {
-        "src": "/products/wrinkled-bardak-2/3.png",
+        "src": "/products/wrinkled-bardak-2/foto-3.webp",
         "alt": "Wrinkled Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b07977"
       }
     ],
     "createdAt": "2026-12-05T06:00:00.000Z",
@@ -1463,19 +1594,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/game-meow-bardak/1.png",
+        "src": "/products/game-meow-bardak/foto-1.webp",
         "alt": "Game-Meow Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#313055"
       },
       {
-        "src": "/products/game-meow-bardak/2.png",
+        "src": "/products/game-meow-bardak/foto-2.webp",
         "alt": "Game-Meow Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#313055"
       },
       {
-        "src": "/products/game-meow-bardak/3.png",
+        "src": "/products/game-meow-bardak/foto-3.webp",
         "alt": "Game-Meow Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#313055"
       }
     ],
     "createdAt": "2026-12-04T12:00:00.000Z",
@@ -1492,19 +1626,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/smiley-bardak/1.png",
+        "src": "/products/smiley-bardak/foto-1.webp",
         "alt": "Smiley Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#cbb1d3"
       },
       {
-        "src": "/products/smiley-bardak/2.png",
+        "src": "/products/smiley-bardak/foto-2.webp",
         "alt": "Smiley Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#cbb1d3"
       },
       {
-        "src": "/products/smiley-bardak/3.png",
+        "src": "/products/smiley-bardak/foto-3.webp",
         "alt": "Smiley Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#cbb1d3"
       }
     ],
     "createdAt": "2026-12-03T18:00:00.000Z",
@@ -1521,19 +1658,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/funny-socks-kupa/1.png",
+        "src": "/products/funny-socks-kupa/foto-1.webp",
         "alt": "Funny Socks Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#e75300"
       },
       {
-        "src": "/products/funny-socks-kupa/2.png",
+        "src": "/products/funny-socks-kupa/foto-2.webp",
         "alt": "Funny Socks Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#e75300"
       },
       {
-        "src": "/products/funny-socks-kupa/3.png",
+        "src": "/products/funny-socks-kupa/foto-3.webp",
         "alt": "Funny Socks Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#e75300"
       }
     ],
     "createdAt": "2026-12-03T00:00:00.000Z",
@@ -1550,14 +1690,16 @@
     "description": "",
     "images": [
       {
-        "src": "/products/sheep-kase/1.png",
+        "src": "/products/sheep-kase/foto-1.webp",
         "alt": "Sheep Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#193840"
       },
       {
-        "src": "/products/sheep-kase/2.png",
+        "src": "/products/sheep-kase/foto-2.webp",
         "alt": "Sheep Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#193840"
       }
     ],
     "createdAt": "2026-12-02T06:00:00.000Z",
@@ -1574,14 +1716,16 @@
     "description": "",
     "images": [
       {
-        "src": "/products/silly-goose-kase/1.png",
+        "src": "/products/silly-goose-kase/foto-1.webp",
         "alt": "Silly Goose Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b76f0c"
       },
       {
-        "src": "/products/silly-goose-kase/2.png",
+        "src": "/products/silly-goose-kase/foto-2.webp",
         "alt": "Silly Goose Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b76f0c"
       }
     ],
     "createdAt": "2026-12-01T12:00:00.000Z",
@@ -1598,14 +1742,16 @@
     "description": "",
     "images": [
       {
-        "src": "/products/sebzeli-kase/1.png",
+        "src": "/products/sebzeli-kase/foto-1.webp",
         "alt": "Sebzeli Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4b5c2b"
       },
       {
-        "src": "/products/sebzeli-kase/2.png",
+        "src": "/products/sebzeli-kase/foto-2.webp",
         "alt": "Sebzeli Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4b5c2b"
       }
     ],
     "createdAt": "2026-11-30T18:00:00.000Z",
@@ -1622,19 +1768,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/smiley-bardak-2/1.png",
+        "src": "/products/smiley-bardak-2/foto-1.webp",
         "alt": "Smiley Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#562125"
       },
       {
-        "src": "/products/smiley-bardak-2/2.png",
+        "src": "/products/smiley-bardak-2/foto-2.webp",
         "alt": "Smiley Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#562125"
       },
       {
-        "src": "/products/smiley-bardak-2/3.png",
+        "src": "/products/smiley-bardak-2/foto-3.webp",
         "alt": "Smiley Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#562125"
       }
     ],
     "createdAt": "2026-11-30T00:00:00.000Z",
@@ -1651,19 +1800,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/totoro-kupa/1.png",
+        "src": "/products/totoro-kupa/foto-1.webp",
         "alt": "Totoro Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bcd9db"
       },
       {
-        "src": "/products/totoro-kupa/2.png",
+        "src": "/products/totoro-kupa/foto-2.webp",
         "alt": "Totoro Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bcd9db"
       },
       {
-        "src": "/products/totoro-kupa/3.png",
+        "src": "/products/totoro-kupa/foto-3.webp",
         "alt": "Totoro Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bcd9db"
       }
     ],
     "createdAt": "2026-11-29T06:00:00.000Z",
@@ -1680,19 +1832,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/party-people-bardak/1.png",
+        "src": "/products/party-people-bardak/foto-1.webp",
         "alt": "Party People Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#726d38"
       },
       {
-        "src": "/products/party-people-bardak/2.png",
+        "src": "/products/party-people-bardak/foto-2.webp",
         "alt": "Party People Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#726d38"
       },
       {
-        "src": "/products/party-people-bardak/3.png",
+        "src": "/products/party-people-bardak/foto-3.webp",
         "alt": "Party People Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#726d38"
       }
     ],
     "createdAt": "2026-11-28T12:00:00.000Z",
@@ -1709,19 +1864,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/red-wrinkled-bardak/1.png",
+        "src": "/products/red-wrinkled-bardak/foto-1.webp",
         "alt": "Red Wrinkled Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#688bb1"
       },
       {
-        "src": "/products/red-wrinkled-bardak/2.png",
+        "src": "/products/red-wrinkled-bardak/foto-2.webp",
         "alt": "Red Wrinkled Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#688bb1"
       },
       {
-        "src": "/products/red-wrinkled-bardak/3.png",
+        "src": "/products/red-wrinkled-bardak/foto-3.webp",
         "alt": "Red Wrinkled Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#688bb1"
       }
     ],
     "createdAt": "2026-11-27T18:00:00.000Z",
@@ -1738,19 +1896,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/dumb-bitch-juice-bardak-2/1-v3.png",
+        "src": "/products/dumb-bitch-juice-bardak-2/foto-1.webp",
         "alt": "Dumb Bitch Juice Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#998e52"
       },
       {
-        "src": "/products/dumb-bitch-juice-bardak-2/2.png",
+        "src": "/products/dumb-bitch-juice-bardak-2/foto-2.webp",
         "alt": "Dumb Bitch Juice Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#998e52"
       },
       {
-        "src": "/products/dumb-bitch-juice-bardak-2/3.png",
+        "src": "/products/dumb-bitch-juice-bardak-2/foto-3.webp",
         "alt": "Dumb Bitch Juice Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#998e52"
       }
     ],
     "createdAt": "2026-11-27T00:00:00.000Z",
@@ -1767,19 +1928,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/smiley-bardak-3/1.png",
+        "src": "/products/smiley-bardak-3/foto-1.webp",
         "alt": "Smiley Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4b181b"
       },
       {
-        "src": "/products/smiley-bardak-3/2.png",
+        "src": "/products/smiley-bardak-3/foto-2.webp",
         "alt": "Smiley Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4b181b"
       },
       {
-        "src": "/products/smiley-bardak-3/3.png",
+        "src": "/products/smiley-bardak-3/foto-3.webp",
         "alt": "Smiley Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4b181b"
       }
     ],
     "createdAt": "2026-11-25T12:00:00.000Z",
@@ -1796,19 +1960,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/teeth-bardak/1.png",
+        "src": "/products/teeth-bardak/foto-1.webp",
         "alt": "Teeth Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3a1e15"
       },
       {
-        "src": "/products/teeth-bardak/2.png",
+        "src": "/products/teeth-bardak/foto-2.webp",
         "alt": "Teeth Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3a1e15"
       },
       {
-        "src": "/products/teeth-bardak/3.png",
+        "src": "/products/teeth-bardak/foto-3.webp",
         "alt": "Teeth Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3a1e15"
       }
     ],
     "createdAt": "2026-11-24T18:00:00.000Z",
@@ -1825,19 +1992,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/pinky-kupa/1.png",
+        "src": "/products/pinky-kupa/foto-1.webp",
         "alt": "Pinky Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       },
       {
-        "src": "/products/pinky-kupa/2.png",
+        "src": "/products/pinky-kupa/foto-2.webp",
         "alt": "Pinky Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       },
       {
-        "src": "/products/pinky-kupa/3.png",
+        "src": "/products/pinky-kupa/foto-3.webp",
         "alt": "Pinky Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       }
     ],
     "createdAt": "2026-11-24T00:00:00.000Z",
@@ -1854,24 +2024,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/people-bardak/1.png",
+        "src": "/products/people-bardak/foto-1.webp",
         "alt": "People Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#dd794b"
       },
       {
-        "src": "/products/people-bardak/2.png",
+        "src": "/products/people-bardak/foto-2.webp",
         "alt": "People Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#dd794b"
       },
       {
-        "src": "/products/people-bardak/3.png",
+        "src": "/products/people-bardak/foto-3.webp",
         "alt": "People Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#dd794b"
       },
       {
-        "src": "/products/people-bardak/4.png",
+        "src": "/products/people-bardak/foto-4.webp",
         "alt": "People Bardak, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#dd794b"
       }
     ],
     "createdAt": "2026-11-23T06:00:00.000Z",
@@ -1888,19 +2062,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/cow-bardak/1.png",
+        "src": "/products/cow-bardak/foto-1.webp",
         "alt": "Cow Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#688bb1"
       },
       {
-        "src": "/products/cow-bardak/2.png",
+        "src": "/products/cow-bardak/foto-2.webp",
         "alt": "Cow Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#688bb1"
       },
       {
-        "src": "/products/cow-bardak/3.png",
+        "src": "/products/cow-bardak/foto-3.webp",
         "alt": "Cow Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#688bb1"
       }
     ],
     "createdAt": "2026-11-22T12:00:00.000Z",
@@ -1917,19 +2094,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/carrots-bardak/1-v2.png",
+        "src": "/products/carrots-bardak/foto-1.webp",
         "alt": "Carrots Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3b2012"
       },
       {
-        "src": "/products/carrots-bardak/2.png",
+        "src": "/products/carrots-bardak/foto-2.webp",
         "alt": "Carrots Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3b2012"
       },
       {
-        "src": "/products/carrots-bardak/3.png",
+        "src": "/products/carrots-bardak/foto-3.webp",
         "alt": "Carrots Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3b2012"
       }
     ],
     "createdAt": "2026-11-21T18:00:00.000Z",
@@ -1946,19 +2126,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/butterflies-bardak/1-v3.png",
+        "src": "/products/butterflies-bardak/foto-1.webp",
         "alt": "Butterflies Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#484f26"
       },
       {
-        "src": "/products/butterflies-bardak/2.png",
+        "src": "/products/butterflies-bardak/foto-2.webp",
         "alt": "Butterflies Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#484f26"
       },
       {
-        "src": "/products/butterflies-bardak/3.png",
+        "src": "/products/butterflies-bardak/foto-3.webp",
         "alt": "Butterflies Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#484f26"
       }
     ],
     "createdAt": "2026-11-21T00:00:00.000Z",
@@ -1975,19 +2158,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/tomato-bardak/1.png",
+        "src": "/products/tomato-bardak/foto-1.webp",
         "alt": "Tomato Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#24301e"
       },
       {
-        "src": "/products/tomato-bardak/2-v2.png",
+        "src": "/products/tomato-bardak/foto-2.webp",
         "alt": "Tomato Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#24301e"
       },
       {
-        "src": "/products/tomato-bardak/3.png",
+        "src": "/products/tomato-bardak/foto-3.webp",
         "alt": "Tomato Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#24301e"
       }
     ],
     "createdAt": "2026-11-19T12:00:00.000Z",
@@ -2004,19 +2190,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/smiley-bardak-4/1.png",
+        "src": "/products/smiley-bardak-4/foto-1.webp",
         "alt": "Smiley Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bf6900"
       },
       {
-        "src": "/products/smiley-bardak-4/2.png",
+        "src": "/products/smiley-bardak-4/foto-2.webp",
         "alt": "Smiley Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bf6900"
       },
       {
-        "src": "/products/smiley-bardak-4/3.png",
+        "src": "/products/smiley-bardak-4/foto-3.webp",
         "alt": "Smiley Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bf6900"
       }
     ],
     "createdAt": "2026-11-18T18:00:00.000Z",
@@ -2033,19 +2222,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/biig-slug/1.png",
+        "src": "/products/biig-slug/foto-1.webp",
         "alt": "Biig Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c495a0"
       },
       {
-        "src": "/products/biig-slug/2.png",
+        "src": "/products/biig-slug/foto-2.webp",
         "alt": "Biig Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c495a0"
       },
       {
-        "src": "/products/biig-slug/3.png",
+        "src": "/products/biig-slug/foto-3.webp",
         "alt": "Biig Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c495a0"
       }
     ],
     "createdAt": "2026-11-18T00:00:00.000Z",
@@ -2062,19 +2254,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/huuge-slug/1.png",
+        "src": "/products/huuge-slug/foto-1.webp",
         "alt": "Huuge Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#eaa037"
       },
       {
-        "src": "/products/huuge-slug/2.png",
+        "src": "/products/huuge-slug/foto-2.webp",
         "alt": "Huuge Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#eaa037"
       },
       {
-        "src": "/products/huuge-slug/3.png",
+        "src": "/products/huuge-slug/foto-3.webp",
         "alt": "Huuge Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#eaa037"
       }
     ],
     "createdAt": "2026-11-17T06:00:00.000Z",
@@ -2091,19 +2286,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/huuge-slug-2/1.png",
+        "src": "/products/huuge-slug-2/foto-1.webp",
         "alt": "Huuge Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#80b1b5"
       },
       {
-        "src": "/products/huuge-slug-2/2.png",
+        "src": "/products/huuge-slug-2/foto-2.webp",
         "alt": "Huuge Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#80b1b5"
       },
       {
-        "src": "/products/huuge-slug-2/3.png",
+        "src": "/products/huuge-slug-2/foto-3.webp",
         "alt": "Huuge Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#80b1b5"
       }
     ],
     "createdAt": "2026-11-16T12:00:00.000Z",
@@ -2120,19 +2318,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/green-gecko-kupa/1.png",
+        "src": "/products/green-gecko-kupa/foto-1.webp",
         "alt": "Green Gecko Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#071a16"
       },
       {
-        "src": "/products/green-gecko-kupa/2.png",
+        "src": "/products/green-gecko-kupa/foto-2.webp",
         "alt": "Green Gecko Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#071a16"
       },
       {
-        "src": "/products/green-gecko-kupa/3.png",
+        "src": "/products/green-gecko-kupa/foto-3.webp",
         "alt": "Green Gecko Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#071a16"
       }
     ],
     "createdAt": "2026-11-15T18:00:00.000Z",
@@ -2149,19 +2350,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/pinky-eyes-kupa/1.png",
+        "src": "/products/pinky-eyes-kupa/foto-1.webp",
         "alt": "Pinky Eyes Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#916164"
       },
       {
-        "src": "/products/pinky-eyes-kupa/2.png",
+        "src": "/products/pinky-eyes-kupa/foto-2.webp",
         "alt": "Pinky Eyes Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#916164"
       },
       {
-        "src": "/products/pinky-eyes-kupa/3.png",
+        "src": "/products/pinky-eyes-kupa/foto-3.webp",
         "alt": "Pinky Eyes Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#916164"
       }
     ],
     "createdAt": "2026-11-15T00:00:00.000Z",
@@ -2178,19 +2382,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/antique-eyes-kupa/1.png",
+        "src": "/products/antique-eyes-kupa/foto-1.webp",
         "alt": "Antique Eyes Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#aab389"
       },
       {
-        "src": "/products/antique-eyes-kupa/2.png",
+        "src": "/products/antique-eyes-kupa/foto-2.webp",
         "alt": "Antique Eyes Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#aab389"
       },
       {
-        "src": "/products/antique-eyes-kupa/3.png",
+        "src": "/products/antique-eyes-kupa/foto-3.webp",
         "alt": "Antique Eyes Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#aab389"
       }
     ],
     "createdAt": "2026-11-13T12:00:00.000Z",
@@ -2207,19 +2414,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/bug-bardak/1.png",
+        "src": "/products/bug-bardak/foto-1.webp",
         "alt": "Bug Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#959e40"
       },
       {
-        "src": "/products/bug-bardak/2.png",
+        "src": "/products/bug-bardak/foto-2.webp",
         "alt": "Bug Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#959e40"
       },
       {
-        "src": "/products/bug-bardak/3.png",
+        "src": "/products/bug-bardak/foto-3.webp",
         "alt": "Bug Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#959e40"
       }
     ],
     "createdAt": "2026-11-12T18:00:00.000Z",
@@ -2236,19 +2446,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/pineapple-bardak/1.png",
+        "src": "/products/pineapple-bardak/foto-1.webp",
         "alt": "Pineapple Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#011227"
       },
       {
-        "src": "/products/pineapple-bardak/2.png",
+        "src": "/products/pineapple-bardak/foto-2.webp",
         "alt": "Pineapple Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#011227"
       },
       {
-        "src": "/products/pineapple-bardak/3.png",
+        "src": "/products/pineapple-bardak/foto-3.webp",
         "alt": "Pineapple Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#011227"
       }
     ],
     "createdAt": "2026-11-12T00:00:00.000Z",
@@ -2265,24 +2478,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/bikini-bottom-bardak/1.png",
+        "src": "/products/bikini-bottom-bardak/foto-1.webp",
         "alt": "Bikini Bottom Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#293558"
       },
       {
-        "src": "/products/bikini-bottom-bardak/2.png",
+        "src": "/products/bikini-bottom-bardak/foto-2.webp",
         "alt": "Bikini Bottom Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#293558"
       },
       {
-        "src": "/products/bikini-bottom-bardak/3.png",
+        "src": "/products/bikini-bottom-bardak/foto-3.webp",
         "alt": "Bikini Bottom Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#293558"
       },
       {
-        "src": "/products/bikini-bottom-bardak/4.png",
+        "src": "/products/bikini-bottom-bardak/foto-4.webp",
         "alt": "Bikini Bottom Bardak, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#293558"
       }
     ],
     "createdAt": "2026-11-11T06:00:00.000Z",
@@ -2299,19 +2516,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/flow-bardak/1.png",
+        "src": "/products/flow-bardak/foto-1.webp",
         "alt": "Flow Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a9616e"
       },
       {
-        "src": "/products/flow-bardak/2.png",
+        "src": "/products/flow-bardak/foto-2.webp",
         "alt": "Flow Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a9616e"
       },
       {
-        "src": "/products/flow-bardak/3.png",
+        "src": "/products/flow-bardak/foto-3.webp",
         "alt": "Flow Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a9616e"
       }
     ],
     "createdAt": "2026-11-10T12:00:00.000Z",
@@ -2328,19 +2548,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/green-wash-bardak/1.png",
+        "src": "/products/green-wash-bardak/foto-1.webp",
         "alt": "Green Wash Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4f6ba1"
       },
       {
-        "src": "/products/green-wash-bardak/2.png",
+        "src": "/products/green-wash-bardak/foto-2.webp",
         "alt": "Green Wash Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4f6ba1"
       },
       {
-        "src": "/products/green-wash-bardak/3.png",
+        "src": "/products/green-wash-bardak/foto-3.webp",
         "alt": "Green Wash Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4f6ba1"
       }
     ],
     "createdAt": "2026-11-09T18:00:00.000Z",
@@ -2357,19 +2580,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/mint-bardak/1.png",
+        "src": "/products/mint-bardak/foto-1.webp",
         "alt": "Mint Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3e3320"
       },
       {
-        "src": "/products/mint-bardak/2.png",
+        "src": "/products/mint-bardak/foto-2.webp",
         "alt": "Mint Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3e3320"
       },
       {
-        "src": "/products/mint-bardak/3.png",
+        "src": "/products/mint-bardak/foto-3.webp",
         "alt": "Mint Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3e3320"
       }
     ],
     "createdAt": "2026-11-09T00:00:00.000Z",
@@ -2386,19 +2612,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/purple-fever-bardak/1.png",
+        "src": "/products/purple-fever-bardak/foto-1.webp",
         "alt": "Purple Fever Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#83834a"
       },
       {
-        "src": "/products/purple-fever-bardak/2.png",
+        "src": "/products/purple-fever-bardak/foto-2.webp",
         "alt": "Purple Fever Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#83834a"
       },
       {
-        "src": "/products/purple-fever-bardak/3.png",
+        "src": "/products/purple-fever-bardak/foto-3.webp",
         "alt": "Purple Fever Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#83834a"
       }
     ],
     "createdAt": "2026-11-08T06:00:00.000Z",
@@ -2415,19 +2644,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/blue-flow-bardak/1.png",
+        "src": "/products/blue-flow-bardak/foto-1.webp",
         "alt": "Blue Flow Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3d0f13"
       },
       {
-        "src": "/products/blue-flow-bardak/2.png",
+        "src": "/products/blue-flow-bardak/foto-2.webp",
         "alt": "Blue Flow Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3d0f13"
       },
       {
-        "src": "/products/blue-flow-bardak/3.png",
+        "src": "/products/blue-flow-bardak/foto-3.webp",
         "alt": "Blue Flow Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3d0f13"
       }
     ],
     "createdAt": "2026-11-07T12:00:00.000Z",
@@ -2444,19 +2676,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/pink-dream-bardak/1.png",
+        "src": "/products/pink-dream-bardak/foto-1.webp",
         "alt": "Pink Dream Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#476f8d"
       },
       {
-        "src": "/products/pink-dream-bardak/2.png",
+        "src": "/products/pink-dream-bardak/foto-2.webp",
         "alt": "Pink Dream Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#476f8d"
       },
       {
-        "src": "/products/pink-dream-bardak/3.png",
+        "src": "/products/pink-dream-bardak/foto-3.webp",
         "alt": "Pink Dream Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#476f8d"
       }
     ],
     "createdAt": "2026-11-06T18:00:00.000Z",
@@ -2473,19 +2708,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/lemon-bardak/1.png",
+        "src": "/products/lemon-bardak/foto-1.webp",
         "alt": "Lemon Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3e1e2b"
       },
       {
-        "src": "/products/lemon-bardak/2.png",
+        "src": "/products/lemon-bardak/foto-2.webp",
         "alt": "Lemon Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3e1e2b"
       },
       {
-        "src": "/products/lemon-bardak/3.png",
+        "src": "/products/lemon-bardak/foto-3.webp",
         "alt": "Lemon Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3e1e2b"
       }
     ],
     "createdAt": "2026-11-06T00:00:00.000Z",
@@ -2502,19 +2740,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/pinky-bardak/1.png",
+        "src": "/products/pinky-bardak/foto-1.webp",
         "alt": "Pinky Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#718ba0"
       },
       {
-        "src": "/products/pinky-bardak/2.png",
+        "src": "/products/pinky-bardak/foto-2.webp",
         "alt": "Pinky Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#718ba0"
       },
       {
-        "src": "/products/pinky-bardak/3.png",
+        "src": "/products/pinky-bardak/foto-3.webp",
         "alt": "Pinky Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#718ba0"
       }
     ],
     "createdAt": "2026-11-05T06:00:00.000Z",
@@ -2531,19 +2772,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/ancient-bardak/1.png",
+        "src": "/products/ancient-bardak/foto-1.webp",
         "alt": "Ancient Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#364652"
       },
       {
-        "src": "/products/ancient-bardak/2.png",
+        "src": "/products/ancient-bardak/foto-2.webp",
         "alt": "Ancient Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#364652"
       },
       {
-        "src": "/products/ancient-bardak/3.png",
+        "src": "/products/ancient-bardak/foto-3.webp",
         "alt": "Ancient Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#364652"
       }
     ],
     "createdAt": "2026-11-04T12:00:00.000Z",
@@ -2560,19 +2804,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/blueish-bardak/1.png",
+        "src": "/products/blueish-bardak/foto-1.webp",
         "alt": "Blueish Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#9f99cd"
       },
       {
-        "src": "/products/blueish-bardak/2.png",
+        "src": "/products/blueish-bardak/foto-2.webp",
         "alt": "Blueish Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#9f99cd"
       },
       {
-        "src": "/products/blueish-bardak/3.png",
+        "src": "/products/blueish-bardak/foto-3.webp",
         "alt": "Blueish Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#9f99cd"
       }
     ],
     "createdAt": "2026-11-03T18:00:00.000Z",
@@ -2589,19 +2836,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/blue-dream-bardak/1.png",
+        "src": "/products/blue-dream-bardak/foto-1.webp",
         "alt": "Blue Dream Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c9a6ff"
       },
       {
-        "src": "/products/blue-dream-bardak/2.png",
+        "src": "/products/blue-dream-bardak/foto-2.webp",
         "alt": "Blue Dream Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c9a6ff"
       },
       {
-        "src": "/products/blue-dream-bardak/3.png",
+        "src": "/products/blue-dream-bardak/foto-3.webp",
         "alt": "Blue Dream Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c9a6ff"
       }
     ],
     "createdAt": "2026-11-03T00:00:00.000Z",
@@ -2618,19 +2868,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/flow-bardak-2/1.png",
+        "src": "/products/flow-bardak-2/foto-1.webp",
         "alt": "Flow Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#697a3b"
       },
       {
-        "src": "/products/flow-bardak-2/2.png",
+        "src": "/products/flow-bardak-2/foto-2.webp",
         "alt": "Flow Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#697a3b"
       },
       {
-        "src": "/products/flow-bardak-2/3.png",
+        "src": "/products/flow-bardak-2/foto-3.webp",
         "alt": "Flow Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#697a3b"
       }
     ],
     "createdAt": "2026-11-02T06:00:00.000Z",
@@ -2647,19 +2900,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/gogh-bardak/1.png",
+        "src": "/products/gogh-bardak/foto-1.webp",
         "alt": "Gogh Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4c4b27"
       },
       {
-        "src": "/products/gogh-bardak/2.png",
+        "src": "/products/gogh-bardak/foto-2.webp",
         "alt": "Gogh Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4c4b27"
       },
       {
-        "src": "/products/gogh-bardak/3.png",
+        "src": "/products/gogh-bardak/foto-3.webp",
         "alt": "Gogh Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4c4b27"
       }
     ],
     "createdAt": "2026-11-01T12:00:00.000Z",
@@ -2676,19 +2932,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/blue-dots-bardak/1.png",
+        "src": "/products/blue-dots-bardak/foto-1.webp",
         "alt": "Blue Dots Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#152d5e"
       },
       {
-        "src": "/products/blue-dots-bardak/2.png",
+        "src": "/products/blue-dots-bardak/foto-2.webp",
         "alt": "Blue Dots Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#152d5e"
       },
       {
-        "src": "/products/blue-dots-bardak/3.png",
+        "src": "/products/blue-dots-bardak/foto-3.webp",
         "alt": "Blue Dots Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#152d5e"
       }
     ],
     "createdAt": "2026-10-31T18:00:00.000Z",
@@ -2705,19 +2964,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/midnight-bardak/1.png",
+        "src": "/products/midnight-bardak/foto-1.webp",
         "alt": "Midnight Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b7707f"
       },
       {
-        "src": "/products/midnight-bardak/2.png",
+        "src": "/products/midnight-bardak/foto-2.webp",
         "alt": "Midnight Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b7707f"
       },
       {
-        "src": "/products/midnight-bardak/3.png",
+        "src": "/products/midnight-bardak/foto-3.webp",
         "alt": "Midnight Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b7707f"
       }
     ],
     "createdAt": "2026-10-31T00:00:00.000Z",
@@ -2734,19 +2996,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/spiky-kupa/1.png",
+        "src": "/products/spiky-kupa/foto-1.webp",
         "alt": "Spiky Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4a222b"
       },
       {
-        "src": "/products/spiky-kupa/2.png",
+        "src": "/products/spiky-kupa/foto-2.webp",
         "alt": "Spiky Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4a222b"
       },
       {
-        "src": "/products/spiky-kupa/3.png",
+        "src": "/products/spiky-kupa/foto-3.webp",
         "alt": "Spiky Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4a222b"
       }
     ],
     "createdAt": "2026-10-30T06:00:00.000Z",
@@ -2763,19 +3028,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/starry-kupa/1.png",
+        "src": "/products/starry-kupa/foto-1.webp",
         "alt": "Starry Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#843627"
       },
       {
-        "src": "/products/starry-kupa/2.png",
+        "src": "/products/starry-kupa/foto-2.webp",
         "alt": "Starry Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#843627"
       },
       {
-        "src": "/products/starry-kupa/3.png",
+        "src": "/products/starry-kupa/foto-3.webp",
         "alt": "Starry Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#843627"
       }
     ],
     "createdAt": "2026-10-29T12:00:00.000Z",
@@ -2792,19 +3060,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/purple-wrinkled-bardak/1.png",
+        "src": "/products/purple-wrinkled-bardak/foto-1.webp",
         "alt": "Purple Wrinkled Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#f0c4ca"
       },
       {
-        "src": "/products/purple-wrinkled-bardak/2.png",
+        "src": "/products/purple-wrinkled-bardak/foto-2.webp",
         "alt": "Purple Wrinkled Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#f0c4ca"
       },
       {
-        "src": "/products/purple-wrinkled-bardak/3.png",
+        "src": "/products/purple-wrinkled-bardak/foto-3.webp",
         "alt": "Purple Wrinkled Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#f0c4ca"
       }
     ],
     "createdAt": "2026-10-28T00:00:00.000Z",
@@ -2821,14 +3092,16 @@
     "description": "",
     "images": [
       {
-        "src": "/products/sun-kase/1.png",
+        "src": "/products/sun-kase/foto-1.webp",
         "alt": "Sun Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#586831"
       },
       {
-        "src": "/products/sun-kase/2.png",
+        "src": "/products/sun-kase/foto-2.webp",
         "alt": "Sun Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#586831"
       }
     ],
     "createdAt": "2026-10-27T06:00:00.000Z",
@@ -2845,14 +3118,16 @@
     "description": "",
     "images": [
       {
-        "src": "/products/purpy-flower-kase/1.png",
+        "src": "/products/purpy-flower-kase/foto-1.webp",
         "alt": "Purpy Flower Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b1c17c"
       },
       {
-        "src": "/products/purpy-flower-kase/2.png",
+        "src": "/products/purpy-flower-kase/foto-2.webp",
         "alt": "Purpy Flower Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b1c17c"
       }
     ],
     "createdAt": "2026-10-26T12:00:00.000Z",
@@ -2869,24 +3144,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/green-flowers-bardak/1.png",
+        "src": "/products/green-flowers-bardak/foto-1.webp",
         "alt": "Green Flowers Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#582e60"
       },
       {
-        "src": "/products/green-flowers-bardak/2.png",
+        "src": "/products/green-flowers-bardak/foto-2.webp",
         "alt": "Green Flowers Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#582e60"
       },
       {
-        "src": "/products/green-flowers-bardak/3.png",
+        "src": "/products/green-flowers-bardak/foto-3.webp",
         "alt": "Green Flowers Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#582e60"
       },
       {
-        "src": "/products/green-flowers-bardak/4.png",
+        "src": "/products/green-flowers-bardak/foto-4.webp",
         "alt": "Green Flowers Bardak, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#582e60"
       }
     ],
     "createdAt": "2026-10-25T18:00:00.000Z",
@@ -2903,19 +3182,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug/1.png",
+        "src": "/products/slug/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c58f9d"
       },
       {
-        "src": "/products/slug/2.png",
+        "src": "/products/slug/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c58f9d"
       },
       {
-        "src": "/products/slug/3.png",
+        "src": "/products/slug/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c58f9d"
       }
     ],
     "createdAt": "2026-10-25T00:00:00.000Z",
@@ -2932,19 +3214,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-2/1.png",
+        "src": "/products/slug-2/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4875b1"
       },
       {
-        "src": "/products/slug-2/2.png",
+        "src": "/products/slug-2/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4875b1"
       },
       {
-        "src": "/products/slug-2/3.png",
+        "src": "/products/slug-2/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4875b1"
       }
     ],
     "createdAt": "2026-10-24T06:00:00.000Z",
@@ -2961,19 +3246,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-3/1.png",
+        "src": "/products/slug-3/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#2a2033"
       },
       {
-        "src": "/products/slug-3/2.png",
+        "src": "/products/slug-3/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#2a2033"
       },
       {
-        "src": "/products/slug-3/3.png",
+        "src": "/products/slug-3/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#2a2033"
       }
     ],
     "createdAt": "2026-10-23T12:00:00.000Z",
@@ -2990,19 +3278,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-4/1.png",
+        "src": "/products/slug-4/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#704b61"
       },
       {
-        "src": "/products/slug-4/2.png",
+        "src": "/products/slug-4/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#704b61"
       },
       {
-        "src": "/products/slug-4/3.png",
+        "src": "/products/slug-4/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#704b61"
       }
     ],
     "createdAt": "2026-10-22T18:00:00.000Z",
@@ -3019,19 +3310,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-5/1.png",
+        "src": "/products/slug-5/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#411314"
       },
       {
-        "src": "/products/slug-5/2.png",
+        "src": "/products/slug-5/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#411314"
       },
       {
-        "src": "/products/slug-5/3.png",
+        "src": "/products/slug-5/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#411314"
       }
     ],
     "createdAt": "2026-10-22T00:00:00.000Z",
@@ -3048,19 +3342,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-6/1.png",
+        "src": "/products/slug-6/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a3a168"
       },
       {
-        "src": "/products/slug-6/2.png",
+        "src": "/products/slug-6/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a3a168"
       },
       {
-        "src": "/products/slug-6/3.png",
+        "src": "/products/slug-6/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a3a168"
       }
     ],
     "createdAt": "2026-10-21T06:00:00.000Z",
@@ -3077,19 +3374,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-7/1.png",
+        "src": "/products/slug-7/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#68b5d4"
       },
       {
-        "src": "/products/slug-7/2.png",
+        "src": "/products/slug-7/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#68b5d4"
       },
       {
-        "src": "/products/slug-7/3.png",
+        "src": "/products/slug-7/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#68b5d4"
       }
     ],
     "createdAt": "2026-10-20T12:00:00.000Z",
@@ -3106,19 +3406,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-8/1.png",
+        "src": "/products/slug-8/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#063f79"
       },
       {
-        "src": "/products/slug-8/2.png",
+        "src": "/products/slug-8/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#063f79"
       },
       {
-        "src": "/products/slug-8/3.png",
+        "src": "/products/slug-8/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#063f79"
       }
     ],
     "createdAt": "2026-10-19T18:00:00.000Z",
@@ -3135,19 +3438,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/spiral-kupa/1.png",
+        "src": "/products/spiral-kupa/foto-1.webp",
         "alt": "Spiral Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#463a4e"
       },
       {
-        "src": "/products/spiral-kupa/2.png",
+        "src": "/products/spiral-kupa/foto-2.webp",
         "alt": "Spiral Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#463a4e"
       },
       {
-        "src": "/products/spiral-kupa/3.png",
+        "src": "/products/spiral-kupa/foto-3.webp",
         "alt": "Spiral Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#463a4e"
       }
     ],
     "createdAt": "2026-10-19T00:00:00.000Z",
@@ -3164,19 +3470,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/visne-kupa/1.png",
+        "src": "/products/visne-kupa/foto-1.webp",
         "alt": "Vişne Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#907e57"
       },
       {
-        "src": "/products/visne-kupa/2.png",
+        "src": "/products/visne-kupa/foto-2.webp",
         "alt": "Vişne Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#907e57"
       },
       {
-        "src": "/products/visne-kupa/3.png",
+        "src": "/products/visne-kupa/foto-3.webp",
         "alt": "Vişne Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#907e57"
       }
     ],
     "createdAt": "2026-10-18T06:00:00.000Z",
@@ -3193,19 +3502,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/zebra-kupa/1-v2.png",
+        "src": "/products/zebra-kupa/foto-1.webp",
         "alt": "Zebra Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#8e485f"
       },
       {
-        "src": "/products/zebra-kupa/2.png",
+        "src": "/products/zebra-kupa/foto-2.webp",
         "alt": "Zebra Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#8e485f"
       },
       {
-        "src": "/products/zebra-kupa/3.png",
+        "src": "/products/zebra-kupa/foto-3.webp",
         "alt": "Zebra Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#8e485f"
       }
     ],
     "createdAt": "2026-10-17T12:00:00.000Z",
@@ -3222,19 +3534,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/spiky-stars-kupa/1.png",
+        "src": "/products/spiky-stars-kupa/foto-1.webp",
         "alt": "Spiky Stars Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#657442"
       },
       {
-        "src": "/products/spiky-stars-kupa/2-v2.png",
+        "src": "/products/spiky-stars-kupa/foto-2.webp",
         "alt": "Spiky Stars Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#657442"
       },
       {
-        "src": "/products/spiky-stars-kupa/3.png",
+        "src": "/products/spiky-stars-kupa/foto-3.webp",
         "alt": "Spiky Stars Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#657442"
       }
     ],
     "createdAt": "2026-10-16T18:00:00.000Z",
@@ -3251,19 +3566,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-9/1.png",
+        "src": "/products/slug-9/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d64954"
       },
       {
-        "src": "/products/slug-9/2.png",
+        "src": "/products/slug-9/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d64954"
       },
       {
-        "src": "/products/slug-9/3.png",
+        "src": "/products/slug-9/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d64954"
       }
     ],
     "createdAt": "2026-10-16T00:00:00.000Z",
@@ -3280,19 +3598,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-10/1.png",
+        "src": "/products/slug-10/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bcc0b8"
       },
       {
-        "src": "/products/slug-10/2.png",
+        "src": "/products/slug-10/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bcc0b8"
       },
       {
-        "src": "/products/slug-10/3.png",
+        "src": "/products/slug-10/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bcc0b8"
       }
     ],
     "createdAt": "2026-10-15T06:00:00.000Z",
@@ -3309,19 +3630,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-11/1.png",
+        "src": "/products/slug-11/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#466991"
       },
       {
-        "src": "/products/slug-11/2.png",
+        "src": "/products/slug-11/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#466991"
       },
       {
-        "src": "/products/slug-11/3.png",
+        "src": "/products/slug-11/foto-3.webp",
         "alt": "Slug, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#466991"
       }
     ],
     "createdAt": "2026-10-14T12:00:00.000Z",
@@ -3338,19 +3662,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/blue-dots-kase/1.png",
+        "src": "/products/blue-dots-kase/foto-1.webp",
         "alt": "Blue Dots Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3494ba"
       },
       {
-        "src": "/products/blue-dots-kase/2.png",
+        "src": "/products/blue-dots-kase/foto-2.webp",
         "alt": "Blue Dots Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3494ba"
       },
       {
-        "src": "/products/blue-dots-kase/3.png",
+        "src": "/products/blue-dots-kase/foto-3.webp",
         "alt": "Blue Dots Kase, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3494ba"
       }
     ],
     "createdAt": "2026-10-13T18:00:00.000Z",
@@ -3367,19 +3694,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/pinky-kase/1.png",
+        "src": "/products/pinky-kase/foto-1.webp",
         "alt": "Pinky Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4e2b24"
       },
       {
-        "src": "/products/pinky-kase/2.png",
+        "src": "/products/pinky-kase/foto-2.webp",
         "alt": "Pinky Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4e2b24"
       },
       {
-        "src": "/products/pinky-kase/3.png",
+        "src": "/products/pinky-kase/foto-3.webp",
         "alt": "Pinky Kase, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4e2b24"
       }
     ],
     "createdAt": "2026-10-13T00:00:00.000Z",
@@ -3396,14 +3726,16 @@
     "description": "",
     "images": [
       {
-        "src": "/products/shadow-vazo/1.png",
+        "src": "/products/shadow-vazo/foto-1.webp",
         "alt": "Shadow Vazo, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a2aca9"
       },
       {
-        "src": "/products/shadow-vazo/2.png",
+        "src": "/products/shadow-vazo/foto-2.webp",
         "alt": "Shadow Vazo, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#a2aca9"
       }
     ],
     "createdAt": "2026-10-12T06:00:00.000Z",
@@ -3420,19 +3752,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/flowers-kase/1.png",
+        "src": "/products/flowers-kase/foto-1.webp",
         "alt": "Flowers Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#0e2b3c"
       },
       {
-        "src": "/products/flowers-kase/2.png",
+        "src": "/products/flowers-kase/foto-2.webp",
         "alt": "Flowers Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#0e2b3c"
       },
       {
-        "src": "/products/flowers-kase/3.png",
+        "src": "/products/flowers-kase/foto-3.webp",
         "alt": "Flowers Kase, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#0e2b3c"
       }
     ],
     "createdAt": "2026-10-11T12:00:00.000Z",
@@ -3449,14 +3784,16 @@
     "description": "",
     "images": [
       {
-        "src": "/products/peri-kulluk/1.png",
+        "src": "/products/peri-kulluk/foto-1.webp",
         "alt": "Peri Küllük, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#421a20"
       },
       {
-        "src": "/products/peri-kulluk/2.png",
+        "src": "/products/peri-kulluk/foto-2.webp",
         "alt": "Peri Küllük, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#421a20"
       }
     ],
     "createdAt": "2026-10-10T18:00:00.000Z",
@@ -3473,19 +3810,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/poti-bardak/1.png",
+        "src": "/products/poti-bardak/foto-1.webp",
         "alt": "Pöti Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#587a7a"
       },
       {
-        "src": "/products/poti-bardak/2.png",
+        "src": "/products/poti-bardak/foto-2.webp",
         "alt": "Pöti Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#587a7a"
       },
       {
-        "src": "/products/poti-bardak/3.png",
+        "src": "/products/poti-bardak/foto-3.webp",
         "alt": "Pöti Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#587a7a"
       }
     ],
     "createdAt": "2026-10-10T00:00:00.000Z",
@@ -3502,19 +3842,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/gemini-bardak/1.png",
+        "src": "/products/gemini-bardak/foto-1.webp",
         "alt": "Gemini Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bfbd9e"
       },
       {
-        "src": "/products/gemini-bardak/2.png",
+        "src": "/products/gemini-bardak/foto-2.webp",
         "alt": "Gemini Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bfbd9e"
       },
       {
-        "src": "/products/gemini-bardak/3.png",
+        "src": "/products/gemini-bardak/foto-3.webp",
         "alt": "Gemini Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bfbd9e"
       }
     ],
     "createdAt": "2026-10-09T06:00:00.000Z",
@@ -3531,19 +3874,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/matte-purple-bardak/1.png",
+        "src": "/products/matte-purple-bardak/foto-1.webp",
         "alt": "Matte Purple Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#896f5c"
       },
       {
-        "src": "/products/matte-purple-bardak/2.png",
+        "src": "/products/matte-purple-bardak/foto-2.webp",
         "alt": "Matte Purple Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#896f5c"
       },
       {
-        "src": "/products/matte-purple-bardak/3-v2.png",
+        "src": "/products/matte-purple-bardak/foto-3.webp",
         "alt": "Matte Purple Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#896f5c"
       }
     ],
     "createdAt": "2026-10-08T12:00:00.000Z",
@@ -3560,19 +3906,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/poppy-bardak/1.png",
+        "src": "/products/poppy-bardak/foto-1.webp",
         "alt": "Poppy Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#6d4d36"
       },
       {
-        "src": "/products/poppy-bardak/2.png",
+        "src": "/products/poppy-bardak/foto-2.webp",
         "alt": "Poppy Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#6d4d36"
       },
       {
-        "src": "/products/poppy-bardak/3.png",
+        "src": "/products/poppy-bardak/foto-3.webp",
         "alt": "Poppy Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#6d4d36"
       }
     ],
     "createdAt": "2026-10-07T18:00:00.000Z",
@@ -3589,19 +3938,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/greenish-bardak/1.png",
+        "src": "/products/greenish-bardak/foto-1.webp",
         "alt": "Greenish Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#744a7c"
       },
       {
-        "src": "/products/greenish-bardak/2.png",
+        "src": "/products/greenish-bardak/foto-2.webp",
         "alt": "Greenish Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#744a7c"
       },
       {
-        "src": "/products/greenish-bardak/3.png",
+        "src": "/products/greenish-bardak/foto-3.webp",
         "alt": "Greenish Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#744a7c"
       }
     ],
     "createdAt": "2026-10-07T00:00:00.000Z",
@@ -3618,19 +3970,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/gemini-bardak-2/1.png",
+        "src": "/products/gemini-bardak-2/foto-1.webp",
         "alt": "Gemini Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7fa5ba"
       },
       {
-        "src": "/products/gemini-bardak-2/2.png",
+        "src": "/products/gemini-bardak-2/foto-2.webp",
         "alt": "Gemini Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7fa5ba"
       },
       {
-        "src": "/products/gemini-bardak-2/3.png",
+        "src": "/products/gemini-bardak-2/foto-3.webp",
         "alt": "Gemini Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#7fa5ba"
       }
     ],
     "createdAt": "2026-10-06T06:00:00.000Z",
@@ -3647,19 +4002,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/color-dots-bardak/1.png",
+        "src": "/products/color-dots-bardak/foto-1.webp",
         "alt": "Color Dots Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#da9493"
       },
       {
-        "src": "/products/color-dots-bardak/2.png",
+        "src": "/products/color-dots-bardak/foto-2.webp",
         "alt": "Color Dots Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#da9493"
       },
       {
-        "src": "/products/color-dots-bardak/3.png",
+        "src": "/products/color-dots-bardak/foto-3.webp",
         "alt": "Color Dots Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#da9493"
       }
     ],
     "createdAt": "2026-10-05T12:00:00.000Z",
@@ -3676,19 +4034,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/kizil-cizgi-bardak/1.png",
+        "src": "/products/kizil-cizgi-bardak/foto-1.webp",
         "alt": "Kızıl Çizgi Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       },
       {
-        "src": "/products/kizil-cizgi-bardak/2.png",
+        "src": "/products/kizil-cizgi-bardak/foto-2.webp",
         "alt": "Kızıl Çizgi Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       },
       {
-        "src": "/products/kizil-cizgi-bardak/3.png",
+        "src": "/products/kizil-cizgi-bardak/foto-3.webp",
         "alt": "Kızıl Çizgi Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#13374b"
       }
     ],
     "createdAt": "2026-10-04T18:00:00.000Z",
@@ -3705,19 +4066,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/blue-lines-bardak/1.png",
+        "src": "/products/blue-lines-bardak/foto-1.webp",
         "alt": "Blue Lines Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d48601"
       },
       {
-        "src": "/products/blue-lines-bardak/2.png",
+        "src": "/products/blue-lines-bardak/foto-2.webp",
         "alt": "Blue Lines Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d48601"
       },
       {
-        "src": "/products/blue-lines-bardak/3.png",
+        "src": "/products/blue-lines-bardak/foto-3.webp",
         "alt": "Blue Lines Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#d48601"
       }
     ],
     "createdAt": "2026-10-03T06:00:00.000Z",
@@ -3734,14 +4098,16 @@
     "description": "",
     "images": [
       {
-        "src": "/products/sakura-bardak/1-v2.png",
+        "src": "/products/sakura-bardak/foto-1.webp",
         "alt": "Sakura Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bfa1a0"
       },
       {
-        "src": "/products/sakura-bardak/2-v2.png",
+        "src": "/products/sakura-bardak/foto-2.webp",
         "alt": "Sakura Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bfa1a0"
       }
     ],
     "createdAt": "2026-10-02T12:00:00.000Z",
@@ -3758,24 +4124,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/rainbow-kupa/1.png",
+        "src": "/products/rainbow-kupa/foto-1.webp",
         "alt": "Rainbow Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#5a8bcc"
       },
       {
-        "src": "/products/rainbow-kupa/2-v2.png",
+        "src": "/products/rainbow-kupa/foto-2.webp",
         "alt": "Rainbow Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#5a8bcc"
       },
       {
-        "src": "/products/rainbow-kupa/3.png",
+        "src": "/products/rainbow-kupa/foto-3.webp",
         "alt": "Rainbow Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#5a8bcc"
       },
       {
-        "src": "/products/rainbow-kupa/4.png",
+        "src": "/products/rainbow-kupa/foto-4.webp",
         "alt": "Rainbow Kupa, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#5a8bcc"
       }
     ],
     "createdAt": "2026-10-01T18:00:00.000Z",
@@ -3792,19 +4162,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/lilac-stars-bardak/1.png",
+        "src": "/products/lilac-stars-bardak/foto-1.webp",
         "alt": "Lilac Stars Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#927b97"
       },
       {
-        "src": "/products/lilac-stars-bardak/2.png",
+        "src": "/products/lilac-stars-bardak/foto-2.webp",
         "alt": "Lilac Stars Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#927b97"
       },
       {
-        "src": "/products/lilac-stars-bardak/3.png",
+        "src": "/products/lilac-stars-bardak/foto-3.webp",
         "alt": "Lilac Stars Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#927b97"
       }
     ],
     "createdAt": "2026-10-01T00:00:00.000Z",
@@ -3821,14 +4194,16 @@
     "description": "",
     "images": [
       {
-        "src": "/products/slug-12/1.png",
+        "src": "/products/slug-12/foto-1.webp",
         "alt": "Slug, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bdd878"
       },
       {
-        "src": "/products/slug-12/2.png",
+        "src": "/products/slug-12/foto-2.webp",
         "alt": "Slug, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#bdd878"
       }
     ],
     "createdAt": "2026-09-30T06:00:00.000Z",
@@ -3845,14 +4220,16 @@
     "description": "",
     "images": [
       {
-        "src": "/products/gred-kulluk/1.png",
+        "src": "/products/gred-kulluk/foto-1.webp",
         "alt": "Gred Küllük, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#491c29"
       },
       {
-        "src": "/products/gred-kulluk/2.png",
+        "src": "/products/gred-kulluk/foto-2.webp",
         "alt": "Gred Küllük, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#491c29"
       }
     ],
     "createdAt": "2026-09-29T12:00:00.000Z",
@@ -3869,19 +4246,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/deep-sea-kase/1.png",
+        "src": "/products/deep-sea-kase/foto-1.webp",
         "alt": "Deep Sea Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#785432"
       },
       {
-        "src": "/products/deep-sea-kase/2.png",
+        "src": "/products/deep-sea-kase/foto-2.webp",
         "alt": "Deep Sea Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#785432"
       },
       {
-        "src": "/products/deep-sea-kase/3.png",
+        "src": "/products/deep-sea-kase/foto-3.webp",
         "alt": "Deep Sea Kase, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#785432"
       }
     ],
     "createdAt": "2026-09-28T18:00:00.000Z",
@@ -3898,19 +4278,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/pretty-blue-kase/1.png",
+        "src": "/products/pretty-blue-kase/foto-1.webp",
         "alt": "Pretty Blue Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#e2dc83"
       },
       {
-        "src": "/products/pretty-blue-kase/2.png",
+        "src": "/products/pretty-blue-kase/foto-2.webp",
         "alt": "Pretty Blue Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#e2dc83"
       },
       {
-        "src": "/products/pretty-blue-kase/3.png",
+        "src": "/products/pretty-blue-kase/foto-3.webp",
         "alt": "Pretty Blue Kase, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#e2dc83"
       }
     ],
     "createdAt": "2026-09-28T00:00:00.000Z",
@@ -3927,19 +4310,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/golge-kase/1.png",
+        "src": "/products/golge-kase/foto-1.webp",
         "alt": "Gölge Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b09c7c"
       },
       {
-        "src": "/products/golge-kase/2.png",
+        "src": "/products/golge-kase/foto-2.webp",
         "alt": "Gölge Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b09c7c"
       },
       {
-        "src": "/products/golge-kase/3.png",
+        "src": "/products/golge-kase/foto-3.webp",
         "alt": "Gölge Kase, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b09c7c"
       }
     ],
     "createdAt": "2026-09-26T12:00:00.000Z",
@@ -3956,24 +4342,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/flowers-bardak/1.png",
+        "src": "/products/flowers-bardak/foto-1.webp",
         "alt": "Flowers Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#999706"
       },
       {
-        "src": "/products/flowers-bardak/2.png",
+        "src": "/products/flowers-bardak/foto-2.webp",
         "alt": "Flowers Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#999706"
       },
       {
-        "src": "/products/flowers-bardak/3-v2.png",
+        "src": "/products/flowers-bardak/foto-3.webp",
         "alt": "Flowers Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#999706"
       },
       {
-        "src": "/products/flowers-bardak/4.png",
+        "src": "/products/flowers-bardak/foto-4.webp",
         "alt": "Flowers Bardak, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#999706"
       }
     ],
     "createdAt": "2026-09-25T00:00:00.000Z",
@@ -3990,19 +4380,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/olive-kulluk/1.png",
+        "src": "/products/olive-kulluk/foto-1.webp",
         "alt": "Olive Küllük, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#aa6958"
       },
       {
-        "src": "/products/olive-kulluk/2.png",
+        "src": "/products/olive-kulluk/foto-2.webp",
         "alt": "Olive Küllük, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#aa6958"
       },
       {
-        "src": "/products/olive-kulluk/3.png",
+        "src": "/products/olive-kulluk/foto-3.webp",
         "alt": "Olive Küllük, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#aa6958"
       }
     ],
     "createdAt": "2026-09-24T06:00:00.000Z",
@@ -4019,24 +4412,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/icecream-kase/1.png",
+        "src": "/products/icecream-kase/foto-1.webp",
         "alt": "IceCream Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#6b603d"
       },
       {
-        "src": "/products/icecream-kase/2.png",
+        "src": "/products/icecream-kase/foto-2.webp",
         "alt": "IceCream Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#6b603d"
       },
       {
-        "src": "/products/icecream-kase/3.png",
+        "src": "/products/icecream-kase/foto-3.webp",
         "alt": "IceCream Kase, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#6b603d"
       },
       {
-        "src": "/products/icecream-kase/4.png",
+        "src": "/products/icecream-kase/foto-4.webp",
         "alt": "IceCream Kase, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#6b603d"
       }
     ],
     "createdAt": "2026-09-23T12:00:00.000Z",
@@ -4053,24 +4450,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/red-greenish-kase/1.png",
+        "src": "/products/red-greenish-kase/foto-1.webp",
         "alt": "Red Greenish Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c1a193"
       },
       {
-        "src": "/products/red-greenish-kase/2.png",
+        "src": "/products/red-greenish-kase/foto-2.webp",
         "alt": "Red Greenish Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c1a193"
       },
       {
-        "src": "/products/red-greenish-kase/3.png",
+        "src": "/products/red-greenish-kase/foto-3.webp",
         "alt": "Red Greenish Kase, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c1a193"
       },
       {
-        "src": "/products/red-greenish-kase/4.png",
+        "src": "/products/red-greenish-kase/foto-4.webp",
         "alt": "Red Greenish Kase, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#c1a193"
       }
     ],
     "createdAt": "2026-09-22T18:00:00.000Z",
@@ -4087,24 +4488,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/bluered-kase/1.png",
+        "src": "/products/bluered-kase/foto-1.webp",
         "alt": "BlueRed Kase, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#94b5c8"
       },
       {
-        "src": "/products/bluered-kase/2.png",
+        "src": "/products/bluered-kase/foto-2.webp",
         "alt": "BlueRed Kase, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#94b5c8"
       },
       {
-        "src": "/products/bluered-kase/3.png",
+        "src": "/products/bluered-kase/foto-3.webp",
         "alt": "BlueRed Kase, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#94b5c8"
       },
       {
-        "src": "/products/bluered-kase/4.png",
+        "src": "/products/bluered-kase/foto-4.webp",
         "alt": "BlueRed Kase, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#94b5c8"
       }
     ],
     "createdAt": "2026-09-22T00:00:00.000Z",
@@ -4121,19 +4526,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/soft-pink-bardak/1.png",
+        "src": "/products/soft-pink-bardak/foto-1.webp",
         "alt": "Soft Pink Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#232414"
       },
       {
-        "src": "/products/soft-pink-bardak/2.png",
+        "src": "/products/soft-pink-bardak/foto-2.webp",
         "alt": "Soft Pink Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#232414"
       },
       {
-        "src": "/products/soft-pink-bardak/3.png",
+        "src": "/products/soft-pink-bardak/foto-3.webp",
         "alt": "Soft Pink Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#232414"
       }
     ],
     "createdAt": "2026-09-19T00:00:00.000Z",
@@ -4150,24 +4558,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/love-teeth-bardak/1.png",
+        "src": "/products/love-teeth-bardak/foto-1.webp",
         "alt": "Love Teeth Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4f2b33"
       },
       {
-        "src": "/products/love-teeth-bardak/2.png",
+        "src": "/products/love-teeth-bardak/foto-2.webp",
         "alt": "Love Teeth Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4f2b33"
       },
       {
-        "src": "/products/love-teeth-bardak/3.png",
+        "src": "/products/love-teeth-bardak/foto-3.webp",
         "alt": "Love Teeth Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4f2b33"
       },
       {
-        "src": "/products/love-teeth-bardak/4.png",
+        "src": "/products/love-teeth-bardak/foto-4.webp",
         "alt": "Love Teeth Bardak, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4f2b33"
       }
     ],
     "createdAt": "2026-09-18T06:00:00.000Z",
@@ -4184,19 +4596,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/koral-bardak/1.png",
+        "src": "/products/koral-bardak/foto-1.webp",
         "alt": "Koral Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#232414"
       },
       {
-        "src": "/products/koral-bardak/2.png",
+        "src": "/products/koral-bardak/foto-2.webp",
         "alt": "Koral Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#232414"
       },
       {
-        "src": "/products/koral-bardak/3.png",
+        "src": "/products/koral-bardak/foto-3.webp",
         "alt": "Koral Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#232414"
       }
     ],
     "createdAt": "2026-09-17T12:00:00.000Z",
@@ -4213,29 +4628,34 @@
     "description": "",
     "images": [
       {
-        "src": "/products/under-water-bardak/1.png",
+        "src": "/products/under-water-bardak/foto-1.webp",
         "alt": "Under Water Bardak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#553b44"
       },
       {
-        "src": "/products/under-water-bardak/2.png",
+        "src": "/products/under-water-bardak/foto-2.webp",
         "alt": "Under Water Bardak, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#553b44"
       },
       {
-        "src": "/products/under-water-bardak/3.png",
+        "src": "/products/under-water-bardak/foto-3.webp",
         "alt": "Under Water Bardak, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#553b44"
       },
       {
-        "src": "/products/under-water-bardak/4.png",
+        "src": "/products/under-water-bardak/foto-4.webp",
         "alt": "Under Water Bardak, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#553b44"
       },
       {
-        "src": "/products/under-water-bardak/5.png",
+        "src": "/products/under-water-bardak/foto-5.webp",
         "alt": "Under Water Bardak, 5. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#553b44"
       }
     ],
     "createdAt": "2026-09-16T18:00:00.000Z",
@@ -4252,9 +4672,10 @@
     "description": "",
     "images": [
       {
-        "src": "/products/shine-takilik/1.png",
+        "src": "/products/shine-takilik/foto-1.webp",
         "alt": "Shine Takılık, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#4e333f"
       }
     ],
     "createdAt": "2026-09-16T00:00:00.000Z",
@@ -4271,9 +4692,10 @@
     "description": "",
     "images": [
       {
-        "src": "/products/pink-tabak/1.png",
+        "src": "/products/pink-tabak/foto-1.webp",
         "alt": "Pink Tabak, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#232414"
       }
     ],
     "createdAt": "2026-09-14T12:00:00.000Z",
@@ -4290,19 +4712,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/galaxy-vazo/1.png",
+        "src": "/products/galaxy-vazo/foto-1.webp",
         "alt": "Galaxy Vazo, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b26200"
       },
       {
-        "src": "/products/galaxy-vazo/2.png",
+        "src": "/products/galaxy-vazo/foto-2.webp",
         "alt": "Galaxy Vazo, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b26200"
       },
       {
-        "src": "/products/galaxy-vazo/3.png",
+        "src": "/products/galaxy-vazo/foto-3.webp",
         "alt": "Galaxy Vazo, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#b26202"
       }
     ],
     "createdAt": "2026-09-13T18:00:00.000Z",
@@ -4319,24 +4744,28 @@
     "description": "",
     "images": [
       {
-        "src": "/products/cutie-pie-vazo/1.png",
+        "src": "/products/cutie-pie-vazo/foto-1.webp",
         "alt": "Cutie Pie Vazo, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#792737"
       },
       {
-        "src": "/products/cutie-pie-vazo/2.png",
+        "src": "/products/cutie-pie-vazo/foto-2.webp",
         "alt": "Cutie Pie Vazo, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#792737"
       },
       {
-        "src": "/products/cutie-pie-vazo/3.png",
+        "src": "/products/cutie-pie-vazo/foto-3.webp",
         "alt": "Cutie Pie Vazo, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#792737"
       },
       {
-        "src": "/products/cutie-pie-vazo/4.png",
+        "src": "/products/cutie-pie-vazo/foto-4.webp",
         "alt": "Cutie Pie Vazo, 4. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#792737"
       }
     ],
     "createdAt": "2026-09-13T00:00:00.000Z",
@@ -4353,19 +4782,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/poro-kupa/1.png",
+        "src": "/products/poro-kupa/foto-1.webp",
         "alt": "Poro Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#29404c"
       },
       {
-        "src": "/products/poro-kupa/2.png",
+        "src": "/products/poro-kupa/foto-2.webp",
         "alt": "Poro Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#29404c"
       },
       {
-        "src": "/products/poro-kupa/3.png",
+        "src": "/products/poro-kupa/foto-3.webp",
         "alt": "Poro Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#29404c"
       }
     ],
     "createdAt": "2026-09-12T06:00:00.000Z",
@@ -4382,19 +4814,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/no-face-kupa/1.png",
+        "src": "/products/no-face-kupa/foto-1.webp",
         "alt": "No Face Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#cc9a8d"
       },
       {
-        "src": "/products/no-face-kupa/2.png",
+        "src": "/products/no-face-kupa/foto-2.webp",
         "alt": "No Face Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#cc9a8d"
       },
       {
-        "src": "/products/no-face-kupa/3.png",
+        "src": "/products/no-face-kupa/foto-3.webp",
         "alt": "No Face Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#cc9a8d"
       }
     ],
     "createdAt": "2026-09-11T12:00:00.000Z",
@@ -4411,19 +4846,22 @@
     "description": "",
     "images": [
       {
-        "src": "/products/gidik-kiz-kupa/1.png",
+        "src": "/products/gidik-kiz-kupa/foto-1.webp",
         "alt": "Gidik Kız Kupa, el yapımı seramik",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3ca5cd"
       },
       {
-        "src": "/products/gidik-kiz-kupa/2.png",
+        "src": "/products/gidik-kiz-kupa/foto-2.webp",
         "alt": "Gidik Kız Kupa, 2. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3ca5cd"
       },
       {
-        "src": "/products/gidik-kiz-kupa/3.png",
+        "src": "/products/gidik-kiz-kupa/foto-3.webp",
         "alt": "Gidik Kız Kupa, 3. görsel",
-        "transparent": true
+        "transparent": false,
+        "bg": "#3ca5cd"
       }
     ],
     "createdAt": "2026-09-10T18:00:00.000Z",

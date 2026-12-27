@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ViewTransition } from "react";
 import { Button } from "@/components/ui/Button";
-import { productSlot } from "@/lib/theme/slots";
+import { ground } from "@/lib/theme/ground";
 import { useShopInfo } from "@/components/layout/ShopInfo";
 import { cartTotal, formatTL } from "@/lib/cart/calc";
 import { useCart } from "@/lib/store/cart";
@@ -37,7 +37,7 @@ export function CartView() {
             <ViewTransition name={`product-${p.id}`} share="morph" default="none">
               <Link
                 href={`/shop/${p.slug}`}
-                style={{ background: `var(--c-${productSlot(p.id)})` }}
+                style={{ background: ground(p) }}
                 className="relative size-20 shrink-0 land:size-14 tall:size-36 rounded-(--r)"
               >
                 <Image

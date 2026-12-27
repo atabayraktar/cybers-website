@@ -1,9 +1,9 @@
 "use client";
-import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import type { Product } from "@/lib/api/types";
+import type { Product, ProductImage } from "@/lib/api/types";
 import { lockScroll } from "@/lib/scroll";
-import { productSlot } from "@/lib/theme/slots";
+import { ground } from "@/lib/theme/ground";
+import { ProductPhoto } from "./ProductPhoto";
 
 const ZOOM = 2.5;
 const MAX = 4;
@@ -15,8 +15,8 @@ const TURN = 60;
  * Unzoomed, a mouse drag swipes the row (touch scrolls it natively); zoomed, a drag past the edge turns.
  */
 function Slide({
-  src,
-  alt,
+  image,
+  bg,
   active,
   zoomed,
   onZoom,
@@ -24,8 +24,8 @@ function Slide({
   onDrop,
   onTurn,
 }: {
-  src: string;
-  alt: string;
+  image: ProductImage;
+  bg: string;
   active: boolean;
   zoomed: boolean;
   onZoom: (on: boolean) => void;
@@ -155,18 +155,14 @@ function Slide({
       onPointerMove={move}
       onPointerUp={up}
       onPointerCancel={up}
-      style={{ touchAction: zoomed ? "none" : "pan-x" }}
+      style={{ background: bg, touchAction: zoomed ? "none" : "pan-x" }}
       className={`relative h-full w-full shrink-0 snap-center snap-always overflow-hidden select-none ${zoomed ? "cursor-zoom-out" : "cursor-zoom-in"}`}
     >
       <div ref={img} className="absolute inset-0">
-        <Image
-          src={src}
-          alt={alt}
-          fill
-          draggable={false}
-          sizes="200vw"
-          className="object-contain px-4 py-16 sm:px-20"
-        />
+        {/* a square as big as the screen allows; the backdrop fills the rest */}
+        <div className="absolute top-1/2 left-1/2 aspect-square w-[min(100%,100dvh-6rem)] -translate-1/2">
+          <ProductPhoto image={image} draggable={false} sizes="200vw" cutout="object-contain p-4" />
+        </div>
       </div>
     </div>
   );
@@ -257,7 +253,7 @@ export function Lightbox({
         if (e.key === "ArrowLeft") go(at - 1);
         if (e.key === "ArrowRight") go(at + 1);
       }}
-      style={{ background: `var(--c-${productSlot(product.id)})` }}
+      style={{ background: ground(product, at) }}
       className="modal m-0 h-dvh max-h-none w-dvw max-w-none overflow-hidden border-0 p-0"
     >
       <div
@@ -277,8 +273,8 @@ export function Lightbox({
           product.images.map((img, i) => (
             <Slide
               key={i}
-              src={img.src}
-              alt={img.alt}
+              image={img}
+              bg={ground(product, i)}
               active={open && i === at}
               zoomed={zoomed && i === at}
               onZoom={setZoomed}

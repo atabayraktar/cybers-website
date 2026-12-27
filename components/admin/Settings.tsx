@@ -39,62 +39,95 @@ export function Settings() {
   const patch = useAdmin((s) => s.patchSite);
   return (
     <div className="grid items-start gap-6 2xl:grid-cols-2">
-      <Box title="kargo ücretleri" hint="sepet ve ödeme bunu kullanır" color={pastel(1)}>
-        <div className="grid gap-4 sm:grid-cols-3">
-          {FEES.map(([k, label]) => (
-            <Field
-              key={k}
-              label={label}
-              inputMode="numeric"
-              value={site.shipping[k]}
-              onChange={(e) =>
-                patch({
-                  shipping: {
-                    ...site.shipping,
-                    [k]: Math.max(0, Math.floor(Number(e.target.value) || 0)),
-                  },
-                })
-              }
-            />
-          ))}
-        </div>
-      </Box>
-      <Box
-        title="çoklu ürün indirimi"
-        hint="değiştirirsen ana sayfadaki kayan yazıyı da güncelle"
-        color={pastel(2)}
-      >
-        <div className="grid gap-4 sm:grid-cols-2">
-          {DISCOUNT.map(([k, label]) => (
-            <Field
-              key={k}
-              label={label}
-              inputMode="numeric"
-              value={site.discount[k]}
-              onChange={(e) =>
-                patch({
-                  discount: {
-                    ...site.discount,
-                    [k]: Math.max(0, Math.floor(Number(e.target.value) || 0)),
-                  },
-                })
-              }
-            />
-          ))}
-        </div>
-      </Box>
-      <Box title="teslimat" hint="yasal metinlerde geçer" color={pastel(3)}>
-        <div className="grid gap-4 sm:grid-cols-2">
-          {DELIVERY.map(([k, label]) => (
-            <Field
-              key={k}
-              label={label}
-              value={site.delivery[k]}
-              onChange={(e) => patch({ delivery: { ...site.delivery, [k]: e.target.value } })}
-            />
-          ))}
-        </div>
-      </Box>
+      {/* two columns, each packed: a tall box leaves no hole next to it */}
+      <div className="flex flex-col gap-6">
+        <Box title="kargo ücretleri" hint="sepet ve ödeme bunu kullanır" color={pastel(1)}>
+          <div className="grid gap-4 sm:grid-cols-3">
+            {FEES.map(([k, label]) => (
+              <Field
+                key={k}
+                label={label}
+                inputMode="numeric"
+                value={site.shipping[k]}
+                onChange={(e) =>
+                  patch({
+                    shipping: {
+                      ...site.shipping,
+                      [k]: Math.max(0, Math.floor(Number(e.target.value) || 0)),
+                    },
+                  })
+                }
+              />
+            ))}
+          </div>
+        </Box>
+        <Box
+          title="çoklu ürün indirimi"
+          hint="değiştirirsen ana sayfadaki kayan yazıyı da güncelle"
+          color={pastel(2)}
+        >
+          <div className="grid gap-4 sm:grid-cols-2">
+            {DISCOUNT.map(([k, label]) => (
+              <Field
+                key={k}
+                label={label}
+                inputMode="numeric"
+                value={site.discount[k]}
+                onChange={(e) =>
+                  patch({
+                    discount: {
+                      ...site.discount,
+                      [k]: Math.max(0, Math.floor(Number(e.target.value) || 0)),
+                    },
+                  })
+                }
+              />
+            ))}
+          </div>
+        </Box>
+        <Box title="teslimat" hint="yasal metinlerde geçer" color={pastel(3)}>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {DELIVERY.map(([k, label]) => (
+              <Field
+                key={k}
+                label={label}
+                value={site.delivery[k]}
+                onChange={(e) => patch({ delivery: { ...site.delivery, [k]: e.target.value } })}
+              />
+            ))}
+          </div>
+        </Box>
+        <Box title="iletişim bağlantıları" color={pastel(4)}>
+          {site.socials.map((s, i) => {
+            const set = (v: { handle?: string; href?: string }) =>
+              patch({ socials: site.socials.map((x, k) => (k === i ? { ...x, ...v } : x)) });
+            return (
+              <div key={s.label} className="grid items-start gap-3 sm:grid-cols-2">
+                {s.label === "Mail" ? (
+                  <Area
+                    label="Mail (alt satıra geçebilirsin)"
+                    rows={2}
+                    value={s.handle}
+                    onChange={(e) => set({ handle: e.target.value })}
+                  />
+                ) : (
+                  <Field
+                    label={s.label}
+                    value={s.handle}
+                    onChange={(e) => set({ handle: e.target.value })}
+                  />
+                )}
+                <Field
+                  label="bağlantı"
+                  aria-label={`${s.label} bağlantısı`}
+                  value={s.href}
+                  onChange={(e) => set({ href: e.target.value })}
+                />
+              </div>
+            );
+          })}
+        </Box>
+      </div>
       <Box title="satıcı bilgileri" hint="sadece yasal sayfalarda görünür" color={pastel(5)}>
         <div className="grid gap-4 sm:grid-cols-2">
           {SELLER.map(([k, label]) => (
@@ -106,36 +139,6 @@ export function Settings() {
             />
           ))}
         </div>
-      </Box>
-      <Box title="iletişim bağlantıları" color={pastel(4)}>
-        {site.socials.map((s, i) => {
-          const set = (v: { handle?: string; href?: string }) =>
-            patch({ socials: site.socials.map((x, k) => (k === i ? { ...x, ...v } : x)) });
-          return (
-            <div key={s.label} className="grid items-start gap-3 sm:grid-cols-2">
-              {s.label === "Mail" ? (
-                <Area
-                  label="Mail (alt satıra geçebilirsin)"
-                  rows={2}
-                  value={s.handle}
-                  onChange={(e) => set({ handle: e.target.value })}
-                />
-              ) : (
-                <Field
-                  label={s.label}
-                  value={s.handle}
-                  onChange={(e) => set({ handle: e.target.value })}
-                />
-              )}
-              <Field
-                label="bağlantı"
-                aria-label={`${s.label} bağlantısı`}
-                value={s.href}
-                onChange={(e) => set({ href: e.target.value })}
-              />
-            </div>
-          );
-        })}
       </Box>
     </div>
   );

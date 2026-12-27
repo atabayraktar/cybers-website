@@ -1,12 +1,13 @@
-import Image from "next/image";
 import { ViewTransition } from "react";
 import { ProductLink } from "@/components/product/ProductLink";
+import { ProductPhoto } from "@/components/product/ProductPhoto";
 import { Scatter } from "@/components/stickers/Scatter";
 import { Button } from "@/components/ui/Button";
 import { Tilt } from "@/components/ui/Tilt";
 import type { Product } from "@/lib/api/types";
 import { CardMeta } from "@/components/shop/CardMeta";
-import { hoverSlot, productSlot, SLOT } from "@/lib/theme/slots";
+import { cardColors } from "@/lib/theme/ground";
+import { SLOT } from "@/lib/theme/slots";
 
 export function Showcase({ products }: { products: Product[] }) {
   return (
@@ -26,21 +27,14 @@ export function Showcase({ products }: { products: Product[] }) {
       <h2 className="sr-only">vitrin</h2>
       <ul className="relative z-10 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:gap-5">
         {products.map((p) => {
-          const slot = productSlot(p.id);
-          const hover = hoverSlot(slot, [SLOT.showcase]);
-          const style = {
-            "--rest": `var(--c-${slot})`,
-            "--hover": `var(--c-${hover})`,
-            "--hover-on": `var(--c-${hover}-on)`,
-            "--on": `var(--c-${slot}-on)`,
-          } as React.CSSProperties;
+          const cover = p.images[0];
           return (
             <li key={p.id}>
               <Tilt>
                 <ProductLink
                   href={`/shop/${p.slug}`}
                   imageSrc={p.images[0].src}
-                  style={style}
+                  style={cardColors(p, undefined, [SLOT.showcase])}
                   className="block rounded-(--r) bg-(--rest) text-(--on) transition-[background-color,color,scale] duration-200 hover:bg-(--hover) hover:text-(--hover-on) active:scale-[0.97]"
                 >
                   <ViewTransition name={`product-${p.id}`} share="morph" default="none">
@@ -50,16 +44,12 @@ export function Showcase({ products }: { products: Product[] }) {
                     >
                       <div
                         data-tilt-target
-                        className={`absolute will-change-transform ${p.images[0].transparent ? "inset-0" : "inset-[7%] overflow-hidden rounded-(--r) shadow-[0_6px_0_rgb(0_0_0/0.12)]"}`}
+                        className={`absolute will-change-transform ${cover.transparent || cover.bg ? "inset-0" : "inset-[7%] overflow-hidden rounded-(--r) shadow-[0_6px_0_rgb(0_0_0/0.12)]"}`}
                       >
-                        <Image
-                          src={p.images[0].src}
-                          alt={p.images[0].alt}
-                          fill
+                        <ProductPhoto
+                          image={cover}
                           sizes="(min-width:1024px) 22vw, 46vw"
-                          className={
-                            p.images[0].transparent ? "object-contain p-[12%]" : "object-cover"
-                          }
+                          cutout="object-contain p-[12%]"
                         />
                       </div>
                     </div>

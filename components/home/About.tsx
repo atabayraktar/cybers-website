@@ -24,7 +24,7 @@ type Piece = {
 const PIECES: Piece[] = [
   {
     id: "ata",
-    m: [51, 17, 47],
+    m: [51, 18.4, 47],
     ms: 0.06,
     t: [8, 13, 34],
     d: [13, 20, 28],
@@ -34,7 +34,7 @@ const PIECES: Piece[] = [
   },
   {
     id: "ekin",
-    m: [2, 17, 47],
+    m: [2, 18.4, 47],
     ms: 0.06,
     t: [54, 30, 34],
     d: [56, 36, 28],
@@ -45,7 +45,7 @@ const PIECES: Piece[] = [
   // the three cats cover the same area; Edi lies down, so the box is wider
   {
     id: "minike",
-    m: [71, 41.2, 23],
+    m: [71, 44.5, 23],
     ms: 0.05,
     t: [4, 40, 16],
     d: [9, 55, 13],
@@ -56,7 +56,7 @@ const PIECES: Piece[] = [
   // side by side on one line, same speed so they stay a pair
   {
     id: "edi",
-    m: [4, 43.6, 32],
+    m: [4, 47.1, 32],
     ms: 0.05,
     t: [57, 65.4, 20],
     d: [64, 76.6, 18],
@@ -66,7 +66,7 @@ const PIECES: Piece[] = [
   },
   {
     id: "budu",
-    m: [43, 41, 23],
+    m: [43, 44.3, 23],
     ms: 0.05,
     t: [78, 61, 16],
     d: [83, 72.5, 13],
@@ -77,7 +77,7 @@ const PIECES: Piece[] = [
   // about the atelier: under everyone, with room below for a longer text
   {
     id: "about",
-    m: [8, 54, 84],
+    m: [8, 58.3, 84],
     ms: 0.02,
     t: [4, 58, 52],
     d: [4, 70, 30],
@@ -162,7 +162,7 @@ export function About({
       id="hakkimizda"
       data-section="hakkimizda"
       data-surface-on="#fff"
-      className="relative h-[max(120svh,300vw,76rem)] overflow-x-clip bg-brand text-white sm:h-[max(125svh,160vw,80rem)] lg:h-[max(200svh,115vw,82rem)]"
+      className="relative h-[calc(max(120svh,300vw,76rem)-5.5rem)] overflow-x-clip bg-brand text-white sm:h-[max(125svh,160vw,80rem)] lg:h-[max(200svh,115vw,82rem)]"
     >
       <Parallax>
         <div className="pointer-events-none sticky top-0 z-0 flex h-svh flex-col lg:h-dvh items-center justify-center gap-4">

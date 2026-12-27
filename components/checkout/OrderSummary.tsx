@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import { ViewTransition } from "react";
-import { productSlot } from "@/lib/theme/slots";
+import { ground } from "@/lib/theme/ground";
 import { useShopInfo } from "@/components/layout/ShopInfo";
 import { cartTotal, formatTL } from "@/lib/cart/calc";
 import type { Product } from "@/lib/api/types";
@@ -28,7 +28,7 @@ export function OrderSummary({ products }: { products: Product[] }) {
                 alt={p.images[0]?.alt ?? p.name}
                 width={56}
                 height={70}
-                style={{ background: `var(--c-${productSlot(p.id)})` }}
+                style={{ background: ground(p) }}
                 className={`aspect-4/5 w-14 rounded-(--r) ${p.images[0]?.transparent === false ? "object-cover" : "object-contain"}`}
               />
             </ViewTransition>
