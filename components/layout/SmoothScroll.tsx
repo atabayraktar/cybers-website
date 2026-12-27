@@ -9,7 +9,8 @@ export function SmoothScroll() {
   const reduced = useReducedMotion();
   const pathname = usePathname();
   useEffect(() => {
-    if (reduced) return;
+    // Phones and tablets scroll smoothly by themselves; Lenis' touch listeners would only make each swipe wait.
+    if (reduced || matchMedia("(hover: none) and (pointer: coarse)").matches) return;
     const lenis = new Lenis({ autoRaf: true });
     setLenis(lenis);
     /* An in-site link click starts a navigation: drop the wheel momentum first (see stopSmoothScroll). */

@@ -36,7 +36,7 @@ export default function MouseTrail({ images }: { images: Img[] }) {
     a.current.querySelectorAll("img").forEach((i) => i.decode().catch(() => {}));
     const slots = (i: number) => layers.map((l) => l.children[i] as HTMLElement);
     const live: number[] = [];
-    let rect = hero.getBoundingClientRect();
+    let rect: DOMRect | null = null; // measured at the next move, not on every scroll step
     let D = 0,
       P = 0,
       lx = NaN,
@@ -45,9 +45,13 @@ export default function MouseTrail({ images }: { images: Img[] }) {
       drain = 0;
     let side = 0; // tile side in px, measured on first show and on resize
     const measure = () => {
-      rect = hero.getBoundingClientRect();
+      rect = null;
       side = 0;
     };
+    // the masked, inverted copy is only a layer while photos are out
+    const negative = b.current;
+    const showNegative = () => void (negative.style.display = live.length ? "" : "none");
+    showNegative();
     const hide = (i: number) => {
       trailRects.delete(i);
       slots(i).forEach((el) => (el.style.display = "none"));
@@ -57,6 +61,7 @@ export default function MouseTrail({ images }: { images: Img[] }) {
     const dropOldest = () => {
       const t = live.shift();
       if (t !== undefined) hide(t);
+      showNegative();
       drain = live.length ? window.setTimeout(dropOldest, GAP) : 0;
     };
     const move = (e: PointerEvent) => {
@@ -79,6 +84,8 @@ export default function MouseTrail({ images }: { images: Img[] }) {
       if (at >= 0) live.splice(at, 1);
       live.push(t);
       if (live.length > MAX) hide(live.shift()!);
+      showNegative();
+      rect ??= hero.getBoundingClientRect();
       const x = e.clientX - rect.left,
         y = e.clientY - rect.top;
       for (const el of slots(t)) {

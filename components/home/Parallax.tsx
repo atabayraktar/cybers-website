@@ -14,12 +14,13 @@ export function Parallax({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (reduced || !ref.current) return;
     gsap.registerPlugin(ScrollTrigger);
-    const ctx = gsap.context(() => {
+    const mm = gsap.matchMedia(ref);
+    const build = (phone: boolean) => {
       ref
         .current!.querySelectorAll<HTMLElement>("[data-speed]")
         .forEach((el) => void (el.style.willChange = "transform"));
       ref.current!.querySelectorAll<HTMLElement>("[data-speed]").forEach((el) => {
-        const speed = Number(el.dataset.speed);
+        const speed = Number((phone && el.dataset.speedPhone) || el.dataset.speed);
         const spin = Number(el.dataset.spin ?? 0);
         gsap.fromTo(
           el,
@@ -37,8 +38,10 @@ export function Parallax({ children }: { children: ReactNode }) {
           },
         );
       });
-    }, ref);
-    return () => ctx.revert();
+    };
+    mm.add("(width < 40rem)", () => build(true));
+    mm.add("(width >= 40rem)", () => build(false));
+    return () => mm.revert();
   }, [reduced]);
   return (
     <div ref={ref} className="contents">

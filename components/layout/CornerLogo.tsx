@@ -16,6 +16,8 @@ export function CornerLogo() {
   useEffect(() => {
     const el = ref.current!;
     let raf = 0;
+    let shown = "";
+    el.style.color = "";
     const update = () => {
       raf = 0;
       const r = el.getBoundingClientRect();
@@ -25,7 +27,7 @@ export function CornerLogo() {
         const b = s.getBoundingClientRect();
         if (b.top <= y && b.bottom > y) on = s.dataset.surfaceOn ?? "";
       }
-      el.style.color = on;
+      if (on !== shown) el.style.color = shown = on;
     };
     const queue = () => {
       raf ||= requestAnimationFrame(update);

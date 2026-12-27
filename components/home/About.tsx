@@ -9,29 +9,103 @@ import { Postcard } from "./Postcard";
 
 /** [left %, top %, width %] of the collage stage: phone, tablet / sideways phone, lg+. Stage heights differ per breakpoint. */
 type Box = readonly [number, number, number];
-type Piece = { id: string; m: Box; t: Box; d: Box; speed: number; spin: number; z: number };
+type Piece = {
+  id: string;
+  m: Box;
+  /** drift on phones: one value per row, so rows stay rows */ ms: number;
+  t: Box;
+  d: Box;
+  speed: number;
+  spin: number;
+  z: number;
+};
 
+/* Phones, top to bottom: the postcards, Ekin and Ata, the cats, the note. */
 const PIECES: Piece[] = [
-  { id: "ata", m: [1, 12, 47], t: [8, 13, 34], d: [13, 20, 28], speed: -0.1, spin: 1, z: 20 },
-  { id: "ekin", m: [51, 27, 47], t: [54, 30, 34], d: [56, 36, 28], speed: 0.15, spin: -1.5, z: 20 },
+  {
+    id: "ata",
+    m: [51, 17, 47],
+    ms: 0.06,
+    t: [8, 13, 34],
+    d: [13, 20, 28],
+    speed: -0.1,
+    spin: 1,
+    z: 20,
+  },
+  {
+    id: "ekin",
+    m: [2, 17, 47],
+    ms: 0.06,
+    t: [54, 30, 34],
+    d: [56, 36, 28],
+    speed: 0.15,
+    spin: -1.5,
+    z: 20,
+  },
   // the three cats cover the same area; Edi lies down, so the box is wider
-  { id: "minike", m: [5, 41, 23], t: [4, 40, 16], d: [9, 55, 13], speed: 0.1, spin: 2, z: 30 },
+  {
+    id: "minike",
+    m: [71, 41.2, 23],
+    ms: 0.05,
+    t: [4, 40, 16],
+    d: [9, 55, 13],
+    speed: 0.1,
+    spin: 2,
+    z: 30,
+  },
   // side by side on one line, same speed so they stay a pair
   {
     id: "edi",
-    m: [14, 55.2, 32],
+    m: [4, 43.6, 32],
+    ms: 0.05,
     t: [57, 65.4, 20],
     d: [64, 76.6, 18],
     speed: 0.1,
     spin: 3,
     z: 30,
   },
-  { id: "budu", m: [52, 53, 23], t: [78, 61, 16], d: [83, 72.5, 13], speed: 0.1, spin: -3, z: 30 },
+  {
+    id: "budu",
+    m: [43, 41, 23],
+    ms: 0.05,
+    t: [78, 61, 16],
+    d: [83, 72.5, 13],
+    speed: 0.1,
+    spin: -3,
+    z: 30,
+  },
   // about the atelier: under everyone, with room below for a longer text
-  { id: "about", m: [8, 66, 84], t: [4, 58, 52], d: [4, 70, 30], speed: 0.06, spin: -2, z: 40 },
+  {
+    id: "about",
+    m: [8, 54, 84],
+    ms: 0.02,
+    t: [4, 58, 52],
+    d: [4, 70, 30],
+    speed: 0.06,
+    spin: -2,
+    z: 40,
+  },
   // atelier postcards: side by side at the top
-  { id: "card0", m: [54, 1.5, 40], t: [70, 5, 26], d: [67, 7, 21], speed: 0.1, spin: 2, z: 25 },
-  { id: "card1", m: [6, 1.5, 40], t: [43, 4, 25], d: [44, 6, 21], speed: 0.1, spin: -2, z: 25 },
+  {
+    id: "card0",
+    m: [53, 3, 42],
+    ms: 0.08,
+    t: [70, 5, 26],
+    d: [67, 7, 21],
+    speed: 0.1,
+    spin: 2,
+    z: 25,
+  },
+  {
+    id: "card1",
+    m: [5, 3, 42],
+    ms: 0.08,
+    t: [43, 4, 25],
+    d: [44, 6, 21],
+    speed: 0.1,
+    spin: -2,
+    z: 25,
+  },
 ];
 
 /** Rotation of the two atelier postcards. */
@@ -53,6 +127,7 @@ function Slot({ p, children }: { p: Piece; children: React.ReactNode }) {
   return (
     <div
       data-speed={p.speed}
+      data-speed-phone={p.ms}
       data-spin={p.spin}
       style={style}
       className="absolute left-(--ml) top-(--mt) w-(--mw) sm:left-(--tl) sm:top-(--tt) sm:w-(--tw) lg:left-(--dl) lg:top-(--dt) lg:w-(--dw)"
@@ -87,10 +162,10 @@ export function About({
       id="hakkimizda"
       data-section="hakkimizda"
       data-surface-on="#fff"
-      className="relative h-[max(160svh,365vw,90rem)] overflow-x-clip bg-brand text-white sm:h-[max(125svh,160vw,80rem)] lg:h-[max(200svh,115vw,82rem)]"
+      className="relative h-[max(120svh,300vw,76rem)] overflow-x-clip bg-brand text-white sm:h-[max(125svh,160vw,80rem)] lg:h-[max(200svh,115vw,82rem)]"
     >
       <Parallax>
-        <div className="pointer-events-none sticky top-0 z-0 flex h-dvh flex-col items-center justify-center gap-4">
+        <div className="pointer-events-none sticky top-0 z-0 flex h-svh flex-col lg:h-dvh items-center justify-center gap-4">
           <h2 className="sr-only">hakkımızda</h2>
           <Logo aria-hidden className="h-auto w-[88vw] text-white" />
         </div>
@@ -136,7 +211,7 @@ export function About({
               },
               {
                 s: "leaves",
-                at: "left-[72%] top-[14%] sm:left-[28%] sm:top-[2%] lg:left-[36%] lg:top-[3%]",
+                at: "left-[76%] top-[92%] sm:left-[28%] sm:top-[2%] lg:left-[36%] lg:top-[3%]",
                 size: 64,
                 angle: 11,
               },

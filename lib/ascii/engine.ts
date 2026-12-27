@@ -147,6 +147,9 @@ export function createEngine(
   // overlay sits above the trail photos with mix-blend-mode: difference; white glyphs there = negative
   const ov = opts.overlay?.getContext("2d", { alpha: true }) ?? null;
   let ovDirty = false;
+  // a blended layer costs time on every frame even when empty, so it is only there while it shows something
+  const showOverlay = (on: boolean) => void (opts.overlay!.style.display = on ? "" : "none");
+  if (opts.overlay) showOverlay(false);
   const { gl } = opts;
   const M = gl ? [] : meshes();
   let w = 0,
@@ -316,10 +319,14 @@ export function createEngine(
     drawRows(ctx);
     if (!ov) return;
     if (!trailRects.size) {
-      if (ovDirty) ov.clearRect(0, 0, canvas.width, canvas.height);
+      if (ovDirty) {
+        ov.clearRect(0, 0, canvas.width, canvas.height);
+        showOverlay(false);
+      }
       ovDirty = false;
       return;
     }
+    if (!ovDirty) showOverlay(true);
     ov.clearRect(0, 0, canvas.width, canvas.height);
     ov.save();
     ov.beginPath();
@@ -376,10 +383,14 @@ export function createEngine(
   };
   const clear = () => (pointer = null);
 
-  const io = new IntersectionObserver(([e]) => {
-    visible = e.isIntersecting;
-    run();
-  });
+  // rests as soon as only its last strip is left on screen, so the sections below get the whole phone
+  const io = new IntersectionObserver(
+    ([e]) => {
+      visible = e.isIntersecting;
+      run();
+    },
+    { rootMargin: "-12% 0px 0px" },
+  );
   const ro = new ResizeObserver(() => {
     invalidate();
     resize();
