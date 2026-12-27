@@ -1,6 +1,6 @@
 "use client";
+import { Sticker } from "@/components/stickers/Sticker";
 import Link from "next/link";
-import { Smiley } from "@/components/stickers/Smiley";
 import type { AdminData } from "@/lib/admin/types";
 import { useAdmin } from "@/lib/store/admin";
 import { isPast } from "@/lib/events/sort";
@@ -16,8 +16,8 @@ function todo({ site, events, products }: AdminData): { text: string; href: stri
   const bar = holes(site.infoBar.filter((i) => i.on).map((i) => i.text));
   add(bar, `bilgi çubuğunda ${bar} taslak yazı var`, "/admin/anasayfa");
   add(holes([site.about.text]), "atölye hakkında yazısı eksik", "/admin/anasayfa");
-  const cards = site.postcards.filter((c) => !c.src || hole(c.caption)).length;
-  add(cards, `${cards} atölye kartında fotoğraf ya da yazı eksik`, "/admin/anasayfa");
+  const cards = site.postcards.filter((c) => !c.src).length;
+  add(cards, `${cards} atölye kartında fotoğraf eksik`, "/admin/anasayfa");
   const gone = site.showcaseIds.filter((id) => {
     const p = products.find((x) => x.id === id);
     return !p || !p.published || p.stock === 0;
@@ -63,7 +63,7 @@ export function Dashboard() {
       <Box title="eksik kalanlar" color={pastel(5)}>
         {missing.length === 0 ? (
           <p className="flex items-center gap-4 font-mono text-sm">
-            <Smiley size={56} angle={3} /> her şey tamam.
+            <Sticker name="cool-cat" size={56} angle={3} /> her şey tamam.
           </p>
         ) : (
           <ul className="-my-2 flex flex-col divide-y-2 divide-ink/10 font-mono text-sm">

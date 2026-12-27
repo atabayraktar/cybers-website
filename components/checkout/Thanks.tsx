@@ -1,8 +1,6 @@
 "use client";
+import { Sticker } from "@/components/stickers/Sticker";
 import { Scatter } from "@/components/stickers/Scatter";
-import { Smiley } from "@/components/stickers/Smiley";
-import { Star } from "@/components/stickers/Star";
-import { PixelHeart } from "@/components/stickers/PixelHeart";
 import { Button } from "@/components/ui/Button";
 import { Glitch } from "@/components/ui/Glitch";
 import { ScrambleText } from "@/components/ui/ScrambleText";
@@ -22,15 +20,15 @@ export function Thanks({ orderId, paymentToken }: { orderId?: string; paymentTok
     <div className="lane-pad stickers-alive relative flex flex-col items-start gap-6 overflow-hidden py-16 max-lg:pt-6">
       <Scatter
         spots={[
-          { s: Star, at: "right-[8%] top-16", size: 110, angle: 2 },
-          { s: PixelHeart, at: "right-[24%] bottom-16", size: 80, angle: 9 },
-          { s: Smiley, at: "right-[6%] bottom-24", size: 70, angle: 13, desktop: true },
+          { s: "skate-cat", at: "right-[8%] top-16", size: 110, angle: 2 },
+          { s: "shell", at: "right-[24%] bottom-16", size: 80, angle: 9 },
+          { s: "crown-toast", at: "right-[6%] bottom-24", size: 70, angle: 13, desktop: true },
         ]}
       />
       <div className="flex gap-4" aria-hidden>
-        <Smiley size={90} angle={3} />
-        <Star size={90} angle={7} />
-        <PixelHeart size={90} angle={11} />
+        <Sticker name="cool-cat" size={90} angle={3} />
+        <Sticker name="heart" size={90} angle={7} />
+        <Sticker name="rocking-cat" size={90} angle={11} />
       </div>
       <Glitch>
         <h1 className="font-display text-[clamp(2.5rem,9vw,8rem)] leading-none">

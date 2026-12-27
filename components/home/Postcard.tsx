@@ -1,19 +1,17 @@
 import Image from "next/image";
 
 /**
- * Picture postcard: white border, photo, a perforated stamp and a wavy postmark on top, a short
- * mono caption underneath. Without `src` the photo area shows a placeholder (atelier photos come later).
+ * Picture postcard: white border, photo, a perforated stamp and a wavy postmark on top. Without
+ * `src` the photo area shows a placeholder (atelier photos come later).
  */
 export function Postcard({
   src,
   alt,
-  caption,
   tilt,
   slot,
 }: {
   src?: string;
   alt: string;
-  caption: string;
   tilt: number;
   /** Palette slot for the stamp and the empty photo area. */
   slot: number;
@@ -21,7 +19,7 @@ export function Postcard({
   return (
     <figure
       style={{ rotate: `${tilt}deg` }}
-      className="relative w-full bg-[#fbf8f1] p-[5%] pb-0 text-ink shadow-[0_8px_0_rgb(0_0_0/0.18)]"
+      className="relative w-full bg-[#fbf8f1] p-[5%] text-ink shadow-[0_8px_0_rgb(0_0_0/0.18)]"
     >
       <div
         className="relative aspect-[4/3] overflow-hidden"
@@ -71,10 +69,6 @@ export function Postcard({
           <path key={y} d={`M40 ${y} q8 -5 16 0 t16 0 t16 0 t16 0 t16 0`} />
         ))}
       </svg>
-
-      <figcaption className="px-1 py-[4%] font-mono text-[0.65rem] leading-tight sm:text-xs">
-        {caption}
-      </figcaption>
     </figure>
   );
 }

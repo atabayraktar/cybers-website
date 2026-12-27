@@ -1,29 +1,37 @@
 [
   {
-    "id": "e1",
-    "title": "Seramik Workshop [örnek]",
-    "date": "2027-01-18",
+    "id": "linol-baski",
+    "title": "Linol Baskı Atölyesi",
+    "date": "2026-12-13",
     "time": "14:00",
-    "location": "[mekan]",
-    "description": "Elde şekillendirme atölyesi. [placeholder]",
+    "location": "Cyber's Studio",
+    "description": "Ellerini kirletmek, yeni bir şeyler denemek ve kendine ya da sevdiğine çok özel hediyeler yapmak ister misin? O zaman seni linol baskı atölyesine bekliyoruz. Bu atölyede hem kağıda hem kumaşa baskı yapmayı öğrenecek ve yaratıcılığını konuşturacaksın.",
+    "images": ["/events/linol-baski/1.webp", "/events/linol-baski/2.webp"],
     "instagramUrl": "https://ig.me/m/cybers.atelier"
   },
   {
-    "id": "e2",
-    "title": "Bardak Boyama [örnek]",
-    "date": "2027-02-08",
-    "time": "16:00",
-    "location": "[mekan]",
-    "description": "Kendi bardağını boya. [placeholder]",
+    "id": "seramik-festivali",
+    "title": "Çanakkale Uluslararası Seramik Festivali",
+    "date": "2026-10-30",
+    "time": "",
+    "location": "Hamidiye Tabyaları",
+    "description": "Çanakkale'nin kadim seramik geleneğini dünyaya tanıtmayı amaçlayan uluslararası kültür festivali.",
+    "images": ["/events/seramik-festivali/1.webp", "/events/seramik-festivali/2.webp"],
     "instagramUrl": "https://ig.me/m/cybers.atelier"
   },
   {
-    "id": "e3",
-    "title": "Açık Atölye [örnek]",
-    "date": "2026-11-02",
-    "time": "12:00",
-    "location": "[mekan]",
-    "description": "Geçmiş etkinlik örneği. [placeholder]",
+    "id": "fevzipasa-pazari",
+    "title": "Fevzipaşa Tasarım Pazarı",
+    "date": "2026-10-09",
+    "time": "",
+    "location": "Fevzipaşa Mahallesi",
+    "description": "Çanakkale üreticilerini bir araya getiren tasarım pazarı.",
+    "images": [
+      "/events/fevzipasa-pazari/1.webp",
+      "/events/fevzipasa-pazari/2.webp",
+      "/events/fevzipasa-pazari/3.webp",
+      "/events/fevzipasa-pazari/4.webp"
+    ],
     "instagramUrl": "https://ig.me/m/cybers.atelier"
   }
 ]

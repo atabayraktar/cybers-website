@@ -1,19 +1,6 @@
 import type { Metadata } from "next";
 import { Logo } from "@/components/layout/Logo";
-import { Brush } from "@/components/stickers/Brush";
-import { Burst } from "@/components/stickers/Burst";
-import { Budu } from "@/components/stickers/Budu";
-import { CatPaw } from "@/components/stickers/CatPaw";
-import { CeramicExe } from "@/components/stickers/CeramicExe";
-import { CrumpledCup } from "@/components/stickers/CrumpledCup";
-import { Edi } from "@/components/stickers/Edi";
-import { HandbuiltBadge } from "@/components/stickers/HandbuiltBadge";
-import { Minike } from "@/components/stickers/Minike";
-import { PixelHeart } from "@/components/stickers/PixelHeart";
-import { PotteryWheel } from "@/components/stickers/PotteryWheel";
-import { Slug } from "@/components/stickers/Slug";
-import { Smiley } from "@/components/stickers/Smiley";
-import { Star } from "@/components/stickers/Star";
+import { Sticker, STICKERS } from "@/components/stickers/Sticker";
 import { Button } from "@/components/ui/Button";
 import { ModalDemo } from "@/components/ui/ModalDemo";
 import { ScrambleText } from "@/components/ui/ScrambleText";
@@ -25,22 +12,6 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-const stickers = [
-  Star,
-  Burst,
-  Smiley,
-  PixelHeart,
-  CatPaw,
-  Edi,
-  Budu,
-  Minike,
-  CrumpledCup,
-  PotteryWheel,
-  Brush,
-  CeramicExe,
-  HandbuiltBadge,
-  Slug,
-];
 const h2 = "mb-4 font-mono text-xs tracking-[0.02em]";
 
 export default function Ds() {
@@ -104,8 +75,8 @@ export default function Ds() {
       <section>
         <h2 className={h2}>Stickerlar</h2>
         <div className="flex flex-wrap gap-8 p-4">
-          {stickers.map((S, i) => (
-            <S key={i} angle={i} />
+          {STICKERS.map((name, i) => (
+            <Sticker key={name} name={name} angle={i} />
           ))}
         </div>
       </section>

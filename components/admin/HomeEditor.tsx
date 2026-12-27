@@ -220,11 +220,6 @@ function Postcards({ cards }: { cards: SiteData["postcards"] }) {
                 onDone={({ src }) => patch({ postcards: swap(cards, i, { src }) })}
               />
             )}
-            <Field
-              label="kart yazısı"
-              value={c.caption}
-              onChange={(e) => patch({ postcards: swap(cards, i, { caption: e.target.value }) })}
-            />
           </div>
         ))}
       </div>

@@ -2,6 +2,7 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Field } from "@/components/ui/Field";
+import { moveItem } from "@/lib/admin/array";
 import type { EventItem } from "@/lib/api/types";
 import { isPast } from "@/lib/events/sort";
 import { useAdmin } from "@/lib/store/admin";
@@ -29,6 +30,7 @@ export function EventsEditor() {
               time: "",
               location: "",
               description: "",
+              images: [],
               instagramUrl: "https://ig.me/m/cybers.atelier",
             },
             ...events,
@@ -98,25 +100,44 @@ export function EventsEditor() {
                   />
                 </div>
                 <div className="sm:col-span-2">
-                  {e.image ? (
-                    <div className="flex items-end gap-2">
-                      <Image
-                        src={e.image}
-                        alt=""
-                        unoptimized
-                        width={160}
-                        height={160}
-                        className="size-32 border-2 border-ink object-cover"
-                      />
-                      <IconButton
-                        icon="trash"
-                        danger
-                        label="Fotoğrafı kaldır"
-                        onClick={() => set({ image: "" })}
-                      />
-                    </div>
-                  ) : (
-                    <PhotoAdder name={e.title} onDone={({ src }) => set({ image: src })} />
+                  <p className="mb-2 font-mono text-xs">fotoğraflar (en az 2, en çok 4)</p>
+                  {e.images.length > 0 && (
+                    <ul className="mb-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                      {e.images.map((src, k) => (
+                        <li key={src} className="flex flex-col gap-2">
+                          <Image
+                            src={src}
+                            alt=""
+                            unoptimized
+                            width={160}
+                            height={200}
+                            className="aspect-4/5 w-full border-2 border-ink object-cover"
+                          />
+                          <span className="flex gap-1">
+                            <IconButton
+                              small
+                              icon="left"
+                              label="Öne al"
+                              disabled={k === 0}
+                              onClick={() => set({ images: moveItem(e.images, k, -1) })}
+                            />
+                            <IconButton
+                              small
+                              danger
+                              icon="trash"
+                              label="Fotoğrafı kaldır"
+                              onClick={() => set({ images: e.images.filter((x) => x !== src) })}
+                            />
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {e.images.length < 4 && (
+                    <PhotoAdder
+                      name={e.title}
+                      onDone={({ src }) => set({ images: [...e.images, src] })}
+                    />
                   )}
                 </div>
               </div>

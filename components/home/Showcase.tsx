@@ -1,8 +1,6 @@
 import Image from "next/image";
 import { ViewTransition } from "react";
 import { ProductLink } from "@/components/product/ProductLink";
-import { Burst } from "@/components/stickers/Burst";
-import { CatPaw } from "@/components/stickers/CatPaw";
 import { Scatter } from "@/components/stickers/Scatter";
 import { Button } from "@/components/ui/Button";
 import { Tilt } from "@/components/ui/Tilt";
@@ -19,10 +17,9 @@ export function Showcase({ products }: { products: Product[] }) {
       className="lane-pad relative flex flex-col gap-8 bg-showcase py-20 land:gap-5 land:py-10 text-showcase-on"
     >
       <Scatter
-        surface={SLOT.showcase}
         spots={[
-          { s: Burst, at: "right-[8%] top-28", size: 90, angle: 9 },
-          { s: CatPaw, at: "right-[22%] top-24", size: 60, angle: 14, desktop: true },
+          { s: "plant-vase", at: "right-[8%] top-28", size: 90, angle: 9 },
+          { s: "flower-mug", at: "right-[22%] top-24", size: 60, angle: 14, desktop: true },
         ]}
       />
       {/* section titles live in the header menu only; these stay for screen readers */}

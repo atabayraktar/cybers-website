@@ -1,10 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Scatter } from "@/components/stickers/Scatter";
-import { CatPaw } from "@/components/stickers/CatPaw";
-import { Star } from "@/components/stickers/Star";
-import { PixelHeart } from "@/components/stickers/PixelHeart";
-import { SLOT } from "@/lib/theme/slots";
 import { SocialIcon } from "@/components/ui/SocialIcon";
 import { site } from "@/lib/content";
 import { LEGAL, SOCIALS } from "@/lib/site";
@@ -49,11 +45,10 @@ export function Footer() {
       className="relative overflow-hidden border-t-2 border-ink bg-footer px-[clamp(1.25rem,4vw,5rem)] py-10 text-footer-on max-sm:in-[body:has([data-bottom-bar])]:pb-28"
     >
       <Scatter
-        surface={SLOT.footer}
         spots={[
-          { s: Star, at: "left-[24%] top-3", size: 64, angle: 3 },
-          { s: CatPaw, at: "left-[44%] bottom-5", size: 52, angle: 10, desktop: true },
-          { s: PixelHeart, at: "left-[40%] top-2", size: 48, angle: 6, desktop: true },
+          { s: "heart", at: "left-[24%] top-3", size: 64, angle: 3 },
+          { s: "urchin", at: "left-[44%] bottom-5", size: 58, angle: 10, desktop: true },
+          { s: "local-shop", at: "left-[40%] top-2", size: 72, angle: 6, desktop: true },
         ]}
       />
       {/* phones: logo | social icons, legal links | payment logos, then the copyright.

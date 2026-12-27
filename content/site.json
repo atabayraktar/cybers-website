@@ -90,18 +90,16 @@
   "showcaseIds": ["s54228086", "s53838166", "s53752905", "s54273721"],
   "about": {
     "title": "cyber's atelier hakkında",
-    "text": "[atölye hakkında yazısı]"
+    "text": "Cyber’s Atelier, Ekin ve Ata tarafından kurulan, tasarım ve üretimi bir araya getiren bağımsız bir yaratıcı oluşumdur. Seramik ve polimer kil başta olmak üzere farklı malzemelerle özgün, el yapımı objeler ve aksesuarlar tasarlıyoruz. Günlük hayata biraz karakter ve eğlence katacak, kendine has parçalar üretmeyi seviyoruz. Çanakkale’de üretim yapıyor, tasarımlarımızı online platformlar ve seçili satış noktaları aracılığıyla sizlerle buluşturuyoruz."
   },
   "postcards": [
     {
       "src": "",
-      "alt": "Atölyeden bir kare",
-      "caption": "[atölyeden selamlar]"
+      "alt": "Atölyeden bir kare"
     },
     {
       "src": "",
-      "alt": "Atölyede çalışırken",
-      "caption": "[çamur, fırın, kahve]"
+      "alt": "Atölyede çalışırken"
     }
   ],
   "texts": {
@@ -145,12 +143,12 @@
     "phone": "0542 646 31 75",
     "email": "cybersatelier@gmail.com",
     "kep": "feruzan.nohutcu@hs09.kep.tr",
-    "chamber": "Çanakkale Esnaf ve Sanatkarlar Odası Birliği",
+    "chamber": "Çanakkale Esnaf ve Sanatkarlar Odaları Birliği",
     "chamberRules": "https://www.cesob17.org.tr",
     "returnAddress": "[iade adresi]"
   },
   "delivery": {
-    "carrier": "[kargo firması]",
+    "carrier": "Basit Kargo",
     "returnCarrier": "[iade kargo firması ve anlaşma kodu]",
     "dispatch": "1-3 gün",
     "standard": "1-3 gün"

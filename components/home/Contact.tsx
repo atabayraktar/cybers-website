@@ -1,8 +1,4 @@
-import { CrumpledCup } from "@/components/stickers/CrumpledCup";
-import { PixelHeart } from "@/components/stickers/PixelHeart";
 import { Scatter, type Spot } from "@/components/stickers/Scatter";
-import { Smiley } from "@/components/stickers/Smiley";
-import { Star } from "@/components/stickers/Star";
 import { SocialIcon } from "@/components/ui/SocialIcon";
 import { SOCIALS } from "@/lib/site";
 import { CREAM_SLOT, pickSlots, SLOT } from "@/lib/theme/slots";
@@ -17,15 +13,15 @@ const SHAPES = [
 const TILTS = [-6, 4, -3, 6];
 /** Few, deliberate stickers: the link stickers are the composition. */
 const SPOTS: Spot[] = [
-  { s: Star, at: "right-[6%] top-24", size: 120, angle: 3 },
-  { s: PixelHeart, at: "right-[4%] bottom-[8%]", size: 80, angle: 6, desktop: true },
+  { s: "computer", at: "right-[6%] top-24", size: 120, angle: 3 },
+  { s: "conch", at: "right-[4%] bottom-[8%]", size: 80, angle: 6, desktop: true },
   {
-    s: CrumpledCup,
+    s: "pink-bowl",
     at: "left-[3%] bottom-[3%] lg:left-[calc(var(--lane)+2%)]",
     size: 92,
     angle: 14,
   },
-  { s: Smiley, at: "left-[46%] top-[10%]", size: 64, angle: 5, desktop: true },
+  { s: "laptop", at: "left-[46%] top-[10%]", size: 64, angle: 5, desktop: true },
 ];
 
 export function Contact() {
@@ -37,7 +33,7 @@ export function Contact() {
       data-surface-on="var(--c-contact-on)"
       className="lane-pad relative flex flex-col gap-10 overflow-hidden bg-contact py-20 land:gap-5 land:py-10 text-contact-on"
     >
-      <Scatter spots={SPOTS} surface={SLOT.contact} />
+      <Scatter spots={SPOTS} />
       <h2 className="sr-only">bize ulaşın</h2>
       <ul className="relative z-10 grid grid-cols-2 items-start gap-x-4 gap-y-8 sm:max-w-[64rem] sm:grid-cols-4 sm:gap-x-[3%] sm:pt-6 land:max-w-[46rem] land:pt-2">
         {SOCIALS.map((s, i) => (

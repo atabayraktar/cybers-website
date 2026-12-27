@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Burst } from "@/components/stickers/Burst";
-import { CatPaw } from "@/components/stickers/CatPaw";
-import { PixelHeart } from "@/components/stickers/PixelHeart";
 import { Scatter } from "@/components/stickers/Scatter";
 import { AddToCart } from "@/components/product/AddToCart";
 import { BottomBar } from "@/components/product/BottomBar";
@@ -70,15 +67,15 @@ export default async function Page({ params }: Params) {
     <div className="lane-pad relative overflow-x-clip pb-10 pt-4 lg:pb-16 lg:pt-24">
       <Scatter
         spots={[
-          { s: Burst, at: "right-[3%] top-20 lg:top-28", size: 84, angle: 7 },
+          { s: "heart-mug", at: "right-[3%] top-20 lg:top-28", size: 84, angle: 7 },
           {
-            s: PixelHeart,
+            s: "leaves",
             at: "right-[4%] bottom-40 lg:bottom-24",
             size: 64,
             angle: 12,
             desktop: true,
           },
-          { s: CatPaw, at: "left-[2%] top-40 lg:hidden", size: 48, angle: 3 },
+          { s: "starfish", at: "left-[2%] top-40 lg:hidden", size: 48, angle: 3 },
         ]}
       />
       <script

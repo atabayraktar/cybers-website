@@ -1,37 +1,14 @@
-import Image from "next/image";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { Button } from "@/components/ui/Button";
 import type { EventItem } from "@/lib/api/types";
+import { PhotoStack } from "./PhotoStack";
 import { CREAM_SLOT as CREAM, hoverSlot, pickSlot } from "@/lib/theme/slots";
 
-/** Stand-ins for events saved without a photo. */
-const FALLBACK = [
-  "trail-1-cup",
-  "trail-4-vase",
-  "trail-3-bowl",
-  "trail-2-mug",
-  "trail-5-plate",
-  "trail-6-slug",
-].map((n) => `/placeholders/trail/${n}.jpg`);
-
-type Variant = {
-  /** Image corner shape, every size. */
-  shape: string;
-  /** Image size + placement in the column layout (`cols`). */
-  mask: string;
-  /** Title overlaps the image instead of sitting under it (column layout). */
-  overlap?: boolean;
-};
-const VARIANTS: Variant[] = [
-  { shape: "rounded-full", mask: "cols:ml-auto cols:w-[min(62%,15rem)]" },
-  { shape: "rotate-[4deg]", mask: "cols:mr-auto cols:aspect-[4/3] cols:w-[78%]", overlap: true },
-  { shape: "rounded-[50%]", mask: "cols:ml-auto cols:aspect-[2/3] cols:w-40" },
-  {
-    shape: "rounded-[62%_38%_55%_45%/48%_58%_42%_52%]",
-    mask: "cols:mr-auto cols:w-[min(70%,16rem)]",
-  },
-  { shape: "-rotate-[3deg]", mask: "cols:ml-auto cols:aspect-[5/4] cols:w-[86%]", overlap: true },
-  { shape: "rounded-[50%]", mask: "cols:mx-auto cols:aspect-[5/4] cols:w-[70%]", overlap: true },
+/** Where the photo pile sits in the column layout (`cols`), and how wide it is. */
+const PILES = [
+  "cols:ml-auto cols:mr-[6%] cols:w-[min(62%,16rem)]",
+  "cols:mr-auto cols:ml-[6%] cols:w-[min(68%,17.5rem)]",
+  "cols:mx-auto cols:w-[min(60%,15.5rem)]",
 ];
 
 export function EventBox({
@@ -51,7 +28,6 @@ export function EventBox({
   rowStart: boolean;
   past: boolean;
 }) {
-  const v = VARIANTS[index % VARIANTS.length];
   /** Row layout zigzags: every second box has its photo on the right. */
   const flip = index % 2 === 1;
   const hover = hoverSlot(slot, [CREAM, ...near]);
@@ -64,7 +40,7 @@ export function EventBox({
   const title = (
     <h3
       style={{ rotate: `${index % 2 ? 1.5 : -1.5}deg` }}
-      className={`relative z-10 font-display text-xl leading-[1.25] sm:text-3xl land:text-2xl transition-transform duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:translate-x-2 ${v.overlap ? "cols:-mt-8 cols:mb-1" : "cols:mt-5"}`}
+      className={`relative z-10 font-display text-xl leading-[1.25] sm:text-3xl land:text-2xl transition-transform duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:translate-x-2 cols:mt-4`}
     >
       <span
         style={{ background: `var(--c-${hl})`, color: `var(--c-${hl}-on)` }}
@@ -96,19 +72,13 @@ export function EventBox({
       )}
       {/* rows: photo and text side by side, alternating; `cols`: photo on top */}
       <div
-        className={`grid h-full items-center gap-x-5 font-mono text-xs sm:gap-x-10 sm:text-sm cols:flex cols:flex-col cols:items-stretch ${flip ? "grid-cols-[minmax(0,1fr)_32%] sm:grid-cols-[minmax(0,1fr)_min(26%,13rem)]" : "grid-cols-[32%_minmax(0,1fr)] sm:grid-cols-[min(26%,13rem)_minmax(0,1fr)]"}`}
+        className={`grid h-full items-center gap-x-5 font-mono text-xs sm:gap-x-10 sm:text-sm cols:flex cols:flex-col cols:items-stretch ${flip ? "grid-cols-[minmax(0,1fr)_38%] sm:grid-cols-[minmax(0,1fr)_min(26%,13rem)]" : "grid-cols-[38%_minmax(0,1fr)] sm:grid-cols-[min(26%,13rem)_minmax(0,1fr)]"}`}
       >
-        <div
-          className={`relative aspect-square w-full overflow-hidden border-4 border-white shadow-[0_6px_0_rgb(0_0_0/0.18)] transition-[translate,scale,box-shadow] duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:-translate-y-2 group-hover:scale-[1.04] group-hover:shadow-[0_12px_0_rgb(0_0_0/0.18)] ${v.shape} ${v.mask} ${flip ? "order-last cols:order-none" : ""}`}
-        >
-          <Image
-            src={e.image || FALLBACK[index % FALLBACK.length]}
-            alt={e.title}
-            fill
-            sizes="(min-width:1024px) 22vw, 70vw"
-            className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
-          />
-        </div>
+        <PhotoStack
+          images={e.images}
+          title={e.title}
+          className={`w-full px-[6%] pt-2 cols:px-0 ${PILES[index % PILES.length]} ${flip ? "order-last cols:order-none" : ""}`}
+        />
         <div className="flex min-w-0 flex-1 flex-col items-start">
           {title}
           <p className="mt-3 font-bold">

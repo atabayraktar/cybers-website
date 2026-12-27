@@ -1,10 +1,5 @@
 "use client";
-import { CatPaw } from "@/components/stickers/CatPaw";
-import { CrumpledCup } from "@/components/stickers/CrumpledCup";
-import { PotteryWheel } from "@/components/stickers/PotteryWheel";
 import { Scatter } from "@/components/stickers/Scatter";
-import { Smiley } from "@/components/stickers/Smiley";
-import { Star } from "@/components/stickers/Star";
 import type { EventItem } from "@/lib/api/types";
 import { site } from "@/lib/content";
 import { isPast, sortEvents } from "@/lib/events/sort";
@@ -32,13 +27,12 @@ export function Events({ events }: { events: EventItem[] }) {
       {list.length === 0 ? (
         <div className="lane-pad relative flex min-h-96 flex-col items-center justify-center gap-4 py-24 text-center">
           <Scatter
-            surface={SLOT.events}
             spots={[
-              { s: PotteryWheel, at: "left-[10%] top-[8%]", size: 120, angle: 4 },
-              { s: Smiley, at: "right-[12%] top-[2%]", size: 96, angle: 10 },
-              { s: CrumpledCup, at: "right-[26%] bottom-[8%]", size: 100, angle: 2 },
-              { s: CatPaw, at: "left-[26%] bottom-[10%]", size: 80, angle: 13, desktop: true },
-              { s: Star, at: "left-[3%] bottom-[24%]", size: 70, angle: 7 },
+              { s: "workshops", at: "left-[10%] top-[8%]", size: 120, angle: 4 },
+              { s: "palette", at: "right-[12%] top-[2%]", size: 96, angle: 10 },
+              { s: "tools", at: "right-[26%] bottom-[8%]", size: 100, angle: 2 },
+              { s: "pottery", at: "left-[26%] bottom-[10%]", size: 80, angle: 13, desktop: true },
+              { s: "candle", at: "left-[3%] bottom-[24%]", size: 70, angle: 7 },
             ]}
           />
           <p className="relative z-10 font-display text-[clamp(1.75rem,4vw,3rem)] leading-tight">

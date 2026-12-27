@@ -22,7 +22,8 @@ export type EventItem = {
   time?: string;
   location: string;
   description: string;
-  image?: string;
+  /** Two to four photos, shown as a pile. */
+  images: string[];
   instagramUrl: string;
 };
 export type OrderStatus = "received" | "preparing" | "shipped" | "delivered";
@@ -69,7 +70,7 @@ export type SiteContent = {
   postcards: Postcard[];
 };
 /** Empty `src`: the postcard shows its placeholder. */
-export type Postcard = { src: string; alt: string; caption: string };
+export type Postcard = { src: string; alt: string };
 export type SocialName = "Instagram" | "TikTok" | "Mail" | "Shopier";
 /** Shape of content/site.json. */
 export type SiteData = {

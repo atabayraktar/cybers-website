@@ -1,9 +1,5 @@
 import { Logo } from "@/components/layout/Logo";
-import { CatPaw } from "@/components/stickers/CatPaw";
-import { HandbuiltBadge } from "@/components/stickers/HandbuiltBadge";
-import { PixelHeart } from "@/components/stickers/PixelHeart";
 import { Scatter } from "@/components/stickers/Scatter";
-import { Smiley } from "@/components/stickers/Smiley";
 import { Cutout } from "@/components/ui/Cutout";
 import type { SiteContent } from "@/lib/api/types";
 import { pickSlots } from "@/lib/theme/slots";
@@ -32,7 +28,7 @@ const PIECES: Piece[] = [
     z: 30,
   },
   // about the atelier: under everyone, with room below for a longer text
-  { id: "about", m: [8, 68, 84], t: [8, 71, 46], d: [32, 70, 30], speed: 0.06, spin: -2, z: 40 },
+  { id: "about", m: [8, 66, 84], t: [4, 67, 52], d: [32, 70, 30], speed: 0.06, spin: -2, z: 40 },
   // atelier postcards: top right, and left under the cat
   { id: "card0", m: [57, 11, 40], t: [69, 6, 26], d: [66, 7, 21], speed: 0.1, spin: 2, z: 25 },
   { id: "card1", m: [2, 51, 38], t: [23, 51, 24], d: [3, 73, 20], speed: -0.12, spin: -2, z: 25 },
@@ -91,7 +87,7 @@ export function About({
       id="hakkimizda"
       data-section="hakkimizda"
       data-surface-on="#fff"
-      className="relative h-[max(160svh,320vw)] overflow-x-clip bg-brand text-white sm:h-[max(125svh,160vw)] lg:h-[max(200svh,115vw)]"
+      className="relative h-[max(160svh,365vw,90rem)] overflow-x-clip bg-brand text-white sm:h-[max(125svh,160vw,80rem)] lg:h-[max(200svh,115vw,82rem)]"
     >
       <Parallax>
         <div className="pointer-events-none sticky top-0 z-0 flex h-dvh flex-col items-center justify-center gap-4">
@@ -133,26 +129,26 @@ export function About({
             pinned
             spots={[
               {
-                s: HandbuiltBadge,
+                s: "handmade",
                 at: "bottom-[1%] left-[4%] lg:bottom-[2%] lg:left-auto lg:right-[3%]",
-                size: 84,
+                size: 110,
                 angle: 6,
               },
               {
-                s: PixelHeart,
+                s: "leaves",
                 at: "left-[44%] top-[2%] sm:left-[28%] lg:left-[44%] lg:top-[2%]",
                 size: 64,
                 angle: 11,
               },
               {
-                s: CatPaw,
+                s: "cool-cat",
                 at: "right-[2%] top-[24%] lg:right-[1%] lg:top-[24%]",
                 size: 64,
                 angle: 1,
                 desktop: true,
               },
               {
-                s: Smiley,
+                s: "striped-vase",
                 at: "bottom-[1%] left-[30%]",
                 size: 64,
                 angle: 13,

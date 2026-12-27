@@ -15,5 +15,8 @@ describe("content files", () => {
       /fotoğraf/,
     );
     expect(findProblem({ ...d, events: [{ ...d.events[0], date: "" }] })).toMatch(/tarih/);
+    expect(findProblem({ ...d, events: [{ ...d.events[0], images: ["/a.webp"] }] })).toMatch(
+      /fotoğraf/,
+    );
   });
 });

@@ -1,13 +1,13 @@
 "use client";
-import { Burst } from "@/components/stickers/Burst";
+import { preload } from "react-dom";
+import { Sticker, stickerSrc } from "@/components/stickers/Sticker";
 import { useAuth } from "@/lib/store/auth";
 import { useAuthUi } from "@/lib/store/authUi";
 import { useFavorites } from "@/lib/store/favorites";
-import { productSlot } from "@/lib/theme/slots";
 
 const HEART = "M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z";
 
-/** Heart fills with a spring scale plus a Burst sticker pop. Logged out: opens the auth modal, then adds. */
+/** Heart fills with a spring scale plus a heart sticker pop. Logged out: opens the auth modal, then adds. */
 export function FavoriteButton({
   id,
   name,
@@ -17,6 +17,8 @@ export function FavoriteButton({
   name: string;
   className?: string;
 }) {
+  // the pop lasts under a second, so its picture has to be there already
+  preload(stickerSrc("heart"), { as: "image", fetchPriority: "low" });
   const on = useFavorites((s) => s.ids.includes(id));
   const burst = useFavorites((s) => (s.burst?.id === id ? s.burst.n : 0));
   return (
@@ -44,7 +46,7 @@ export function FavoriteButton({
       </svg>
       {burst > 0 && (
         <span key={burst} aria-hidden className="fav-burst pointer-events-none absolute z-10">
-          <Burst size={44} angle={burst % 16} color={`var(--c-${productSlot(id)})`} />
+          <Sticker name="heart" size={44} angle={burst % 16} />
         </span>
       )}
     </button>

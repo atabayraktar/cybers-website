@@ -8,6 +8,7 @@ const ev = (id: string, date: string): EventItem => ({
   date,
   location: "",
   description: "",
+  images: [],
   instagramUrl: "",
 });
 const now = new Date("2027-01-01T12:00:00");

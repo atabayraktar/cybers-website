@@ -1,6 +1,6 @@
 "use client";
+import { Sticker } from "@/components/stickers/Sticker";
 import { useEffect, useId, useRef, useState } from "react";
-import { Star } from "@/components/stickers/Star";
 import { lockScroll } from "@/lib/scroll";
 import { Glitch } from "./Glitch";
 import { ScrambleText } from "./ScrambleText";
@@ -54,7 +54,7 @@ export function Modal({ open, onClose, title, children, wide }: Props) {
           </h2>
           {/* in the row, not floating: stickers never sit on text or buttons */}
           <span aria-hidden className="mr-auto shrink-0">
-            <Star size={34} angle={5} color="var(--c-3)" />
+            <Sticker name="heart-mug" size={34} angle={5} />
           </span>
           <button
             type="button"
