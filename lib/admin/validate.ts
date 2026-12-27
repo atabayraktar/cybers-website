@@ -19,6 +19,7 @@ export function findProblem(d: AdminData): string | null {
   for (const e of d.events) {
     if (!e.title.trim()) return "Bir etkinliğin başlığı boş.";
     if (Number.isNaN(Date.parse(`${e.date}T00:00:00`))) return `${e.title}: tarih seç.`;
+    if (e.endDate && e.endDate < e.date) return `${e.title}: bitiş tarihi başlangıçtan önce.`;
     if (e.images.length < 2 || e.images.length > 4)
       return `${e.title}: 2 ile 4 arası fotoğraf ekle.`;
   }

@@ -13,6 +13,7 @@
     "id": "seramik-festivali",
     "title": "Çanakkale Uluslararası Seramik Festivali",
     "date": "2026-10-30",
+    "endDate": "2026-11-01",
     "time": "",
     "location": "Hamidiye Tabyaları",
     "description": "Çanakkale'nin kadim seramik geleneğini dünyaya tanıtmayı amaçlayan uluslararası kültür festivali.",
@@ -23,7 +24,9 @@
     "id": "fevzipasa-pazari",
     "title": "Fevzipaşa Tasarım Pazarı",
     "date": "2026-10-09",
-    "time": "",
+    "endDate": "2026-10-11",
+    "time": "11:00",
+    "endTime": "21:00",
     "location": "Fevzipaşa Mahallesi",
     "description": "Çanakkale üreticilerini bir araya getiren tasarım pazarı.",
     "images": [

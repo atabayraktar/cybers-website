@@ -94,12 +94,12 @@
   },
   "postcards": [
     {
-      "src": "",
-      "alt": "Atölyeden bir kare"
+      "src": "/about/atolye-1.webp",
+      "alt": "Atölye duvarındaki posterler ve kartpostallar"
     },
     {
-      "src": "",
-      "alt": "Atölyede çalışırken"
+      "src": "/about/atolye-2.webp",
+      "alt": "Atölyede posterler ve aletlerin durduğu raf"
     }
   ],
   "texts": {

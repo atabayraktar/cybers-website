@@ -77,10 +77,22 @@ export function EventsEditor() {
                   onChange={(x) => set({ date: x.target.value })}
                 />
                 <Field
+                  type="date"
+                  label="bitiş tarihi (tek günse boş)"
+                  value={e.endDate ?? ""}
+                  onChange={(x) => set({ endDate: x.target.value })}
+                />
+                <Field
                   type="time"
                   label="saat"
                   value={e.time ?? ""}
                   onChange={(x) => set({ time: x.target.value })}
+                />
+                <Field
+                  type="time"
+                  label="bitiş saati (yoksa boş)"
+                  value={e.endTime ?? ""}
+                  onChange={(x) => set({ endTime: x.target.value })}
                 />
                 <Field
                   label="yer"

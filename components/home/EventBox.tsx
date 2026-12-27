@@ -1,5 +1,6 @@
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { Button } from "@/components/ui/Button";
+import { eventWhen } from "@/lib/events/sort";
 import type { EventItem } from "@/lib/api/types";
 import { PhotoStack } from "./PhotoStack";
 import { CREAM_SLOT as CREAM, hoverSlot, pickSlot } from "@/lib/theme/slots";
@@ -32,11 +33,7 @@ export function EventBox({
   const flip = index % 2 === 1;
   const hover = hoverSlot(slot, [CREAM, ...near]);
   const hl = pickSlot(slot + 3 + (index % 4), [slot, hover, CREAM]);
-  const date = new Date(`${e.date}T00:00:00`).toLocaleDateString("tr-TR", {
-    day: "numeric",
-    month: "long",
-  });
-  const when = e.time ? `${date} · ${e.time}` : date;
+  const when = eventWhen(e);
   const title = (
     <h3
       style={{ rotate: `${index % 2 ? 1.5 : -1.5}deg` }}

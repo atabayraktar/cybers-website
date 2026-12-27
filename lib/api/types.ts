@@ -19,7 +19,10 @@ export type EventItem = {
   id: string;
   title: string;
   date: string;
+  /** Last day, for events that run over several days. */
+  endDate?: string;
   time?: string;
+  endTime?: string;
   location: string;
   description: string;
   /** Two to four photos, shown as a pile. */
