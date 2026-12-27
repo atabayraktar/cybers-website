@@ -1,3 +1,6 @@
+/** Longest order note, letters. */
+export const NOTE_MAX = 500;
+
 export type AddressInput = {
   fullName: string;
   email: string;

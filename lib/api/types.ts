@@ -60,6 +60,8 @@ export type Order = {
     trackingUrl?: string;
   };
   address: Address;
+  /** What the buyer wrote for the atelier. */
+  note?: string;
   card?: { brand: SavedCard["brand"]; last4: string };
   discount: number;
   total: number;

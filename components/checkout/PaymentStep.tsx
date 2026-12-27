@@ -30,10 +30,12 @@ const PayLogo = () => (
 export function PaymentStep({
   ids,
   address,
+  note,
   onDemoPay,
 }: {
   ids: string[];
   address: AddressInput;
+  note: string;
   onDemoPay: (order: string) => void;
 }) {
   const [init, setInit] = useState<Init>({ mode: "loading" });
@@ -46,7 +48,7 @@ export function PaymentStep({
       fetch("/api/odeme/iyzico", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ids, address, visitor: visitorKey() }),
+        body: JSON.stringify({ ids, address, note, visitor: visitorKey() }),
         signal: ctrl.signal,
       })
         .then((r) => r.json() as Promise<Init>)
@@ -63,7 +65,7 @@ export function PaymentStep({
       clearTimeout(start);
       ctrl.abort();
     };
-  }, [ids, address]);
+  }, [ids, address, note]);
 
   useEffect(() => {
     if (init.mode !== "iyzico" || !host.current) return;

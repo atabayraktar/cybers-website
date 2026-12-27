@@ -44,6 +44,13 @@ describe("orders", () => {
     expect(await stock("a")).toBe(0);
   });
 
+  it("keeps the buyer's note, trimmed and not endless", async () => {
+    expect((await place(["a"], { note: "  hediye paketi olsun \n" })).note).toBe(
+      "hediye paketi olsun",
+    );
+    expect((await place(["b"], { note: "x".repeat(900) })).note).toHaveLength(500);
+  });
+
   it("sells a piece once when two people order at the same moment", async () => {
     const r = await Promise.allSettled([place(["a", "b"]), place(["b"]), place(["b", "a"])]);
     expect(r.filter((x) => x.status === "fulfilled")).toHaveLength(1);

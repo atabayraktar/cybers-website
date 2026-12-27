@@ -47,7 +47,13 @@ export async function settlePayment(env: Services, id: string, paid: Paid) {
       }),
       sendMail(env, atelier, {
         subject: `Yeni sipariş: ${o.number}`,
-        lines: [`${o.number} numaralı sipariş ödendi.`, ...itemLines(o), totals(o), place(o)],
+        lines: [
+          `${o.number} numaralı sipariş ödendi.`,
+          ...itemLines(o),
+          totals(o),
+          place(o),
+          o.note ? `Sipariş notu: ${o.note}` : "",
+        ].filter(Boolean),
       }),
     ]);
   return result;

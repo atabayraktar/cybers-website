@@ -1,6 +1,11 @@
 import type { Order, OrderStatus, Product, SavedCard } from "@/lib/api/types";
 import { cartTotal, subtotal } from "@/lib/cart/calc";
-import { emptyAddress, validateAddress, type AddressInput } from "@/lib/checkout/validate";
+import {
+  emptyAddress,
+  NOTE_MAX,
+  validateAddress,
+  type AddressInput,
+} from "@/lib/checkout/validate";
 import { readSite } from "./content";
 import { Problem } from "./account";
 import { newId } from "./crypto";
@@ -17,6 +22,7 @@ type Row = {
   id: string;
   status: OrderStatus | "pending" | "expired" | "refund";
   address: string;
+  note: string;
   shipping_price: number;
   total: number;
   carrier: string;
@@ -67,6 +73,7 @@ function addressOf(v: unknown): AddressInput {
  */
 export async function placeOrder(env: Db, userId: string | null, b: Record<string, unknown>) {
   const address = addressOf(b.address);
+  const note = typeof b.note === "string" ? b.note.trim().slice(0, NOTE_MAX) : "";
   const ids = Array.isArray(b.ids) ? [...new Set(b.ids)] : [];
   if (!ids.length || ids.length > MAX_ITEMS || ids.some((x) => typeof x !== "string"))
     throw new Problem("Sepet okunamadı.");
@@ -98,14 +105,15 @@ export async function placeOrder(env: Db, userId: string | null, b: Record<strin
   try {
     await env.DB.batch([
       env.DB.prepare(
-        `INSERT INTO orders (id, user_id, visitor, status, email, address, shipping_price, total, created_at, hold_until)
-         VALUES (?, ?, ?, 'pending', ?, ?, ?, ?, ?, ?)`,
+        `INSERT INTO orders (id, user_id, visitor, status, email, address, note, shipping_price, total, created_at, hold_until)
+         VALUES (?, ?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?)`,
       ).bind(
         id,
         userId,
         visitor,
         address.email,
         JSON.stringify(address),
+        note,
         fee,
         total,
         now,
@@ -201,6 +209,7 @@ const toOrder = (o: Row, all: ItemRow[]): Order => {
       trackingNo: o.tracking_no || undefined,
     },
     address: { ...(JSON.parse(o.address) as AddressInput), id: "order" },
+    note: o.note || undefined,
     card: o.card ? (JSON.parse(o.card) as Card) : undefined,
     // what was charged stays true when the owner changes the discount later
     discount: subtotal(items.map((i) => i.price)) + o.shipping_price - o.total,

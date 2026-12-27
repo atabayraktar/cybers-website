@@ -72,6 +72,9 @@ function OrderCard({ o, save }: { o: Order; save: Save }) {
           <br />
           {o.address.phone}
         </p>
+        {o.note && (
+          <p className="bg-[#fff06b] px-3 py-2 break-words whitespace-pre-line">not: {o.note}</p>
+        )}
         {!STATUSES.includes(o.status) && (
           <p className="bg-[#ff8a8a] px-3 py-2">
             ödeme alındı ama sipariş tamamlanamadı. iyzico panelinden iade et.

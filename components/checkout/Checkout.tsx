@@ -32,6 +32,7 @@ export function Checkout() {
   const [open, setOpen] = useState<StepId>("info");
   const [done, setDone] = useState<StepId[]>([]);
   const [address, setAddress] = useState<AddressInput | null>(null);
+  const [note, setNote] = useState("");
   const [placing, setPlacing] = useState(false);
 
   if (!hydrated || placing)
@@ -110,7 +111,13 @@ export function Checkout() {
           "son kontrol",
           undefined,
           address && (
-            <FinalStep address={address} method={methodLabel} onNext={() => finish("final")} />
+            <FinalStep
+              address={address}
+              method={methodLabel}
+              note={note}
+              onNote={setNote}
+              onNext={() => finish("final")}
+            />
           ),
         )}
         {step(
@@ -118,7 +125,7 @@ export function Checkout() {
           "ödeme",
           undefined,
           address && open === "payment" && (
-            <PaymentStep ids={ids} address={address} onDemoPay={payDemo} />
+            <PaymentStep ids={ids} address={address} note={note} onDemoPay={payDemo} />
           ),
         )}
       </div>
