@@ -1,11 +1,8 @@
 "use client";
 import { formatTL } from "@/lib/cart/calc";
 import { useMyOrders } from "@/lib/account/useMyOrders";
+import { nameColor as color } from "@/lib/theme/nameColors";
 import { OrderTimeline } from "./OrderTimeline";
-
-/** Readable as text on the cream page (4.5:1 or more), unlike the pastel pool. */
-const COLORS = ["#b84200", "#6b3fd4", "#0b7a4b", "#b8177f", "#1f5fbf", "#8a5a00"];
-const color = (i: number) => COLORS[i % COLORS.length];
 
 export function OrdersTab() {
   const { orders, error } = useMyOrders();

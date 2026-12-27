@@ -15,18 +15,18 @@ const PIECES: Piece[] = [
   { id: "ata", m: [1, 10, 47], t: [8, 13, 34], d: [13, 20, 28], speed: -0.1, spin: 1, z: 20 },
   { id: "ekin", m: [51, 27, 47], t: [54, 30, 34], d: [56, 36, 28], speed: 0.15, spin: -1.5, z: 20 },
   // the three cats cover the same area; Edi lies down, so the box is wider
-  { id: "edi", m: [3, 42, 32], t: [1, 41, 22], d: [7, 57, 18], speed: 0.1, spin: 3, z: 30 },
-  // side by side, same speed so they stay a pair
-  { id: "budu", m: [46, 53, 23], t: [58, 61, 16], d: [68, 72, 13], speed: 0.1, spin: -3, z: 30 },
+  { id: "minike", m: [5, 41, 23], t: [4, 40, 16], d: [9, 55, 13], speed: 0.1, spin: 2, z: 30 },
+  // side by side on one line, same speed so they stay a pair
   {
-    id: "minike",
-    m: [73, 53.5, 23],
-    t: [77, 61.5, 16],
-    d: [83, 72.5, 13],
+    id: "edi",
+    m: [40, 55.2, 32],
+    t: [57, 65.4, 20],
+    d: [64, 76.6, 18],
     speed: 0.1,
-    spin: 2,
+    spin: 3,
     z: 30,
   },
+  { id: "budu", m: [73, 53, 23], t: [78, 61, 16], d: [83, 72.5, 13], speed: 0.1, spin: -3, z: 30 },
   // about the atelier: under everyone, with room below for a longer text
   { id: "about", m: [8, 66, 84], t: [4, 67, 52], d: [32, 70, 30], speed: 0.06, spin: -2, z: 40 },
   // atelier postcards: top right, and left under the cat

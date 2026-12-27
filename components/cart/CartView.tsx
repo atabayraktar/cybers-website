@@ -49,7 +49,12 @@ export function CartView() {
               </Link>
             </ViewTransition>
             <span className="flex min-w-0 flex-1 flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
-              <span>{p.name}</span>
+              <Link
+                href={`/shop/${p.slug}`}
+                className="py-1 underline-offset-4 hover:underline focus-visible:underline"
+              >
+                {p.name}
+              </Link>
               <span className="whitespace-nowrap text-lg font-bold tall:text-2xl">
                 {formatTL(p.price)}
               </span>

@@ -26,10 +26,10 @@ export function scrollToSection(id: string) {
 let locks = 0;
 const scrolls = (el: Element) =>
   el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY);
-/** Touch drags may only move a scroller inside the open dialog, never the page (iOS ignores overflow). */
+/** Touch drags may only move a scroller (or a photo row, data-swipe) inside the open dialog, never the page (iOS ignores overflow). */
 const holdTouch = (e: TouchEvent) => {
   for (let el = e.target as Element | null; el && el !== document.body; el = el.parentElement)
-    if (scrolls(el)) return;
+    if (scrolls(el) || el.hasAttribute("data-swipe")) return;
   if (e.cancelable) e.preventDefault();
 };
 

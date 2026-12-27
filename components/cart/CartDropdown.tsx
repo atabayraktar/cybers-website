@@ -69,7 +69,9 @@ export function CartDropdown() {
                 share="morph"
                 default="none"
               >
-                <div
+                <Link
+                  href={`/shop/${p.slug}`}
+                  aria-label={p.name}
                   style={{ background: `var(--c-${productSlot(p.id)})` }}
                   className="relative size-14 shrink-0 land:size-11 rounded-(--r)"
                 >
@@ -82,9 +84,14 @@ export function CartDropdown() {
                       p.images[0].transparent ? "object-contain p-1" : "rounded-(--r) object-cover"
                     }
                   />
-                </div>
+                </Link>
               </ViewTransition>
-              <span className="min-w-0 flex-1 truncate">{p.name}</span>
+              <Link
+                href={`/shop/${p.slug}`}
+                className="min-w-0 flex-1 truncate py-3 underline-offset-4 hover:underline focus-visible:underline"
+              >
+                {p.name}
+              </Link>
               <span>{formatTL(p.price)}</span>
               <button
                 type="button"

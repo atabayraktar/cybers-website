@@ -1,6 +1,7 @@
 "use client";
 import Image from "next/image";
 import { useEffect, useRef, useState, useSyncExternalStore, ViewTransition } from "react";
+import { Lightbox } from "./Lightbox";
 import { FavoriteButton } from "@/components/shop/FavoriteButton";
 import type { Product } from "@/lib/api/types";
 import { DETAIL_SIZES } from "@/lib/product/detailImage";
@@ -25,18 +26,23 @@ function Frame({
   i,
   priority,
   morph,
+  onOpen,
 }: {
   product: Product;
   i: number;
   priority?: boolean;
   morph: boolean;
+  onOpen: (i: number) => void;
 }) {
   const img = product.images[i];
   const frame = (
-    <div
+    <button
+      type="button"
+      aria-label={`${i + 1}. fotoğrafı tam ekran aç`}
+      onClick={() => onOpen(i)}
       // every photo sits on the product's colour (shuffled per visit, same as its card)
       style={{ background: `var(--c-${productSlot(product.id)})` }}
-      className={`relative aspect-[4/5] ${product.stock === 0 ? "opacity-50 grayscale" : ""}`}
+      className={`relative block aspect-[4/5] w-full cursor-zoom-in ${product.stock === 0 ? "opacity-50 grayscale" : ""}`}
     >
       <Image
         src={img.src}
@@ -47,7 +53,7 @@ function Frame({
         sizes={DETAIL_SIZES}
         className={img.transparent ? "object-contain p-[10%]" : "object-cover"}
       />
-    </div>
+    </button>
   );
   return i === 0 && morph ? (
     <ViewTransition name={`product-${product.id}`} share="morph" default="none">
@@ -60,11 +66,20 @@ function Frame({
 
 export function DesktopImages({ product }: { product: Product }) {
   const lg = useLg();
+  const [open, setOpen] = useState<number | null>(null);
   return (
     <div className="hidden flex-col gap-4 lg:flex">
       {product.images.map((_, i) => (
-        <Frame key={i} product={product} i={i} priority={i === 0} morph={lg === true} />
+        <Frame
+          key={i}
+          product={product}
+          i={i}
+          priority={i === 0}
+          morph={lg === true}
+          onOpen={setOpen}
+        />
       ))}
+      <Lightbox product={product} start={open} onClose={() => setOpen(null)} />
     </div>
   );
 }
@@ -77,6 +92,7 @@ export function MobileGallery({ product }: { product: Product }) {
   const lg = useLg();
   const ref = useRef<HTMLDivElement>(null);
   const [at, setAt] = useState(0);
+  const [open, setOpen] = useState<number | null>(null);
   const count = product.images.length;
 
   useEffect(() => {
@@ -99,10 +115,24 @@ export function MobileGallery({ product }: { product: Product }) {
       >
         {product.images.map((_, i) => (
           <div key={i} className="w-full shrink-0 snap-center snap-always">
-            <Frame product={product} i={i} priority={i === 0} morph={lg === false} />
+            <Frame
+              product={product}
+              i={i}
+              priority={i === 0}
+              morph={lg === false}
+              onOpen={setOpen}
+            />
           </div>
         ))}
       </div>
+      <Lightbox
+        product={product}
+        start={open}
+        onClose={(i) => {
+          setOpen(null);
+          ref.current!.scrollTo({ left: i * ref.current!.clientWidth, behavior: "instant" });
+        }}
+      />
       <FavoriteButton
         id={product.id}
         name={product.name}
