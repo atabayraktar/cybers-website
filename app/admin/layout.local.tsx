@@ -1,7 +1,7 @@
 import { Shell } from "@/components/admin/Shell";
 
 /**
- * `.server.tsx`: the static build that goes online skips these files, so the panel exists only on
+ * `.local.tsx`: builds that go online skip these files, so the panel exists only on
  * the owner's computer (`npm run dev`, localhost:3000/admin) and never on the public site.
  */
 export const metadata = {

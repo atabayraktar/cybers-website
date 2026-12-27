@@ -1,7 +1,8 @@
 node_modules
 .next
-out
-.firebase
+.open-next
+.wrangler
+.dev.vars*
 next-env.d.ts
 *.tsbuildinfo
 .env*.local

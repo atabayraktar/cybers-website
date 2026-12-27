@@ -11,9 +11,6 @@ type Init =
   | { mode: "demo" }
   | { mode: "error"; message: string };
 
-/** Static hosting has no API routes, so payment can only run in demo mode there. */
-const NO_SERVER = process.env.NEXT_PUBLIC_STATIC_EXPORT === "1";
-
 const PayLogo = () => (
   <Image
     src="/payment/iyzico-ile-ode.svg"
@@ -39,11 +36,10 @@ export function PaymentStep({
   address: AddressInput;
   onDemoPay: () => void;
 }) {
-  const [init, setInit] = useState<Init>({ mode: NO_SERVER ? "demo" : "loading" });
+  const [init, setInit] = useState<Init>({ mode: "loading" });
   const host = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (NO_SERVER) return;
     const ctrl = new AbortController();
     const basketId = `B${Date.now().toString(36)}`;
     savePending({ basketId, ids, address });

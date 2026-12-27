@@ -2,7 +2,7 @@
 
 Website and online shop for cyber's atelier, a handmade ceramics studio run by Ata and Ekin. Every piece is one of a kind, so the shop is built around unique items rather than stock counts.
 
-**Status:** in progress, launching at https://cybers.studio
+**Status:** in progress, live at https://cybers.studio
 
 ## How I built it
 
@@ -23,15 +23,16 @@ Website and online shop for cyber's atelier, a handmade ceramics studio run by A
 
 ## Tech stack
 
-| | |
-|---|---|
-| Framework | Next.js 16 (App Router), React 19 |
-| Language | TypeScript |
-| Styling | Tailwind CSS 4 |
-| Motion | GSAP, Motion, Lenis |
-| State | Zustand |
-| Payments | iyzico |
-| Tooling | Claude Code + my own agent pipeline |
+|           |                                                 |
+| --------- | ----------------------------------------------- |
+| Framework | Next.js 16 (App Router), React 19               |
+| Language  | TypeScript                                      |
+| Styling   | Tailwind CSS 4                                  |
+| Motion    | GSAP, Motion, Lenis                             |
+| State     | Zustand                                         |
+| Payments  | iyzico                                          |
+| Hosting   | Cloudflare Workers (OpenNext), `npm run deploy` |
+| Tooling   | Claude Code + my own agent pipeline             |
 
 ## Running it
 

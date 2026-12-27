@@ -8,7 +8,12 @@ import { useAccount } from "@/lib/store/account";
 import { useCart } from "@/lib/store/cart";
 import { useCatalog } from "@/lib/store/catalog";
 
-type Result = { ok: boolean; basketId?: string; card?: Pick<SavedCard, "brand" | "last4">; message?: string };
+type Result = {
+  ok: boolean;
+  basketId?: string;
+  card?: Pick<SavedCard, "brand" | "last4">;
+  message?: string;
+};
 export type IyzicoState = { status: "idle" | "checking" } | { status: "failed"; message: string };
 
 /**

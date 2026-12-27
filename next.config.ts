@@ -1,8 +1,7 @@
 import type { NextConfig } from "next";
 import widths from "./lib/imageWidths.json";
 
-/** `npm run build:static` (.env.static): plain HTML in out/ for Firebase Hosting, no server. */
-const isStatic = process.env.STATIC_EXPORT === "1";
+const isDev = process.env.NODE_ENV === "development";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
@@ -13,13 +12,30 @@ const nextConfig: NextConfig = {
     remotePatterns: [{ protocol: "https", hostname: "cdn.shopier.app" }],
     imageSizes: widths.imageSizes,
     deviceSizes: widths.deviceSizes,
-    // no server to resize on: scripts/build-images.mjs makes every width at build time
-    ...(isStatic && { loader: "custom" as const, loaderFile: "./lib/imageLoader.ts" }),
+    // online nothing resizes on request: scripts/build-images.mjs makes every width at build time
+    ...(!isDev && { loader: "custom" as const, loaderFile: "./lib/imageLoader.ts" }),
   },
-  env: { NEXT_PUBLIC_STATIC_EXPORT: isStatic ? "1" : "" },
-  // *.server.ts(x) files (iyzico API, proxy, catch-all) need a server; the static build ignores them
-  pageExtensions: isStatic ? ["tsx", "ts"] : ["server.tsx", "server.ts", "tsx", "ts"],
-  ...(isStatic && { output: "export" }),
+  // *.local.ts(x) files (admin panel, proxy) have no login yet: they exist in `next dev` only.
+  pageExtensions: isDev ? ["local.tsx", "local.ts", "tsx", "ts"] : ["tsx", "ts"],
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          { type: "host", value: "cybers.studio" },
+          { type: "header", key: "x-forwarded-proto", value: "http" },
+        ],
+        destination: "https://cybers.studio/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.cybers.studio" }],
+        destination: "https://cybers.studio/:path*",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

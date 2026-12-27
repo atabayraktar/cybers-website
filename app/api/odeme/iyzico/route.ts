@@ -10,7 +10,12 @@ type Body = { ids: string[]; address: AddressInput; basketId: string };
  * from the client. Returns iyzico's form script, or { mode: "demo" } when no keys are configured.
  */
 export async function POST(req: Request) {
-  if (!iyzicoEnabled()) return Response.json({ mode: "demo" });
+  if (!iyzicoEnabled())
+    return Response.json(
+      process.env.NODE_ENV === "development"
+        ? { mode: "demo" }
+        : { mode: "error", message: "Online ödeme henüz açık değil." },
+    );
   const b = (await req.json()) as Body;
   const all = await api.getProducts();
   const items = b.ids

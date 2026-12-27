@@ -1,5 +1,5 @@
-// Runs after the static build. For every picture in public/ writes out/_i/<path>-<width>.webp (the names
-// lib/imageLoader.ts asks for), and the 1200x630 share pictures out/og/*.jpg (share-images.mjs).
+// Runs after the Cloudflare build. For every picture in public/ writes .open-next/assets/_i/<path>-<width>.webp (the names
+// lib/imageLoader.ts asks for), and the 1200x630 share pictures og/*.jpg (share-images.mjs).
 // Results are cached in node_modules/.cache/site-images by content, so later builds only do new pictures.
 import { createHash } from "node:crypto";
 import {
@@ -15,6 +15,7 @@ import { dirname, join } from "node:path";
 import sharp from "sharp";
 import { groupShare, homeShare, productShare, SHARE_VERSION, usable } from "./share-images.mjs";
 
+const OUT = ".open-next/assets";
 const CACHE = "node_modules/.cache/site-images";
 const QUALITY = 78;
 // shared with next.config.ts
@@ -49,7 +50,7 @@ for (const e of readdirSync("public", { recursive: true, withFileTypes: true }))
   jobs.push(async () => {
     const data = readFileSync(src);
     for (const w of [...imageSizes, ...deviceSizes])
-      await cached(`${key(data, `w${w} q${QUALITY}`)}.webp`, `out/_i${base}-${w}.webp`, () =>
+      await cached(`${key(data, `w${w} q${QUALITY}`)}.webp`, `${OUT}/_i${base}-${w}.webp`, () =>
         sharp(data)
           .rotate()
           .resize({ width: w, withoutEnlargement: true })
@@ -64,7 +65,9 @@ const read = (name) => JSON.parse(readFileSync(`content/${name}.json`, "utf8"));
 const products = read("products").filter(usable);
 const bytes = (list) => list.map((p) => readFileSync(`public${p.images[0].src}`));
 const share = (name, parts, make) =>
-  jobs.push(() => cached(`${key(name, SHARE_VERSION, ...parts)}.jpg`, `out/og/${name}.jpg`, make));
+  jobs.push(() =>
+    cached(`${key(name, SHARE_VERSION, ...parts)}.jpg`, `${OUT}/og/${name}.jpg`, make),
+  );
 // newest cut-outs that can still be bought; anything else only when there are too few
 const best = (list) =>
   [...list]

@@ -10,7 +10,7 @@ export function GET(req: Request) {
   return refuse(req) ?? Response.json(get());
 }
 
-/** Runs the same `npm run deploy` as the terminal: static build, then Firebase Hosting. */
+/** Runs the same `npm run deploy` as the terminal: build, then Cloudflare. */
 export function POST(req: Request) {
   const no = refuse(req);
   if (no) return no;
@@ -27,7 +27,7 @@ export function POST(req: Request) {
   let log = "";
   const onData = (chunk: Buffer) => {
     log = (log + chunk.toString()).slice(-4000);
-    const step = /hosting.*(upload|hashing|adding)/i.test(log)
+    const step = /Populating|Uploaded \d+/i.test(log)
       ? "dosyalar yükleniyor"
       : /Generating static|Collecting page/i.test(log)
         ? "sayfalar oluşturuluyor"
@@ -42,7 +42,7 @@ export function POST(req: Request) {
     store.cybersPublish = {
       state: "error",
       step: login
-        ? "Firebase girişi gerekiyor. Terminalde şunu çalıştır: npx firebase-tools login"
+        ? "Cloudflare girişi gerekiyor. Terminalde şunu çalıştır: npx wrangler login"
         : "Yayınlanamadı. Ayrıntı, npm run dev'in çalıştığı terminalde.",
     };
   };
