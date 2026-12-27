@@ -7,26 +7,40 @@ import { productSlot } from "@/lib/theme/slots";
 
 const ZOOM = 2.5;
 const MAX = 4;
+/** How far a drag has to go to turn to the next photo, px. */
+const TURN = 60;
 
-/** One photo: tap to zoom at that spot, drag to look around, pinch or wheel for anything between. */
+/**
+ * One photo: tap to zoom at that spot, drag to look around, pinch or wheel for anything between.
+ * Unzoomed, a mouse drag swipes the row (touch scrolls it natively); zoomed, a drag past the edge turns.
+ */
 function Slide({
   src,
   alt,
   active,
   zoomed,
   onZoom,
+  onDrag,
+  onDrop,
+  onTurn,
 }: {
   src: string;
   alt: string;
   active: boolean;
   zoomed: boolean;
   onZoom: (on: boolean) => void;
+  onDrag: (dx: number) => void;
+  onDrop: () => void;
+  onTurn: (by: 1 | -1) => void;
 }) {
   const box = useRef<HTMLDivElement>(null);
   const img = useRef<HTMLDivElement>(null);
   const view = useRef({ k: 1, x: 0, y: 0 });
   const fingers = useRef(new Map<number, { x: number; y: number }>());
   const moved = useRef(false);
+  const dragging = useRef(false);
+  /** How far the zoomed photo was pulled past its left or right edge, px. */
+  const past = useRef(0);
 
   const show = (k: number, x: number, y: number, smooth: boolean) => {
     const { clientWidth: w, clientHeight: h } = box.current!;
@@ -50,8 +64,10 @@ function Slide({
     show(k, px - ((px - v.x) * k) / v.k, py - ((py - v.y) * k) / v.k, smooth);
   };
   const latest = useRef(zoomAt);
+  const pan = useRef(show);
   useEffect(() => {
     latest.current = zoomAt;
+    pan.current = show;
   });
 
   useEffect(() => {
@@ -63,7 +79,14 @@ function Slide({
     const el = box.current!;
     // not passive: a trackpad pinch must not zoom the whole page
     const wheel = (e: WheelEvent) => {
-      if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+      // sideways: the row scrolls by itself, or the zoomed photo moves
+      if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
+        const v = view.current;
+        if (v.k <= 1.01) return;
+        e.preventDefault();
+        pan.current(v.k, v.x - e.deltaX, v.y - e.deltaY, false);
+        return;
+      }
       e.preventDefault();
       const speed = e.ctrlKey ? 0.01 : 0.002;
       latest.current(view.current.k * Math.exp(-e.deltaY * speed), e.clientX, e.clientY, false);
@@ -74,7 +97,10 @@ function Slide({
 
   const down = (e: React.PointerEvent) => {
     if (e.button) return;
-    if (!fingers.current.size) moved.current = false;
+    if (!fingers.current.size) {
+      moved.current = false;
+      past.current = 0;
+    }
     fingers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (zoomed || fingers.current.size > 1) box.current!.setPointerCapture(e.pointerId);
   };
@@ -86,6 +112,7 @@ function Slide({
     moved.current = true;
     const v = view.current;
     if (other) {
+      past.current = 0;
       const before = Math.hypot(was.x - other.x, was.y - other.y);
       const after = Math.hypot(e.clientX - other.x, e.clientY - other.y);
       zoomAt(
@@ -94,11 +121,30 @@ function Slide({
         (e.clientY + other.y) / 2,
         false,
       );
-    } else if (v.k > 1) show(v.k, v.x + e.clientX - was.x, v.y + e.clientY - was.y, false);
+    } else if (v.k > 1.01) {
+      const x = v.x + e.clientX - was.x;
+      show(v.k, x, v.y + e.clientY - was.y, false);
+      const extra = x - view.current.x;
+      past.current = extra ? past.current + extra : 0;
+    } else if (e.pointerType === "mouse") {
+      if (!dragging.current) box.current!.setPointerCapture(e.pointerId);
+      dragging.current = true;
+      onDrag(e.clientX - was.x);
+    }
     fingers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
   };
   const up = (e: React.PointerEvent) => {
-    if (!fingers.current.delete(e.pointerId) || moved.current || e.type !== "pointerup") return;
+    if (!fingers.current.delete(e.pointerId)) return;
+    if (dragging.current) {
+      dragging.current = false;
+      onDrop();
+      return;
+    }
+    if (e.type !== "pointerup") return;
+    if (moved.current) {
+      if (Math.abs(past.current) > TURN) onTurn(past.current < 0 ? 1 : -1);
+      return;
+    }
     zoomAt(view.current.k > 1.01 ? 1 : ZOOM, e.clientX, e.clientY, true);
   };
 
@@ -167,6 +213,31 @@ export function Lightbox({
     const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
     el.scrollTo({ left: i * el.clientWidth, behavior: calm ? "instant" : "smooth" });
   };
+  // mouse swipe: the row follows the pointer without snapping, then glides to a photo
+  const swipe = useRef<{ from: number; dx: number } | null>(null);
+  const settle = useRef(0);
+  useEffect(() => () => clearTimeout(settle.current), []);
+  const drag = (dx: number) => {
+    const el = row.current!;
+    if (!swipe.current) {
+      clearTimeout(settle.current);
+      swipe.current = { from: Math.round(el.scrollLeft / Math.max(1, el.clientWidth)), dx: 0 };
+      el.style.scrollSnapType = "none";
+    }
+    swipe.current.dx += dx;
+    el.scrollLeft -= dx;
+  };
+  const drop = () => {
+    const s = swipe.current;
+    if (!s) return;
+    swipe.current = null;
+    const to = s.from + (Math.abs(s.dx) > TURN ? (s.dx < 0 ? 1 : -1) : 0);
+    go(Math.min(count - 1, Math.max(0, to)));
+    // snapping back on mid-glide would make the row jump
+    settle.current = window.setTimeout(() => {
+      row.current?.style.removeProperty("scroll-snap-type");
+    }, 700);
+  };
   const close = () => {
     setZoomed(false);
     onClose(at);
@@ -211,6 +282,9 @@ export function Lightbox({
               active={open && i === at}
               zoomed={zoomed && i === at}
               onZoom={setZoomed}
+              onDrag={drag}
+              onDrop={drop}
+              onTurn={(by) => go(i + by)}
             />
           ))}
       </div>

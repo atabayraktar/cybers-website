@@ -88,6 +88,7 @@
 
 @theme inline {
   --font-display: var(--font-display-face), ui-serif, Georgia, serif;
+  --font-name: var(--font-name-face), var(--font-display-face), ui-serif, serif;
   --font-sans: var(--font-sans-face), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-mono-face), ui-monospace, monospace;
   --color-page: var(--page-bg);

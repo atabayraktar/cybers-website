@@ -70,6 +70,17 @@ describe("shuffle", () => {
     new Function("document", themeScript)({ documentElement: root });
     expect(Number(root.dataset.seed)).not.toBeNaN();
   });
+  it("inline script survives the Cloudflare bundler's __name wrapper", () => {
+    // same wrapping the bundler does to inner functions
+    const bundled = themeScript.replace(
+      /(rand\s*=\s*)(\(\)\s*=>\s*\{[\s\S]*?4294967296;?\s*\})/,
+      '$1__name($2, "rand")',
+    );
+    expect(bundled).toContain('"rand")');
+    const root = { style: { setProperty() {} }, dataset: {} as Record<string, string> };
+    new Function("document", bundled)({ documentElement: root });
+    expect(root.dataset.seed).toBeDefined();
+  });
 });
 
 describe("mulberry32", () => {

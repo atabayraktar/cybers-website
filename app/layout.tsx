@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Geist, Geist_Mono } from "next/font/google";
+import { Corben, Fraunces, Geist, Geist_Mono } from "next/font/google";
 import { BRAND, HOME_DESCRIPTION, HOME_TITLE, share } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 import { PAGE_BG } from "@/lib/theme/palette";
@@ -11,6 +11,13 @@ const display = Fraunces({
   axes: ["SOFT", "WONK"],
   style: "normal",
   variable: "--font-display-face",
+  display: "swap",
+});
+/** Product names: the closest free match to the logo's lettering that has every Turkish letter. */
+const name = Corben({
+  weight: "700",
+  subsets: ["latin", "latin-ext"],
+  variable: "--font-name-face",
   display: "swap",
 });
 const sans = Geist({
@@ -41,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="tr"
-      className={`${display.variable} ${sans.variable} ${mono.variable}`}
+      className={`${display.variable} ${name.variable} ${sans.variable} ${mono.variable}`}
       suppressHydrationWarning
     >
       <head>

@@ -32,7 +32,7 @@ export function OrderSummary({ products }: { products: Product[] }) {
                 className={`aspect-4/5 w-14 rounded-(--r) ${p.images[0]?.transparent === false ? "object-cover" : "object-contain"}`}
               />
             </ViewTransition>
-            <span className="flex-1">{p.name}</span>
+            <span className="flex-1 font-name font-bold">{p.name}</span>
             <span className="whitespace-nowrap text-base font-bold">{formatTL(p.price)}</span>
           </li>
         ))}

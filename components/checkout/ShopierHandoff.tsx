@@ -46,7 +46,7 @@ export function ShopierHandoff() {
               />
             )}
             <div className="min-w-0 flex-1 basis-40 font-mono text-sm">
-              <p className="break-words">{p.name}</p>
+              <p className="font-name font-bold break-words">{p.name}</p>
               <p className="mt-1 font-bold">{formatTL(p.price)}</p>
             </div>
             <Button

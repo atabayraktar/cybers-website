@@ -35,7 +35,7 @@ export function OrdersTab() {
                 {new Date(o.createdAt).toLocaleDateString("tr-TR")} · {formatTL(o.total)}
               </span>
             </div>
-            <ul className="flex flex-col gap-1 font-bold">
+            <ul className="flex flex-col gap-1 font-name font-bold">
               {o.items.map((item, j) => (
                 <li key={item.productId} style={{ color: color(before + j) }}>
                   {item.name}

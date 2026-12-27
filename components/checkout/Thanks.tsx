@@ -56,7 +56,7 @@ export function Thanks({ orderId, failed }: { orderId?: string; failed?: boolean
           <ul>
             {order.items.map((i) => (
               <li key={i.productId}>
-                {i.name} · {formatTL(i.price)}
+                <span className="font-name font-bold">{i.name}</span> · {formatTL(i.price)}
               </li>
             ))}
           </ul>

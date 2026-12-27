@@ -54,7 +54,7 @@ export function CartView() {
             <span className="flex min-w-0 flex-1 flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
               <Link
                 href={`/shop/${p.slug}`}
-                className="py-1 underline-offset-4 hover:underline focus-visible:underline"
+                className="py-1 font-name font-bold underline-offset-4 hover:underline focus-visible:underline"
               >
                 {p.name}
               </Link>

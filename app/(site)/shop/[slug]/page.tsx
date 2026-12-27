@@ -89,7 +89,7 @@ export default async function Page({ params }: Params) {
             </nav>
             <h1
               style={{ color: productColor(p.id) }}
-              className="font-display text-[clamp(2rem,4vw,3.5rem)] leading-none"
+              className="font-name text-[clamp(1.75rem,3.2vw,3rem)] leading-[1.1] font-bold"
             >
               <ScrambleText text={p.name} />
             </h1>

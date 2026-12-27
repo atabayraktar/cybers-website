@@ -93,7 +93,7 @@ export function CartDropdown() {
               </ViewTransition>
               <Link
                 href={`/shop/${p.slug}`}
-                className="min-w-0 flex-1 truncate py-3 underline-offset-4 hover:underline focus-visible:underline"
+                className="min-w-0 flex-1 truncate py-3 font-name font-bold underline-offset-4 hover:underline focus-visible:underline"
               >
                 {p.name}
               </Link>
