@@ -1,11 +1,14 @@
-import type { DeliveryMethod } from "@/lib/cart/calc";
 import type { AddressInput } from "./validate";
 
 /**
  * The checkout the shopper left for iyzico's form. Kept in sessionStorage so the result page can
  * turn it into an order after iyzico redirects back. No card data is ever stored.
  */
-export type Pending = { basketId: string; ids: string[]; address: AddressInput; method: DeliveryMethod };
+export type Pending = {
+  basketId: string;
+  ids: string[];
+  address: AddressInput;
+};
 
 const KEY = "cybers-pending-checkout";
 

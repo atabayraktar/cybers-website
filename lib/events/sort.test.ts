@@ -28,5 +28,6 @@ describe("sortEvents", () => {
   it("handles empty and detects past", () => {
     expect(sortEvents([], now)).toEqual([]);
     expect(isPast(ev("x", "2026-01-01"), now)).toBe(true);
+    expect(isPast({ ...ev("x", "2026-01-01"), time: "" }, now)).toBe(true);
   });
 });

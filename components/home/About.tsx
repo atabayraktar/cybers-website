@@ -1,13 +1,10 @@
-import type { ComponentType } from "react";
 import { Logo } from "@/components/layout/Logo";
 import { CatPaw } from "@/components/stickers/CatPaw";
 import { HandbuiltBadge } from "@/components/stickers/HandbuiltBadge";
 import { PixelHeart } from "@/components/stickers/PixelHeart";
-import { Burst } from "@/components/stickers/Burst";
 import { Scatter } from "@/components/stickers/Scatter";
 import { Smiley } from "@/components/stickers/Smiley";
-import { Star } from "@/components/stickers/Star";
-import { CatCutout, PersonCutout } from "@/components/ui/Cutout";
+import { Cutout } from "@/components/ui/Cutout";
 import type { SiteContent } from "@/lib/api/types";
 import { pickSlots } from "@/lib/theme/slots";
 import { NoteCard } from "./NoteCard";
@@ -19,28 +16,30 @@ type Box = readonly [number, number, number];
 type Piece = { id: string; m: Box; t: Box; d: Box; speed: number; spin: number; z: number };
 
 const PIECES: Piece[] = [
-  { id: "note0", m: [3, 8, 54], t: [41, 6, 26], d: [36, 15, 20], speed: 0.12, spin: -3, z: 40 },
-  { id: "ata", m: [1, 15, 47], t: [8, 13, 34], d: [13, 24, 28], speed: -0.1, spin: 1, z: 20 },
-  { id: "ekin", m: [51, 32, 47], t: [54, 30, 34], d: [56, 41, 28], speed: 0.15, spin: -1.5, z: 20 },
-  { id: "edi", m: [4, 47, 21], t: [7, 46, 14], d: [11, 58, 11], speed: 0.2, spin: 3, z: 30 },
-  { id: "note1", m: [41, 55, 57], t: [71, 57, 26], d: [76, 38, 20], speed: -0.08, spin: 3, z: 40 },
-  { id: "budu", m: [38, 69, 17], t: [52, 66, 12], d: [44, 69, 9], speed: 0.18, spin: -3, z: 30 },
-  { id: "minike", m: [78, 78, 19], t: [77, 80, 14], d: [84, 80, 11], speed: -0.15, spin: 2, z: 30 },
-  // shared note: under Ata and Ekin
-  { id: "note2", m: [10, 86, 58], t: [21, 75, 31], d: [39, 80, 22], speed: 0.06, spin: -2, z: 40 },
+  { id: "ata", m: [1, 10, 47], t: [8, 13, 34], d: [13, 20, 28], speed: -0.1, spin: 1, z: 20 },
+  { id: "ekin", m: [51, 27, 47], t: [54, 30, 34], d: [56, 36, 28], speed: 0.15, spin: -1.5, z: 20 },
+  // the three cats cover the same area; Edi lies down, so the box is wider
+  { id: "edi", m: [3, 42, 32], t: [1, 41, 22], d: [7, 57, 18], speed: 0.1, spin: 3, z: 30 },
+  // side by side, same speed so they stay a pair
+  { id: "budu", m: [46, 53, 23], t: [58, 61, 16], d: [68, 72, 13], speed: 0.1, spin: -3, z: 30 },
+  {
+    id: "minike",
+    m: [73, 53.5, 23],
+    t: [77, 61.5, 16],
+    d: [83, 72.5, 13],
+    speed: 0.1,
+    spin: 2,
+    z: 30,
+  },
+  // about the atelier: under everyone, with room below for a longer text
+  { id: "about", m: [8, 68, 84], t: [8, 71, 46], d: [32, 70, 30], speed: 0.06, spin: -2, z: 40 },
   // atelier postcards: top right, and left under the cat
-  { id: "card0", m: [57, 13, 40], t: [69, 6, 26], d: [66, 7, 21], speed: 0.1, spin: 2, z: 25 },
-  { id: "card1", m: [2, 59, 38], t: [23, 50, 24], d: [3, 74, 20], speed: -0.12, spin: -2, z: 25 },
+  { id: "card0", m: [57, 11, 40], t: [69, 6, 26], d: [66, 7, 21], speed: 0.1, spin: 2, z: 25 },
+  { id: "card1", m: [2, 51, 38], t: [23, 51, 24], d: [3, 73, 20], speed: -0.12, spin: -2, z: 25 },
 ];
 
 /** Rotation of the two atelier postcards. */
 const CARD_TILTS = [4, -5];
-const NOTE_STICKERS: ComponentType<{
-  size?: number;
-  angle?: number;
-  className?: string;
-  color?: string;
-}>[] = [Star, Burst, PixelHeart];
 
 function Slot({ p, children }: { p: Piece; children: React.ReactNode }) {
   const style = {
@@ -67,14 +66,22 @@ function Slot({ p, children }: { p: Piece; children: React.ReactNode }) {
   );
 }
 
-const tag =
-  "absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap px-2 py-0.5 font-mono text-xs sm:text-sm";
+function NameTag({ slot, children }: { slot: number; children: string }) {
+  return (
+    <span
+      style={{ background: `var(--c-${slot})`, color: `var(--c-${slot}-on)` }}
+      className="absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap px-2 py-0.5 font-mono text-xs sm:text-sm"
+    >
+      {children}
+    </span>
+  );
+}
 
 export function About({
-  notes,
+  about,
   postcards,
 }: {
-  notes: SiteContent["aboutNotes"];
+  about: SiteContent["about"];
   postcards: SiteContent["postcards"];
 }) {
   const piece = (id: string) => PIECES.find((p) => p.id === id)!;
@@ -84,7 +91,7 @@ export function About({
       id="hakkimizda"
       data-section="hakkimizda"
       data-surface-on="#fff"
-      className="relative h-[max(170svh,350vw)] overflow-x-clip bg-brand text-white sm:h-[max(130svh,165vw)] lg:h-[max(200svh,115vw)]"
+      className="relative h-[max(160svh,320vw)] overflow-x-clip bg-brand text-white sm:h-[max(125svh,160vw)] lg:h-[max(200svh,115vw)]"
     >
       <Parallax>
         <div className="pointer-events-none sticky top-0 z-0 flex h-dvh flex-col items-center justify-center gap-4">
@@ -93,48 +100,35 @@ export function About({
         </div>
         <div className="pointer-events-none absolute inset-0 z-10">
           <Slot p={piece("ata")}>
-            <PersonCutout who="ata" color={`var(--c-${s0})`} />
-            <span
-              style={{ background: `var(--c-${s2})`, color: `var(--c-${s2}-on)` }}
-              className={tag}
-            >
-              Ata
-            </span>
+            <Cutout who="ata" />
+            <NameTag slot={s2}>Ata</NameTag>
           </Slot>
           <Slot p={piece("ekin")}>
-            <PersonCutout who="ekin" color={`var(--c-${s1})`} />
-            <span
-              style={{ background: `var(--c-${s3})`, color: `var(--c-${s3}-on)` }}
-              className={tag}
-            >
-              Ekin
-            </span>
+            <Cutout who="ekin" />
+            <NameTag slot={s3}>Ekin</NameTag>
           </Slot>
           <Slot p={piece("edi")}>
-            <CatCutout cat="edi" />
+            <Cutout who="edi" />
+            <NameTag slot={s0}>Edi</NameTag>
           </Slot>
           <Slot p={piece("budu")}>
-            <CatCutout cat="budu" />
+            <Cutout who="budu" />
+            <NameTag slot={s1}>Büdü</NameTag>
           </Slot>
           <Slot p={piece("minike")}>
-            <CatCutout cat="minike" />
+            <Cutout who="minike" />
+            <NameTag slot={s4}>Minike</NameTag>
           </Slot>
           {postcards.slice(0, 2).map((c, i) => (
             <Slot key={i} p={piece(`card${i}`)}>
               <Postcard {...c} tilt={CARD_TILTS[i]} slot={[s4, s3][i]} />
             </Slot>
           ))}
-          {notes.slice(0, 3).map((n, i) => (
-            <Slot key={i} p={piece(`note${i}`)}>
-              <NoteCard
-                who={n.who}
-                text={n.text}
-                index={i}
-                slot={[s2, s3, s4][i]}
-                sticker={NOTE_STICKERS[i]}
-              />
+          {about.text && (
+            <Slot p={piece("about")}>
+              <NoteCard title={about.title} text={about.text} slot={s2} />
             </Slot>
-          ))}
+          )}
           <Scatter
             pinned
             spots={[

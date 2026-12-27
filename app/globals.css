@@ -540,11 +540,10 @@ html[data-landed] [data-side-nav] {
     linear-gradient(to bottom, rgb(0 0 0 / 0.1) 0 2.4rem, transparent 2.4rem);
 }
 
-/* Cut-out photo silhouettes: thick white die-cut border + soft shadow. */
+/* Drawn portraits: the white die-cut border is baked into the image, only the soft shadow is a filter. */
 .cutout {
   display: block;
   overflow: visible;
-  /* the white outline is drawn in the SVG (Cutout.tsx Outline); only the soft shadow stays a filter */
   filter: drop-shadow(0 10px 14px rgb(0 0 0 / 0.3));
 }
 

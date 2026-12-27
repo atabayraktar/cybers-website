@@ -1,5 +1,4 @@
 import { describe, expect, it } from "vitest";
-import { deliveryFee } from "@/lib/cart/calc";
 import { detectBrand, toRetained, validateCard } from "./card";
 import { validateAddress, emptyAddress } from "./validate";
 
@@ -29,11 +28,6 @@ describe("card retention (G13)", () => {
 });
 
 describe("checkout rules", () => {
-  it("standard shipping is free from 1500 TL, express never", () => {
-    expect(deliveryFee(1500, "standard")).toBe(0);
-    expect(deliveryFee(500, "standard")).toBe(90);
-    expect(deliveryFee(1500, "express")).toBe(190);
-  });
   it("validates addresses in Turkish", () => {
     expect(validateAddress(emptyAddress).fullName).toMatch(/gerekli/);
     expect(

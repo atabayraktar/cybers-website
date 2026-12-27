@@ -2,7 +2,6 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
-import type { DeliveryMethod } from "@/lib/cart/calc";
 import { savePending } from "@/lib/checkout/pending";
 import type { AddressInput } from "@/lib/checkout/validate";
 
@@ -34,12 +33,10 @@ const PayLogo = () => (
 export function PaymentStep({
   ids,
   address,
-  method,
   onDemoPay,
 }: {
   ids: string[];
   address: AddressInput;
-  method: DeliveryMethod;
   onDemoPay: () => void;
 }) {
   const [init, setInit] = useState<Init>({ mode: NO_SERVER ? "demo" : "loading" });
@@ -49,11 +46,11 @@ export function PaymentStep({
     if (NO_SERVER) return;
     const ctrl = new AbortController();
     const basketId = `B${Date.now().toString(36)}`;
-    savePending({ basketId, ids, address, method });
+    savePending({ basketId, ids, address });
     fetch("/api/odeme/iyzico", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ids, address, method, basketId }),
+      body: JSON.stringify({ ids, address, basketId }),
       signal: ctrl.signal,
     })
       .then((r) => r.json() as Promise<Init>)
@@ -63,7 +60,7 @@ export function PaymentStep({
           setInit({ mode: "error", message: e instanceof Error ? e.message : "Bağlantı hatası." });
       });
     return () => ctrl.abort();
-  }, [ids, address, method]);
+  }, [ids, address]);
 
   useEffect(() => {
     if (init.mode !== "iyzico" || !host.current) return;

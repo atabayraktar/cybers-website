@@ -13,7 +13,7 @@ const seller = sellerRows()
   .map(([k, v]) => `${k}: ${v}`)
   .join("\n");
 
-const shipping = `Siparişler ${DELIVERY.dispatch} içinde ${DELIVERY.carrier} ile kargoya verilir. Kargoya verildikten sonra tahmini teslim süresi: standart kargo ${DELIVERY.standard}, hızlı kargo ${DELIVERY.express}. Teslimat her durumda siparişten itibaren en geç 30 gün içinde yapılır.`;
+const shipping = `Siparişler ${DELIVERY.dispatch} içinde ${DELIVERY.carrier} ile kargoya verilir. Kargoya verildikten sonra tahmini teslim süresi ${DELIVERY.standard}. Teslimat her durumda siparişten itibaren en geç 30 gün içinde yapılır.`;
 const fees =
   "Kargo ücreti ve varsa ücretsiz kargo koşulu, ödemeden önce teslimat adımında ve sipariş özetinde gösterilir.";
 const withdrawal =

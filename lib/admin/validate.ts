@@ -21,7 +21,7 @@ export function findProblem(d: AdminData): string | null {
     if (Number.isNaN(Date.parse(`${e.date}T00:00:00`))) return `${e.title}: tarih seç.`;
   }
   const s = d.site.shipping;
-  if ([s.freeFrom, s.standard, s.express].some((n) => !Number.isFinite(n) || n < 0))
+  if ([s.freeFrom, s.standard].some((n) => !Number.isFinite(n) || n < 0))
     return "Kargo ücretlerinden biri geçersiz.";
   return null;
 }

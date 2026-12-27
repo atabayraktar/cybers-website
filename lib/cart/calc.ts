@@ -9,8 +9,3 @@ export const freeShippingRemaining = (sub: number) => Math.max(0, FREE_SHIPPING_
 export const shippingFee = (sub: number) =>
   sub === 0 || isFreeShipping(sub) ? 0 : STANDARD_SHIPPING;
 export const formatTL = (n: number) => `${n.toLocaleString("tr-TR")} TL`;
-
-export const EXPRESS_SHIPPING = site.shipping.express;
-export type DeliveryMethod = "standard" | "express";
-export const deliveryFee = (sub: number, method: DeliveryMethod) =>
-  sub === 0 ? 0 : method === "express" ? EXPRESS_SHIPPING : shippingFee(sub);

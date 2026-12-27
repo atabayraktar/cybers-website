@@ -36,7 +36,7 @@ export default async function Home() {
       />
       <Hero images={content.heroImages} />
       <Showcase products={showcase} />
-      <About notes={content.aboutNotes} postcards={content.postcards} />
+      <About about={content.about} postcards={content.postcards} />
       <Events events={events} />
       <Contact />
     </>

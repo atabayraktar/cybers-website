@@ -65,7 +65,7 @@ export type SiteContent = {
   infoBar: string[];
   heroImages: { src: string; alt: string }[];
   showcaseProductIds: string[];
-  aboutNotes: { who: string; text: string }[];
+  about: SiteData["about"];
   postcards: Postcard[];
 };
 /** Empty `src`: the postcard shows its placeholder. */
@@ -76,11 +76,12 @@ export type SiteData = {
   infoBar: { id: string; text: string; on: boolean }[];
   heroImages: { src: string; alt: string }[];
   showcaseIds: string[];
-  notes: { who: string; text: string }[];
+  /** The paper card in the about section. */
+  about: { title: string; text: string };
   postcards: Postcard[];
   texts: { footer: string; noEvents: string; care: string };
   socials: { label: SocialName; handle: string; href: string }[];
-  shipping: { freeFrom: number; standard: number; express: number };
+  shipping: { freeFrom: number; standard: number };
   seller: Record<
     | "name"
     | "brand"
@@ -96,7 +97,7 @@ export type SiteData = {
     | "returnAddress",
     string
   >;
-  delivery: Record<"carrier" | "returnCarrier" | "dispatch" | "standard" | "express", string>;
+  delivery: Record<"carrier" | "returnCarrier" | "dispatch" | "standard", string>;
 };
 
 export interface Api {

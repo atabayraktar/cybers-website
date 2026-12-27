@@ -1,9 +1,9 @@
 import { api } from "@/lib/api";
-import { deliveryFee, subtotal, type DeliveryMethod } from "@/lib/cart/calc";
+import { shippingFee, subtotal } from "@/lib/cart/calc";
 import type { AddressInput } from "@/lib/checkout/validate";
 import { iyzicoEnabled, initCheckoutForm, price } from "@/lib/payment/iyzico";
 
-type Body = { ids: string[]; address: AddressInput; method: DeliveryMethod; basketId: string };
+type Body = { ids: string[]; address: AddressInput; basketId: string };
 
 /**
  * Starts an iyzico Checkout Form for the cart. Prices are taken from the catalogue here, never
@@ -19,7 +19,7 @@ export async function POST(req: Request) {
   if (!items.length || items.length !== b.ids.length)
     return Response.json({ mode: "error", message: "Sepetteki bir ürün artık satışta değil." });
   const sub = subtotal(items.map((p) => p.price));
-  const fee = deliveryFee(sub, b.method === "express" ? "express" : "standard");
+  const fee = shippingFee(sub);
   const a = b.address;
   const [name, ...rest] = a.fullName.trim().split(/\s+/);
   const place = `${a.line}, ${a.district}`;

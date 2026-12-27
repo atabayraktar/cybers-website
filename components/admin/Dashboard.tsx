@@ -15,8 +15,7 @@ function todo({ site, events, products }: AdminData): { text: string; href: stri
   const holes = (v: string[]) => v.filter(hole).length;
   const bar = holes(site.infoBar.filter((i) => i.on).map((i) => i.text));
   add(bar, `bilgi çubuğunda ${bar} taslak yazı var`, "/admin/anasayfa");
-  const notes = holes(site.notes.map((n) => n.text));
-  add(notes, `hakkımızda notlarından ${notes} tanesi boş`, "/admin/anasayfa");
+  add(holes([site.about.text]), "atölye hakkında yazısı eksik", "/admin/anasayfa");
   const cards = site.postcards.filter((c) => !c.src || hole(c.caption)).length;
   add(cards, `${cards} atölye kartında fotoğraf ya da yazı eksik`, "/admin/anasayfa");
   const gone = site.showcaseIds.filter((id) => {

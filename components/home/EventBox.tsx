@@ -85,14 +85,13 @@ export function EventBox({
           "--fg-h": `var(--c-${hover}-on)`,
         } as React.CSSProperties
       }
-      /* past events: no hover at all (no `group`, so the inner group-hover motion stays off too), just faded */
-      className={`relative min-w-0 overflow-hidden border-b-2 border-ink bg-(--bg) px-(--gutter) py-6 text-(--fg) cols:border-l-2 cols:p-8 cols:max-lg:first:border-l-0 ${rowStart ? "lg:-ml-(--lane) lg:border-l-0! lg:pl-[calc(var(--lane)+2rem)]!" : ""} ${past ? "opacity-50 grayscale" : "group transition-[background-color,color] duration-300 hover:bg-(--bg-h) hover:text-(--fg-h)"}`}
+      className={`group relative min-w-0 overflow-hidden border-b-2 border-ink bg-(--bg) px-(--gutter) py-6 text-(--fg) cols:border-l-2 cols:p-8 cols:max-lg:first:border-l-0 ${rowStart ? "lg:-ml-(--lane) lg:border-l-0! lg:pl-[calc(var(--lane)+2rem)]!" : ""} transition-[background-color,color] duration-300 hover:bg-(--bg-h) hover:text-(--fg-h)`}
     >
-      {past && (
+      {!past && (
         <span
           className={`absolute ${flip ? "right-3" : "left-3"} top-4 z-20 cols:left-auto cols:right-4 rotate-6 bg-ink px-2.5 py-1.5 font-mono text-xs text-white`}
         >
-          <ScrambleText text="geçti" trigger="inView" />
+          <ScrambleText text="yakında" trigger="inView" />
         </span>
       )}
       {/* rows: photo and text side by side, alternating; `cols`: photo on top */}
@@ -116,7 +115,7 @@ export function EventBox({
             <ScrambleText text={when} trigger="inView" />
           </p>
           <div className="transition-transform delay-75 duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:translate-x-1">
-            <p className="mt-1">{e.location}</p>
+            {e.location && <p className="mt-1">{e.location}</p>}
             <p className="mt-2 max-w-prose">{e.description}</p>
           </div>
           {!past && (

@@ -1,19 +1,13 @@
 import Image from "next/image";
 import { ViewTransition } from "react";
 import { productSlot } from "@/lib/theme/slots";
-import { deliveryFee, formatTL, subtotal, type DeliveryMethod } from "@/lib/cart/calc";
+import { formatTL, shippingFee, subtotal } from "@/lib/cart/calc";
 import type { Product } from "@/lib/api/types";
 
 /** TODO polish: images slide in as steps complete. */
-export function OrderSummary({
-  products,
-  method,
-}: {
-  products: Product[];
-  method: DeliveryMethod;
-}) {
+export function OrderSummary({ products }: { products: Product[] }) {
   const sub = subtotal(products.map((p) => p.price));
-  const fee = deliveryFee(sub, method);
+  const fee = shippingFee(sub);
   return (
     <aside
       aria-label="Sipariş özeti"

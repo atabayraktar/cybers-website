@@ -23,11 +23,9 @@ const DELIVERY: [keyof SiteData["delivery"], string][] = [
   ["returnCarrier", "iade kargo firması ve anlaşma kodu"],
   ["dispatch", "kargoya veriliş süresi"],
   ["standard", "standart teslim süresi"],
-  ["express", "hızlı teslim süresi"],
 ];
 const FEES: [keyof SiteData["shipping"], string][] = [
   ["standard", "standart kargo (TL)"],
-  ["express", "hızlı kargo (TL)"],
   ["freeFrom", "kaç TL'den sonra bedava"],
 ];
 

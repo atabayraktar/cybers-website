@@ -19,7 +19,7 @@ export function HomeEditor() {
     <div className="grid items-start gap-6 2xl:grid-cols-2">
       <InfoBar items={site.infoBar} />
       <Showcase ids={site.showcaseIds} />
-      <Notes notes={site.notes} />
+      <About about={site.about} />
       <Postcards cards={site.postcards} />
       <Hero images={site.heroImages} />
       <Texts texts={site.texts} />
@@ -177,17 +177,12 @@ function Thumb({
   );
 }
 
-function Notes({ notes }: { notes: SiteData["notes"] }) {
+function About({ about }: { about: SiteData["about"] }) {
+  const set = (v: Partial<SiteData["about"]>) => patch({ about: { ...about, ...v } });
   return (
-    <Box title="hakkımızda notları" hint="defter kâğıdı kartlar" color={pastel(2)}>
-      {notes.map((n, i) => (
-        <Area
-          key={i}
-          label={n.who}
-          value={n.text}
-          onChange={(e) => patch({ notes: swap(notes, i, { text: e.target.value }) })}
-        />
-      ))}
+    <Box title="atölye hakkında" hint="hakkımızda bölümündeki defter kâğıdı" color={pastel(2)}>
+      <Field label="başlık" value={about.title} onChange={(e) => set({ title: e.target.value })} />
+      <Area label="yazı" value={about.text} onChange={(e) => set({ text: e.target.value })} />
     </Box>
   );
 }

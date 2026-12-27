@@ -48,8 +48,10 @@ export function EventsEditor() {
               >
                 <h2 className="min-w-0 truncate font-display text-xl">{e.title || "adsız"}</h2>
                 <span className="flex shrink-0 items-center gap-2">
-                  {e.date && isPast(e) && (
-                    <span className="bg-ink px-2 py-1 font-mono text-[11px] text-white">geçti</span>
+                  {e.date && !isPast(e) && (
+                    <span className="bg-ink px-2 py-1 font-mono text-[11px] text-white">
+                      yakında
+                    </span>
                   )}
                   <IconButton
                     icon="trash"
@@ -68,7 +70,7 @@ export function EventsEditor() {
                 />
                 <Field
                   type="date"
-                  label="tarih"
+                  label="tarih (ileri tarihse yakında yazar)"
                   value={e.date}
                   onChange={(x) => set({ date: x.target.value })}
                 />

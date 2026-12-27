@@ -38,7 +38,6 @@ export function useIyzicoResult(token: string | undefined): IyzicoState {
       const order = buildOrder({
         products,
         address: pending.address,
-        method: pending.method,
         card: r.card,
         count: useAccount.getState().orders.length,
       });

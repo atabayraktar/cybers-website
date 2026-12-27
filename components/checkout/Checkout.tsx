@@ -3,7 +3,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { EmptyCart } from "@/components/cart/EmptyCart";
 import { Button } from "@/components/ui/Button";
-import { deliveryFee, subtotal, type DeliveryMethod } from "@/lib/cart/calc";
+import { formatTL, shippingFee, subtotal } from "@/lib/cart/calc";
 import { buildOrder } from "@/lib/checkout/order";
 import type { AddressInput } from "@/lib/checkout/validate";
 import { useAccount } from "@/lib/store/account";
@@ -32,7 +32,6 @@ export function Checkout() {
   const [open, setOpen] = useState<StepId>("info");
   const [done, setDone] = useState<StepId[]>([]);
   const [address, setAddress] = useState<AddressInput | null>(null);
-  const [method, setMethod] = useState<DeliveryMethod>("standard");
   const [placing, setPlacing] = useState(false);
 
   if (!hydrated || placing)
@@ -50,7 +49,8 @@ export function Checkout() {
   };
   const locked = (s: StepId) => STEPS.slice(0, STEPS.indexOf(s)).some((p) => !done.includes(p));
   const sub = subtotal(products.map((p) => p.price));
-  const methodLabel = `${method === "express" ? "Hızlı" : "Standart"} kargo (${deliveryFee(sub, method)} TL)`;
+  const fee = shippingFee(sub);
+  const methodLabel = `Standart kargo (${fee === 0 ? "ücretsiz" : formatTL(fee)})`;
   const step = (id: StepId, title: string, summary: string | undefined, body: React.ReactNode) => (
     <Step
       title={title}
@@ -70,7 +70,6 @@ export function Checkout() {
     const order = buildOrder({
       products,
       address,
-      method,
       count: useAccount.getState().orders.length,
     });
     setPlacing(true);
@@ -109,12 +108,7 @@ export function Checkout() {
           "delivery",
           "teslimat",
           methodLabel,
-          <DeliveryStep
-            method={method}
-            sub={sub}
-            onChange={setMethod}
-            onDone={() => finish("delivery")}
-          />,
+          <DeliveryStep fee={fee} onDone={() => finish("delivery")} />,
         )}
         {step(
           "final",
@@ -129,11 +123,11 @@ export function Checkout() {
           "ödeme",
           undefined,
           address && open === "payment" && (
-            <PaymentStep ids={ids} address={address} method={method} onDemoPay={place} />
+            <PaymentStep ids={ids} address={address} onDemoPay={place} />
           ),
         )}
       </div>
-      <OrderSummary products={products} method={method} />
+      <OrderSummary products={products} />
     </div>
   );
 }

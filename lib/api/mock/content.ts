@@ -5,6 +5,6 @@ export const content: SiteContent = {
   infoBar: site.infoBar.filter((i) => i.on && i.text.trim()).map((i) => i.text),
   heroImages: site.heroImages,
   showcaseProductIds: site.showcaseIds,
-  aboutNotes: site.notes,
+  about: site.about,
   postcards: site.postcards,
 };
