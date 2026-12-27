@@ -1,10 +1,12 @@
 "use client";
+import { useShopInfo } from "@/components/layout/ShopInfo";
+import { DiscountNote } from "./DiscountNote";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState, ViewTransition } from "react";
 import { productSlot } from "@/lib/theme/slots";
-import { formatTL, subtotal } from "@/lib/cart/calc";
+import { formatTL, cartTotal } from "@/lib/cart/calc";
 import { useCart } from "@/lib/store/cart";
 import { useCartUi } from "@/lib/store/cartUi";
 import { useCartProducts } from "@/lib/store/catalog";
@@ -24,7 +26,10 @@ export function CartDropdown() {
      takes it elsewhere. Cart and checkout matter: on "Sepete git" the dropdown is still open in the
      commit that mounts /sepet, and two equal names would cancel the morph. */
   const own = pathname === "/" || /^\/(shop|sepet|odeme)(\/|$)/.test(pathname);
-  const sub = subtotal(items.map((p) => p.price));
+  const { sub, discount } = cartTotal(
+    items.map((p) => p.price),
+    useShopInfo(),
+  );
 
   useEffect(() => {
     if (!open || !auto || paused) return;
@@ -107,8 +112,16 @@ export function CartDropdown() {
       )}
       <p className="mt-4 flex justify-between font-mono land:mt-2 text-sm">
         <span>ara toplam</span>
-        <span>{formatTL(sub)}</span>
+        <span>
+          {discount > 0 && <s className="mr-2 opacity-60">{formatTL(sub)}</s>}
+          {formatTL(sub - discount)}
+        </span>
       </p>
+      {items.length > 0 && (
+        <div className="mt-1 font-mono text-xs">
+          <DiscountNote count={items.length} />
+        </div>
+      )}
       <div className="mt-3 flex shrink-0 gap-2 land:mt-2">
         <Link href="/sepet" className={`${btn} bg-ink text-page hover:bg-c2 hover:text-ink`}>
           Sepete git

@@ -9,5 +9,11 @@ export async function GET(req: Request) {
   const { env } = await cloudflare();
   const o = await readOrder(env, new URL(req.url).searchParams.get("id") ?? "");
   if (!o) return json({ error: "Sipariş bulunamadı." }, 404);
-  return json({ number: o.number, status: o.status, items: o.items, total: o.total });
+  return json({
+    number: o.number,
+    status: o.status,
+    items: o.items,
+    discount: o.discount,
+    total: o.total,
+  });
 }

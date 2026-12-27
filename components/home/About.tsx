@@ -12,26 +12,26 @@ type Box = readonly [number, number, number];
 type Piece = { id: string; m: Box; t: Box; d: Box; speed: number; spin: number; z: number };
 
 const PIECES: Piece[] = [
-  { id: "ata", m: [1, 10, 47], t: [8, 13, 34], d: [13, 20, 28], speed: -0.1, spin: 1, z: 20 },
+  { id: "ata", m: [1, 12, 47], t: [8, 13, 34], d: [13, 20, 28], speed: -0.1, spin: 1, z: 20 },
   { id: "ekin", m: [51, 27, 47], t: [54, 30, 34], d: [56, 36, 28], speed: 0.15, spin: -1.5, z: 20 },
   // the three cats cover the same area; Edi lies down, so the box is wider
   { id: "minike", m: [5, 41, 23], t: [4, 40, 16], d: [9, 55, 13], speed: 0.1, spin: 2, z: 30 },
   // side by side on one line, same speed so they stay a pair
   {
     id: "edi",
-    m: [40, 55.2, 32],
+    m: [14, 55.2, 32],
     t: [57, 65.4, 20],
     d: [64, 76.6, 18],
     speed: 0.1,
     spin: 3,
     z: 30,
   },
-  { id: "budu", m: [73, 53, 23], t: [78, 61, 16], d: [83, 72.5, 13], speed: 0.1, spin: -3, z: 30 },
+  { id: "budu", m: [52, 53, 23], t: [78, 61, 16], d: [83, 72.5, 13], speed: 0.1, spin: -3, z: 30 },
   // about the atelier: under everyone, with room below for a longer text
-  { id: "about", m: [8, 66, 84], t: [4, 67, 52], d: [32, 70, 30], speed: 0.06, spin: -2, z: 40 },
-  // atelier postcards: top right, and left under the cat
-  { id: "card0", m: [57, 11, 40], t: [69, 6, 26], d: [66, 7, 21], speed: 0.1, spin: 2, z: 25 },
-  { id: "card1", m: [2, 51, 38], t: [23, 51, 24], d: [3, 73, 20], speed: -0.12, spin: -2, z: 25 },
+  { id: "about", m: [8, 66, 84], t: [4, 58, 52], d: [4, 70, 30], speed: 0.06, spin: -2, z: 40 },
+  // atelier postcards: side by side at the top
+  { id: "card0", m: [54, 1.5, 40], t: [70, 5, 26], d: [67, 7, 21], speed: 0.1, spin: 2, z: 25 },
+  { id: "card1", m: [6, 1.5, 40], t: [43, 4, 25], d: [44, 6, 21], speed: 0.1, spin: -2, z: 25 },
 ];
 
 /** Rotation of the two atelier postcards. */
@@ -136,7 +136,7 @@ export function About({
               },
               {
                 s: "leaves",
-                at: "left-[44%] top-[2%] sm:left-[28%] lg:left-[44%] lg:top-[2%]",
+                at: "left-[72%] top-[14%] sm:left-[28%] sm:top-[2%] lg:left-[36%] lg:top-[3%]",
                 size: 64,
                 angle: 11,
               },

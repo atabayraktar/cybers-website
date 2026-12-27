@@ -11,6 +11,11 @@
       "on": true
     },
     {
+      "id": "i4",
+      "text": "3 ürüne %15 indirim",
+      "on": true
+    },
+    {
       "id": "i2",
       "text": "[workshop duyurusu]",
       "on": false
@@ -137,6 +142,10 @@
   "shipping": {
     "freeFrom": 2500,
     "standard": 90
+  },
+  "discount": {
+    "from": 3,
+    "percent": 15
   },
   "seller": {
     "name": "Feruzan Nohutçu",

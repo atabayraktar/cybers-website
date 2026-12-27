@@ -29,6 +29,11 @@ const FEES: [keyof SiteData["shipping"], string][] = [
   ["freeFrom", "kaç TL'den sonra bedava"],
 ];
 
+const DISCOUNT: [keyof SiteData["discount"], string][] = [
+  ["from", "en az kaç üründe"],
+  ["percent", "indirim (%), 0 yazarsan kapanır"],
+];
+
 export function Settings() {
   const site = useAdmin((s) => s.draft!.site);
   const patch = useAdmin((s) => s.patchSite);
@@ -46,6 +51,30 @@ export function Settings() {
                 patch({
                   shipping: {
                     ...site.shipping,
+                    [k]: Math.max(0, Math.floor(Number(e.target.value) || 0)),
+                  },
+                })
+              }
+            />
+          ))}
+        </div>
+      </Box>
+      <Box
+        title="çoklu ürün indirimi"
+        hint="değiştirirsen ana sayfadaki kayan yazıyı da güncelle"
+        color={pastel(2)}
+      >
+        <div className="grid gap-4 sm:grid-cols-2">
+          {DISCOUNT.map(([k, label]) => (
+            <Field
+              key={k}
+              label={label}
+              inputMode="numeric"
+              value={site.discount[k]}
+              onChange={(e) =>
+                patch({
+                  discount: {
+                    ...site.discount,
                     [k]: Math.max(0, Math.floor(Number(e.target.value) || 0)),
                   },
                 })

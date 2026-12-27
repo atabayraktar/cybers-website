@@ -27,7 +27,8 @@ export async function readParts(env: Db): Promise<Omit<Shop, "products">> {
   }>();
   const parts = Object.fromEntries(results.map((r) => [r.key, JSON.parse(r.value)]));
   const { categories, events, site } = snapshot;
-  return { categories, events, site, ...parts };
+  // settings added later than the saved row get their first value from the project
+  return { categories, events, ...parts, site: { ...site, ...parts.site } };
 }
 export const readSite = async (env: Db) => (await readParts(env)).site;
 

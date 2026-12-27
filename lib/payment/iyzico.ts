@@ -19,7 +19,9 @@ async function call<T>(path: string, body: Record<string, unknown>): Promise<T> 
   const json = JSON.stringify(body);
   const rnd = randomBytes(6).toString("hex");
   // IYZWSv2: HMAC-SHA256(hex) over random + uri path + body, wrapped in base64
-  const signature = createHmac("sha256", SECRET!).update(rnd + path + json).digest("hex");
+  const signature = createHmac("sha256", SECRET!)
+    .update(rnd + path + json)
+    .digest("hex");
   const auth = Buffer.from(`apiKey:${KEY}&randomKey:${rnd}&signature:${signature}`).toString(
     "base64",
   );
@@ -51,7 +53,10 @@ type Address = { contactName: string; city: string; country: string; address: st
 export type InitRequest = {
   conversationId: string;
   basketId: string;
+  /** Sum of the basket items. */
   price: string;
+  /** What the buyer pays: `price` less the discount. */
+  paidPrice: string;
   callbackUrl: string;
   buyer: {
     id: string;
@@ -76,7 +81,7 @@ export function initCheckoutForm(r: InitRequest) {
       locale: "tr",
       conversationId: r.conversationId,
       price: r.price,
-      paidPrice: r.price,
+      paidPrice: r.paidPrice,
       currency: "TRY",
       basketId: r.basketId,
       paymentGroup: "PRODUCT",

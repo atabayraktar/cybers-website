@@ -7,7 +7,7 @@ import { markPaid, readOrder, type Paid } from "./orders";
 
 const itemLines = (o: Order) => o.items.map((i) => `${i.name}: ${formatTL(i.price)}`);
 const totals = (o: Order) =>
-  `Toplam: ${formatTL(o.total)} (kargo ${o.shipping.price ? formatTL(o.shipping.price) : "ücretsiz"})`;
+  `${o.discount ? `İndirim: ${formatTL(o.discount)}. ` : ""}Toplam: ${formatTL(o.total)} (kargo ${o.shipping.price ? formatTL(o.shipping.price) : "ücretsiz"})`;
 const place = ({ address: a }: Order) =>
   `${a.fullName}, ${a.phone}, ${a.line}, ${a.district} / ${a.city}`;
 

@@ -111,6 +111,15 @@ describe("saving", () => {
     };
     const o = await placeOrder(env, null, { ids: ["a"], address, visitor: "x".repeat(24) });
     expect(o.total).toBe(623);
+    // three pieces: the discount the owner set, and an amount that adds up for iyzico
+    await add(product("b"), product("c"), product("d"));
+    const three = await placeOrder(env, null, {
+      ids: ["b", "c", "d"],
+      address,
+      visitor: "y".repeat(24),
+    });
+    expect([three.discount, three.total]).toEqual([225, 1500 - 225 + 123]);
+    expect(o.discount).toBe(0);
     // still shown as available while it is only held
     expect((await readProducts(env))[0].stock).toBe(1);
   });

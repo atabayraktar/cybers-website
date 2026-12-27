@@ -21,6 +21,9 @@ export async function GET() {
       "- Her ürün el yapımıdır ve her üründen sadece bir adet vardır.",
       "- Fiyatlar Türk lirasıdır.",
       `- Türkiye içine gönderim yapılır. ${formatTL(site.shipping.freeFrom)} ve üzeri alışverişte kargo ücretsizdir.`,
+      ...(site.discount.percent
+        ? [`- ${site.discount.from} ve üzeri üründe %${site.discount.percent} indirim vardır.`]
+        : []),
       "- Teslimden itibaren 14 gün içinde cayma hakkı vardır.",
     ].join("\n"),
     "## Sayfalar",

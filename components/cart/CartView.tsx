@@ -5,14 +5,15 @@ import { ViewTransition } from "react";
 import { Button } from "@/components/ui/Button";
 import { productSlot } from "@/lib/theme/slots";
 import { useShopInfo } from "@/components/layout/ShopInfo";
-import { formatTL, shippingFee, subtotal } from "@/lib/cart/calc";
+import { cartTotal, formatTL } from "@/lib/cart/calc";
 import { useCart } from "@/lib/store/cart";
 import { useCartProducts, useHydrated } from "@/lib/store/catalog";
 import { EmptyCart } from "./EmptyCart";
+import { DiscountNote } from "./DiscountNote";
 import { ShippingProgress } from "./ShippingProgress";
 
 export function CartView() {
-  const { shipping } = useShopInfo();
+  const shop = useShopInfo();
   const ready = useHydrated();
   const items = useCartProducts();
   const remove = useCart((s) => s.remove);
@@ -20,8 +21,10 @@ export function CartView() {
   if (!ready || (idsCount > 0 && items.length === 0))
     return <p className="font-mono text-sm">yükleniyor…</p>;
   if (items.length === 0) return <EmptyCart />;
-  const sub = subtotal(items.map((p) => p.price));
-  const fee = shippingFee(sub, shipping);
+  const { sub, discount, fee } = cartTotal(
+    items.map((p) => p.price),
+    shop,
+  );
 
   return (
     <div className="grid gap-8 min-[700px]:grid-cols-[minmax(0,1fr)_minmax(16rem,20rem)] land:gap-4 tall:grid-cols-1 lg:grid-cols-[1fr_24rem]">
@@ -72,17 +75,24 @@ export function CartView() {
       </ul>
       <aside className="flex h-fit flex-col gap-4 rounded-(--r) bg-c4 p-5 font-mono text-sm text-c4-on min-[700px]:sticky min-[700px]:top-28 land:gap-2 land:p-3.5 tall:gap-6 tall:p-8 tall:text-lg">
         <ShippingProgress subtotal={sub} />
+        <DiscountNote count={items.length} />
         <p className="flex items-baseline justify-between">
           <span>ürünler</span>
           <span className="text-lg font-bold tall:text-2xl">{formatTL(sub)}</span>
         </p>
+        {discount > 0 && (
+          <p className="flex items-baseline justify-between">
+            <span>indirim (%{shop.discount.percent})</span>
+            <span className="text-lg font-bold tall:text-2xl">−{formatTL(discount)}</span>
+          </p>
+        )}
         <p className="flex justify-between">
           <span>kargo</span>
           <span>{fee === 0 ? "bedava" : "ödeme adımında hesaplanır"}</span>
         </p>
         <p className="flex items-baseline justify-between border-t-2 border-ink pt-3 text-base font-bold">
           <span>toplam</span>
-          <span className="text-3xl tall:text-4xl">{formatTL(sub)}</span>
+          <span className="text-3xl tall:text-4xl">{formatTL(sub - discount)}</span>
         </p>
         <p className="text-xs">KDV dahil</p>
         <Button label="Ödemeye geç" href="/odeme" />

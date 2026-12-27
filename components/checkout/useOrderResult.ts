@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import type { Order } from "@/lib/api/types";
 import { useCart } from "@/lib/store/cart";
 
-export type OrderResult = Pick<Order, "number" | "items" | "total"> & { status: string };
+export type OrderResult = Pick<Order, "number" | "items" | "discount" | "total"> & { status: string };
 type State = { status: "loading" | "missing" } | { status: "found"; order: OrderResult };
 
 /** Asks the server how the order ended; what was bought leaves the cart. */

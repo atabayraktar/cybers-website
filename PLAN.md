@@ -12,6 +12,7 @@ Son güncelleme: 27 Aralık 2026
 - Next.js, `@opennextjs/cloudflare` ile çalışacak.
 - Veritabanı D1, panelden eklenen fotoğraflar ve hazır sayfalar KV, fotoğraf boyutlandırma Cloudflare Images (ayda 5.000 ücretsiz), mail Cloudflare Email Service. `content/*.json` artık kopya: `npm run deploy` canlıdan çeker, elle düzenlenmez.
 - "KDV dahil" yazısı kalıyor. GitHub deposu herkese açık kalıyor: şifre, anahtar ve müşteri verisi depoya girmez.
+- 3 ve üzeri üründe %15 indirim (Shopier'deki gibi), panelden değişir. Hesap tek yerde: `cartTotal` (`lib/cart/calc.ts`). Ücretsiz kargo sınırı indirimsiz tutara bakar.
 - iyzico bağlanana kadar canlıda gerçekmiş gibi görünen sipariş alınmaz.
 
 ## 1. Hosting ve domain

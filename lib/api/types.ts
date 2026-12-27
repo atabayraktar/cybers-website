@@ -55,6 +55,7 @@ export type Order = {
   };
   address: Address;
   card?: { brand: SavedCard["brand"]; last4: string };
+  discount: number;
   total: number;
   status: OrderStatus;
   statusHistory: { status: OrderStatus; at: string }[];
@@ -79,6 +80,8 @@ export type SiteData = {
   texts: { footer: string; noEvents: string; care: string };
   socials: { label: SocialName; handle: string; href: string }[];
   shipping: { freeFrom: number; standard: number };
+  /** `percent` off the pieces when there are at least `from` of them; 0 percent: no discount. */
+  discount: { from: number; percent: number };
   seller: Record<
     | "name"
     | "brand"

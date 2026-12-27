@@ -1,5 +1,5 @@
 import type { Order, OrderStatus, Product, SavedCard } from "@/lib/api/types";
-import { shippingFee, subtotal } from "@/lib/cart/calc";
+import { cartTotal, subtotal } from "@/lib/cart/calc";
 import { emptyAddress, validateAddress, type AddressInput } from "@/lib/checkout/validate";
 import { readSite } from "./content";
 import { Problem } from "./account";
@@ -89,8 +89,10 @@ export async function placeOrder(env: Db, userId: string | null, b: Record<strin
   const sold = new Problem("Sepetteki bir ürün artık satışta değil.", 409);
   if (results.length !== ids.length) throw sold;
 
-  const sub = subtotal(results.map((p) => p.price));
-  const fee = shippingFee(sub, (await readSite(env)).shipping);
+  const { fee, total } = cartTotal(
+    results.map((p) => p.price),
+    await readSite(env),
+  );
   const id = newId();
   const now = Date.now();
   try {
@@ -105,7 +107,7 @@ export async function placeOrder(env: Db, userId: string | null, b: Record<strin
         address.email,
         JSON.stringify(address),
         fee,
-        sub + fee,
+        total,
         now,
         now + HOLD,
       ),
@@ -180,25 +182,33 @@ export async function markPaid(env: Db, id: string, p: Paid) {
 
 /* ---- reading ---- */
 
-const toOrder = (o: Row, items: ItemRow[]): Order => ({
-  id: o.id,
-  number: `CY-${String(o.seq).padStart(4, "0")}`,
-  createdAt: new Date(o.created_at).toISOString(),
-  items: items
-    .filter((i) => i.order_id === o.id)
-    .map((i) => ({ productId: i.product_id, name: i.name, price: i.price, image: i.image })),
-  shipping: {
-    method: "standard",
-    price: o.shipping_price,
-    carrier: o.carrier || undefined,
-    trackingNo: o.tracking_no || undefined,
-  },
-  address: { ...(JSON.parse(o.address) as AddressInput), id: "order" },
-  card: o.card ? (JSON.parse(o.card) as Card) : undefined,
-  total: o.total,
-  status: o.status as OrderStatus,
-  statusHistory: JSON.parse(o.history) as Order["statusHistory"],
-});
+const toOrder = (o: Row, all: ItemRow[]): Order => {
+  const items = all.filter((i) => i.order_id === o.id);
+  return {
+    id: o.id,
+    number: `CY-${String(o.seq).padStart(4, "0")}`,
+    createdAt: new Date(o.created_at).toISOString(),
+    items: items.map((i) => ({
+      productId: i.product_id,
+      name: i.name,
+      price: i.price,
+      image: i.image,
+    })),
+    shipping: {
+      method: "standard",
+      price: o.shipping_price,
+      carrier: o.carrier || undefined,
+      trackingNo: o.tracking_no || undefined,
+    },
+    address: { ...(JSON.parse(o.address) as AddressInput), id: "order" },
+    card: o.card ? (JSON.parse(o.card) as Card) : undefined,
+    // what was charged stays true when the owner changes the discount later
+    discount: subtotal(items.map((i) => i.price)) + o.shipping_price - o.total,
+    total: o.total,
+    status: o.status as OrderStatus,
+    statusHistory: JSON.parse(o.history) as Order["statusHistory"],
+  };
+};
 
 const PAID = "status IN ('received', 'preparing', 'shipped', 'delivered')";
 async function list(env: Db, where: string, ...args: unknown[]) {

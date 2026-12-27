@@ -4,7 +4,7 @@ import { useState } from "react";
 import { EmptyCart } from "@/components/cart/EmptyCart";
 import { Button } from "@/components/ui/Button";
 import { useShopInfo } from "@/components/layout/ShopInfo";
-import { formatTL, shippingFee, subtotal } from "@/lib/cart/calc";
+import { cartTotal, formatTL } from "@/lib/cart/calc";
 import type { AddressInput } from "@/lib/checkout/validate";
 import { useAuth } from "@/lib/store/auth";
 import { useAuthUi } from "@/lib/store/authUi";
@@ -23,7 +23,7 @@ type StepId = (typeof STEPS)[number];
 
 export function Checkout() {
   const router = useRouter();
-  const { shipping } = useShopInfo();
+  const shop = useShopInfo();
   const hydrated = useHydrated();
   const products = useCartProducts();
   const ids = useCart((s) => s.ids);
@@ -48,8 +48,10 @@ export function Checkout() {
     setOpen(STEPS[STEPS.indexOf(s) + 1] ?? s);
   };
   const locked = (s: StepId) => STEPS.slice(0, STEPS.indexOf(s)).some((p) => !done.includes(p));
-  const sub = subtotal(products.map((p) => p.price));
-  const fee = shippingFee(sub, shipping);
+  const { fee } = cartTotal(
+    products.map((p) => p.price),
+    shop,
+  );
   const methodLabel = `Standart kargo (${fee === 0 ? "ücretsiz" : formatTL(fee)})`;
   const step = (id: StepId, title: string, summary: string | undefined, body: React.ReactNode) => (
     <Step

@@ -14,6 +14,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
   const { site } = await getShop();
   const info = {
     shipping: site.shipping,
+    discount: site.discount,
     deliveryTime: site.delivery.standard,
     shopier: site.socials.find((s) => s.label === "Shopier")?.href ?? "",
   };

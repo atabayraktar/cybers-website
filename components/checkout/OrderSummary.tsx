@@ -3,14 +3,16 @@ import Image from "next/image";
 import { ViewTransition } from "react";
 import { productSlot } from "@/lib/theme/slots";
 import { useShopInfo } from "@/components/layout/ShopInfo";
-import { formatTL, shippingFee, subtotal } from "@/lib/cart/calc";
+import { cartTotal, formatTL } from "@/lib/cart/calc";
 import type { Product } from "@/lib/api/types";
 
 /** TODO polish: images slide in as steps complete. */
 export function OrderSummary({ products }: { products: Product[] }) {
-  const { shipping } = useShopInfo();
-  const sub = subtotal(products.map((p) => p.price));
-  const fee = shippingFee(sub, shipping);
+  const shop = useShopInfo();
+  const { sub, discount, fee, total } = cartTotal(
+    products.map((p) => p.price),
+    shop,
+  );
   return (
     <aside
       aria-label="Sipariş özeti"
@@ -38,10 +40,16 @@ export function OrderSummary({ products }: { products: Product[] }) {
       <dl className="mt-5 grid grid-cols-[1fr_auto] items-baseline gap-y-2 border-t-2 border-ink pt-4 font-mono text-sm">
         <dt>ara toplam</dt>
         <dd className="text-right text-base font-bold">{formatTL(sub)}</dd>
+        {discount > 0 && (
+          <>
+            <dt>indirim (%{shop.discount.percent})</dt>
+            <dd className="text-right text-base font-bold">−{formatTL(discount)}</dd>
+          </>
+        )}
         <dt>kargo</dt>
         <dd className="text-right text-base font-bold">{fee === 0 ? "ücretsiz" : formatTL(fee)}</dd>
         <dt className="text-base font-bold">toplam</dt>
-        <dd className="text-right text-3xl font-bold">{formatTL(sub + fee)}</dd>
+        <dd className="text-right text-3xl font-bold">{formatTL(total)}</dd>
       </dl>
     </aside>
   );

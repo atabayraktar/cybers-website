@@ -32,7 +32,8 @@ export async function POST(req: Request) {
     const r = await initCheckoutForm({
       conversationId: o.id,
       basketId: o.id,
-      price: price(o.total),
+      price: price(o.total + o.discount),
+      paidPrice: price(o.total),
       callbackUrl: `${new URL(req.url).origin}/api/odeme/iyzico/callback`,
       buyer: {
         id: user?.id ?? o.id,

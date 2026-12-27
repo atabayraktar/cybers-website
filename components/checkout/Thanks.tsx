@@ -60,6 +60,7 @@ export function Thanks({ orderId, failed }: { orderId?: string; failed?: boolean
               </li>
             ))}
           </ul>
+          {!!order.discount && <p>indirim: −{formatTL(order.discount)}</p>}
           <p>toplam: {formatTL(order.total)}</p>
           <p>
             {user
