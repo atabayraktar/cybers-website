@@ -760,12 +760,17 @@
     "categoryId": "charm",
     "price": 200,
     "stock": 1,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/turkuaz-charm-2/1.webp",
         "alt": "Turkuaz Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/turkuaz-charm-2/2.webp",
+        "alt": "Turkuaz Charm, 2. görsel",
         "transparent": true
       }
     ],
@@ -779,12 +784,17 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 1,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 10 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/blue-charm/1.webp",
         "alt": "Blue Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/blue-charm/2.webp",
+        "alt": "Blue Charm, 2. görsel",
         "transparent": true
       }
     ],
@@ -798,12 +808,17 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 1,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/orange-charm-3/1.webp",
         "alt": "Orange Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/orange-charm-3/2.webp",
+        "alt": "Orange Charm, 2. görsel",
         "transparent": true
       }
     ],
@@ -817,12 +832,17 @@
     "categoryId": "charm",
     "price": 200,
     "stock": 1,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 8.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/pastel-orange-charm/1.webp",
         "alt": "Pastel Orange Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/pastel-orange-charm/2.webp",
+        "alt": "Pastel Orange Charm, 2. görsel",
         "transparent": true
       }
     ],
@@ -836,7 +856,7 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -855,7 +875,7 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -874,7 +894,7 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -893,7 +913,7 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -912,12 +932,17 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 1,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "Uzunluk: 9 cm",
+    "description": "Arka tarafı sırsızdır. (ikinci görsel)",
     "images": [
       {
         "src": "/products/orange-key-charm/1.webp",
         "alt": "Orange Key Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/orange-key-charm/2.webp",
+        "alt": "Orange Key Charm, 2. görsel",
         "transparent": true
       }
     ],
@@ -931,12 +956,17 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 1,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "Uzunluk: 9.5 cm",
+    "description": "Arka tarafı sırsızdır. (ikinci görsel)",
     "images": [
       {
         "src": "/products/green-key-charm/1.webp",
         "alt": "Green Key Charm, el yapımı",
+        "transparent": true
+      },
+      {
+        "src": "/products/green-key-charm/2.webp",
+        "alt": "Green Key Charm, 2. görsel",
         "transparent": true
       }
     ],
@@ -950,12 +980,22 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
         "src": "/products/donuts-bardak/1.webp",
         "alt": "Donuts Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/donuts-bardak/2.webp",
+        "alt": "Donuts Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/donuts-bardak/3.webp",
+        "alt": "Donuts Bardak, 3. görsel",
         "transparent": true
       }
     ],
@@ -969,12 +1009,22 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
         "src": "/products/no-cell-phones-bardak/1.webp",
         "alt": "No Cell Phones Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/no-cell-phones-bardak/2.webp",
+        "alt": "No Cell Phones Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/no-cell-phones-bardak/3.webp",
+        "alt": "No Cell Phones Bardak, 3. görsel",
         "transparent": true
       }
     ],
@@ -988,12 +1038,22 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
         "src": "/products/new-year-bardak/1.webp",
         "alt": "New Year Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/new-year-bardak/2.webp",
+        "alt": "New Year Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/new-year-bardak/3.webp",
+        "alt": "New Year Bardak, 3. görsel",
         "transparent": true
       }
     ],
@@ -1007,12 +1067,22 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
         "src": "/products/moody-cats-bardak/1.webp",
         "alt": "Moody Cats Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/moody-cats-bardak/2.webp",
+        "alt": "Moody Cats Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/moody-cats-bardak/3.webp",
+        "alt": "Moody Cats Bardak, 3. görsel",
         "transparent": true
       }
     ],
@@ -1026,12 +1096,22 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
         "src": "/products/dirty-socks-bardak/1.webp",
         "alt": "Dirty Socks Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/dirty-socks-bardak/2.webp",
+        "alt": "Dirty Socks Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/dirty-socks-bardak/3.webp",
+        "alt": "Dirty Socks Bardak, 3. görsel",
         "transparent": true
       }
     ],
@@ -1045,12 +1125,27 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
         "src": "/products/merry-christmas-bardak/1.webp",
         "alt": "Merry Christmas Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/merry-christmas-bardak/2.webp",
+        "alt": "Merry Christmas Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/merry-christmas-bardak/3.webp",
+        "alt": "Merry Christmas Bardak, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/merry-christmas-bardak/4.webp",
+        "alt": "Merry Christmas Bardak, 4. görsel",
         "transparent": true
       }
     ],
@@ -1064,12 +1159,22 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
         "src": "/products/sushiii-bardak/1.webp",
         "alt": "Sushiii Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/sushiii-bardak/2.webp",
+        "alt": "Sushiii Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/sushiii-bardak/3.webp",
+        "alt": "Sushiii Bardak, 3. görsel",
         "transparent": true
       }
     ],
@@ -1083,12 +1188,22 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
         "src": "/products/cool-flowy-bardak/1.webp",
         "alt": "Cool Flowy Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/cool-flowy-bardak/2.webp",
+        "alt": "Cool Flowy Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/cool-flowy-bardak/3.webp",
+        "alt": "Cool Flowy Bardak, 3. görsel",
         "transparent": true
       }
     ],
@@ -1102,12 +1217,22 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
         "src": "/products/frog-boi-bardak/1.webp",
         "alt": "Frog Boi Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/frog-boi-bardak/2.webp",
+        "alt": "Frog Boi Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/frog-boi-bardak/3.webp",
+        "alt": "Frog Boi Bardak, 3. görsel",
         "transparent": true
       }
     ],
@@ -1121,12 +1246,27 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 1,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
         "src": "/products/new-year-bardak-2/1.webp",
         "alt": "New Year Bardak, el yapımı seramik",
+        "transparent": true
+      },
+      {
+        "src": "/products/new-year-bardak-2/2.webp",
+        "alt": "New Year Bardak, 2. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/new-year-bardak-2/3.webp",
+        "alt": "New Year Bardak, 3. görsel",
+        "transparent": true
+      },
+      {
+        "src": "/products/new-year-bardak-2/4.webp",
+        "alt": "New Year Bardak, 4. görsel",
         "transparent": true
       }
     ],

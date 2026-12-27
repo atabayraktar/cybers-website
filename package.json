@@ -7,6 +7,7 @@
     "build": "next build",
     "build:static": "node --env-file=.env.static node_modules/next/dist/bin/next build && node scripts/fix-segments.mjs",
     "deploy": "npx -y firebase-tools@latest deploy --only hosting",
+    "shopier:fill": "node --env-file-if-exists=.env.local scripts/shopier-fill.mjs",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
