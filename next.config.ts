@@ -1,3 +1,4 @@
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 import type { NextConfig } from "next";
 import widths from "./lib/imageWidths.json";
 
@@ -37,5 +38,8 @@ const nextConfig: NextConfig = {
     ];
   },
 };
+
+// a local copy of the database (.wrangler/) for `next dev`; mails are only written to a file there
+if (isDev) void initOpenNextCloudflareForDev();
 
 export default nextConfig;

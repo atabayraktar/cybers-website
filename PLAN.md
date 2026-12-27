@@ -3,7 +3,7 @@
 Bu dosya kaldığımız yeri tutar. Yeni oturumda önce burayı oku, biten işi işaretle.
 Son güncelleme: 27 Aralık 2026
 
-**Şu an neredeyiz:** Aşama 1 bitti: site https://cybers.studio adresinde, Cloudflare'de. Sırada aşama 2, ilk iş gerçek üyelik.
+**Şu an neredeyiz:** Site https://cybers.studio adresinde. Gerçek üyelik yayında (D1 + mail kodu). Sırada: ürünler, stok ve siparişler veritabanına, sonra `admin.cybers.studio`.
 
 ## Kararlar
 
@@ -33,15 +33,16 @@ Son güncelleme: 27 Aralık 2026
 
 - [ ] D1 tabloları: üye, oturum, adres, ürün, kategori, etkinlik, site ayarı, sipariş, sipariş kalemi, stok hareketi
 - [ ] `content/*.json` içeriğini veritabanına, ürün görsellerini R2'ye taşı
-- [ ] Üyelik: kayıt, giriş, mail doğrulama, şifremi unuttum, hesabı silme; şifreler sadece hash olarak; deneme sınırı
-- [ ] Örnek siparişleri ve "her şifreyi kabul eden" girişi kaldır; kart bilgisi hiç saklanmaz
+- [x] Üyelik: kayıt, giriş, mail kodu, şifremi unuttum, adresler, hesabı silme; şifreler sadece hash olarak; deneme sınırı (`lib/server/account.ts`, tablo değişikliği `migrations/`, uygulama `npm run db:live`)
+- [x] Örnek siparişler, sahte giriş ve kart kaydetme kaldırıldı
 - [ ] Sipariş: fiyat ve stok sunucuda hesaplanır, üyesiz sipariş de olur
+- [ ] Shopier API'si ürünlere 403 veriyor; Shopier'den erişim istenmeli
 - [ ] Stok: ödeme sırasında kısa süreli ayırma, aynı tek parça iki kişiye satılamaz
 - [ ] Shopier ile stok eşitleme (sitede satılınca Shopier'de, orada satılınca sitede düşer); önce Shopier API'sinin buna izin verdiğini doğrula
 - [ ] Mail: üyelik doğrulama, sipariş alındı, kargoya verildi, iade; atölyeye "yeni sipariş"
 - [ ] `admin.cybers.studio`: Cloudflare Access ile sadece izinli mailler girer, sunucu da ayrıca kontrol eder
 - [ ] Panel: ürün, stok, sipariş durumu, üyeler, etkinlik, yazılar, görsel yükleme; telefondan kullanılır; kaydedince canlıya geçer
-- [ ] KVKK ve gizlilik metinlerini gerçek veri saklamaya göre güncelle (yurt dışı sunucu dahil)
+- [x] KVKK ve gizlilik metinleri üyeliğe göre güncellendi (siparişler gelince tekrar bak)
 - [ ] Haftalık yedek (D1 ayrıca 30 gün geriye dönebiliyor)
 - [ ] Testler: aynı ürünü aynı anda alma, başkasının siparişini görememe, panelin dışarıya kapalı olması
 

@@ -6,14 +6,10 @@ import { useAuth } from "@/lib/store/auth";
 import { useHydrated } from "@/lib/store/catalog";
 import { AuthModal } from "./AuthModal";
 
-/** Mounted once in the site layout. `?sifre-sifirla=<token>` lands on the new-password step. */
+/** Mounted once in the site layout. */
 export function AccountModals() {
   const hydrated = useHydrated();
   const user = useAuth((s) => s.user);
-  useEffect(() => {
-    if (new URLSearchParams(location.search).has("sifre-sifirla"))
-      useAuthUi.getState().openAuth("reset");
-  }, []);
   useEffect(
     () =>
       useAuth.subscribe((s, p) => {

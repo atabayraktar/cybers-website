@@ -2,14 +2,13 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { emptyAddress, validateAddress, type AddressInput } from "@/lib/checkout/validate";
-import { useAccount } from "@/lib/store/account";
 import { useAuth } from "@/lib/store/auth";
 import { AddressForm } from "./AddressForm";
 
 /** Logged out: guest form. Logged in: saved-address picker (prefilled with default) or a new address. */
 export function InfoStep({ onDone }: { onDone: (a: AddressInput) => void }) {
   const user = useAuth((s) => s.user);
-  const addresses = useAccount((s) => s.addresses);
+  const addresses = useAuth((s) => s.addresses);
   const saved = addresses.find((a) => a.isDefault) ?? addresses[0];
   const [pick, setPick] = useState<string | "new">(saved?.id ?? "new");
   const [v, setV] = useState<AddressInput>({

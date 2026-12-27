@@ -1,7 +1,6 @@
 import type { Api } from "../types";
 import { content } from "./content";
 import { categories, events } from "@/lib/content";
-import { orders } from "./orders";
 import { products } from "./products";
 
 export const MIN_DELAY = 150;
@@ -20,6 +19,5 @@ export const mockApi: Api = {
   getProduct: (slug) => delay(products.find((p) => p.slug === slug) ?? null),
   getCategories: () => delay([...categories].sort((a, b) => a.order - b.order)),
   getEvents: () => delay(events),
-  getOrders: () => delay(orders),
   getContent: () => delay(content),
 };

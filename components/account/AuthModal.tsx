@@ -1,10 +1,13 @@
 "use client";
+import Link from "next/link";
 import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Field } from "@/components/ui/Field";
 import { Glitch } from "@/components/ui/Glitch";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { Modal } from "@/components/ui/Modal";
+import { post } from "@/lib/account/client";
+import { MIN_PASSWORD } from "@/lib/account/types";
 import { isEmail } from "@/lib/checkout/validate";
 import { useAuth } from "@/lib/store/auth";
 import { useAuthUi, type AuthTab } from "@/lib/store/authUi";
@@ -12,46 +15,95 @@ import { useAuthUi, type AuthTab } from "@/lib/store/authUi";
 const titles: Record<AuthTab, string> = {
   login: "giriş yap",
   signup: "üye ol",
+  verify: "maildeki kodu yaz",
   forgot: "şifremi unuttum",
-  sent: "mail gönderildi",
   reset: "yeni şifre belirle",
 };
-type Errors = Partial<Record<"name" | "email" | "password" | "again", string>>;
-const link = "font-mono text-xs underline-offset-4 hover:underline";
+const actions: Record<AuthTab, string> = {
+  login: "giriş yap",
+  signup: "üye ol",
+  verify: "üyeliği tamamla",
+  forgot: "kod gönder",
+  reset: "şifreyi kaydet",
+};
+type Values = { name: string; email: string; password: string; code: string };
+type Errors = Partial<Record<keyof Values, string>>;
+const link = "font-mono text-xs underline underline-offset-4";
 
 function Body({ tab }: { tab: AuthTab }) {
   const { setAuthTab, closeAuth } = useAuthUi();
-  const [v, setV] = useState({ name: "", email: "", password: "", again: "" });
+  const act = useAuth((s) => s.act);
+  const [v, setV] = useState<Values>({ name: "", email: "", password: "", code: "" });
   const [errors, setErrors] = useState<Errors>({});
-  const set = (k: keyof typeof v) => (e: React.ChangeEvent<HTMLInputElement>) =>
+  const [problem, setProblem] = useState("");
+  const [note, setNote] = useState("");
+  const [busy, setBusy] = useState(false);
+  /** Came with the mailed code; the server accepts the code only together with it. */
+  const [ticket, setTicket] = useState("");
+  const set = (k: keyof Values) => (e: React.ChangeEvent<HTMLInputElement>) =>
     setV({ ...v, [k]: e.target.value });
+  const go = (t: AuthTab) => {
+    setErrors({});
+    setProblem("");
+    setNote("");
+    setAuthTab(t);
+  };
 
-  function submit(e: React.FormEvent) {
-    e.preventDefault();
-    const er: Errors = {};
-    if (tab === "signup" && v.name.trim().length < 2) er.name = "Adını yaz.";
-    if (tab !== "reset" && !isEmail(v.email)) er.email = "Geçerli bir e-posta adresi yaz.";
-    if ((tab === "login" || tab === "signup" || tab === "reset") && v.password.length < 6)
-      er.password = "Şifre en az 6 karakter olmalı.";
-    if (tab === "reset" && v.again !== v.password) er.again = "Şifreler aynı değil.";
-    setErrors(er);
-    if (Object.keys(er).length) return;
-    if (tab === "login") useAuth.getState().login(v.email);
-    if (tab === "signup") useAuth.getState().signup(v.name.trim(), v.email);
-    if (tab === "login" || tab === "signup") return closeAuth();
-    if (tab === "forgot") return setAuthTab("sent");
-    history.replaceState(null, "", location.pathname);
-    setAuthTab("login");
+  async function sendCode(action: "kayit" | "sifre-kodu") {
+    const { data, error } = await post<{ ticket: string }>(action, v);
+    if (error) return error;
+    setTicket(data!.ticket);
+    setV((x) => ({ ...x, code: "", password: action === "kayit" ? x.password : "" }));
   }
 
-  if (tab === "sent")
-    return (
-      <div className="flex flex-col items-start gap-4 font-mono text-sm">
-        <p>Şifre sıfırlama bağlantısı {v.email || "e-posta adresine"} gönderildi (mock).</p>
-        <Button label="girişe dön" onClick={() => setAuthTab("login")} />
-      </div>
-    );
+  async function run(): Promise<string | undefined> {
+    if (tab === "signup" || tab === "forgot") {
+      const error = await sendCode(tab === "signup" ? "kayit" : "sifre-kodu");
+      if (!error) go(tab === "signup" ? "verify" : "reset");
+      return error;
+    }
+    const error =
+      tab === "login"
+        ? await act("giris", v)
+        : tab === "verify"
+          ? await act("dogrula", { ticket, code: v.code })
+          : await act("sifre-yenile", { ticket, code: v.code, password: v.password });
+    if (!error) closeAuth();
+    return error;
+  }
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    if (busy) return;
+    const er: Errors = {};
+    if (tab === "signup" && v.name.trim().length < 2) er.name = "Adını yaz.";
+    if (tab !== "verify" && tab !== "reset" && !isEmail(v.email))
+      er.email = "Geçerli bir e-posta adresi yaz.";
+    if ((tab === "signup" || tab === "reset") && v.password.length < MIN_PASSWORD)
+      er.password = `En az ${MIN_PASSWORD} karakter olmalı.`;
+    if (tab === "login" && !v.password) er.password = "Şifreni yaz.";
+    if ((tab === "verify" || tab === "reset") && !/^\d{6}$/.test(v.code.replace(/\s/g, "")))
+      er.code = "Kod 6 haneli.";
+    setErrors(er);
+    setProblem("");
+    setNote("");
+    if (Object.keys(er).length) return;
+    setBusy(true);
+    setProblem((await run()) ?? "");
+    setBusy(false);
+  }
+
+  async function again() {
+    if (busy) return;
+    setBusy(true);
+    const error = await sendCode(tab === "verify" ? "kayit" : "sifre-kodu");
+    setProblem(error ?? "");
+    setNote(error ? "" : "Yeni kod gönderildi.");
+    setBusy(false);
+  }
+
   const auth = tab === "login" || tab === "signup";
+  const coded = tab === "verify" || tab === "reset";
   return (
     <form
       noValidate
@@ -66,7 +118,7 @@ function Body({ tab }: { tab: AuthTab }) {
               type="button"
               role="tab"
               aria-selected={tab === t}
-              onClick={() => setAuthTab(t)}
+              onClick={() => go(t)}
               className={`min-h-11 flex-1 rounded-(--r) border-2 border-ink font-mono text-sm transition-colors duration-200 land:min-h-10 ${tab === t ? "bg-ink text-page" : "bg-page"}`}
             >
               <ScrambleText text={titles[t]} />
@@ -87,11 +139,20 @@ function Body({ tab }: { tab: AuthTab }) {
               onChange={set("name")}
               error={errors.name}
               autoComplete="name"
+              maxLength={80}
             />
           </div>
         </div>
       )}
-      {tab !== "reset" && (
+      {coded && (
+        <p className="font-mono text-sm land:col-span-2">
+          {tab === "verify"
+            ? `${v.email} adresine 6 haneli bir kod gönderdik.`
+            : `${v.email} adresiyle bir hesap varsa 6 haneli bir kod gönderdik.`}{" "}
+          Gelmediyse spam klasörüne de bak.
+        </p>
+      )}
+      {!coded && (
         <Field
           label="e-posta"
           type="email"
@@ -101,7 +162,18 @@ function Body({ tab }: { tab: AuthTab }) {
           autoComplete="email"
         />
       )}
-      {tab !== "forgot" && (
+      {coded && (
+        <Field
+          label="kod"
+          inputMode="numeric"
+          value={v.code}
+          onChange={set("code")}
+          error={errors.code}
+          autoComplete="one-time-code"
+          maxLength={7}
+        />
+      )}
+      {tab !== "forgot" && tab !== "verify" && (
         <Field
           label={tab === "reset" ? "yeni şifre" : "şifre"}
           type="password"
@@ -111,31 +183,45 @@ function Body({ tab }: { tab: AuthTab }) {
           autoComplete={tab === "login" ? "current-password" : "new-password"}
         />
       )}
-      {tab === "reset" && (
-        <Field
-          label="yeni şifre (tekrar)"
-          type="password"
-          value={v.again}
-          onChange={set("again")}
-          error={errors.again}
-          autoComplete="new-password"
-        />
+      {tab === "signup" && (
+        <p className="font-mono text-xs land:col-span-2">
+          Bilgilerini nasıl kullandığımız{" "}
+          <Link
+            href="/yasal/kvkk-aydinlatma-metni"
+            target="_blank"
+            className="underline underline-offset-4"
+          >
+            KVKK Aydınlatma Metni
+          </Link>
+          &apos;nde yazıyor.
+        </p>
       )}
-      <Button
-        type="submit"
-        label={
-          tab === "forgot" ? "bağlantı gönder" : tab === "reset" ? "şifreyi kaydet" : titles[tab]
-        }
-        pastel={3}
-      />
+      {(problem || note) && (
+        <p
+          role={problem ? "alert" : "status"}
+          className={`font-mono text-sm land:col-span-2 ${problem ? "text-[#d92d20]" : ""}`}
+        >
+          {problem || note}
+        </p>
+      )}
+      <Button type="submit" label={busy ? "bir saniye…" : actions[tab]} pastel={3} />
       {tab === "login" && (
-        <button type="button" className={`${link} self-start`} onClick={() => setAuthTab("forgot")}>
+        <button type="button" className={`${link} self-start`} onClick={() => go("forgot")}>
           şifremi unuttum
         </button>
       )}
-      {tab === "forgot" && (
-        <button type="button" className={`${link} self-start`} onClick={() => setAuthTab("login")}>
-          girişe dön
+      {coded && (
+        <button type="button" className={`${link} self-start`} onClick={again}>
+          kodu tekrar gönder
+        </button>
+      )}
+      {!auth && (
+        <button
+          type="button"
+          className={`${link} self-start`}
+          onClick={() => go(tab === "verify" ? "signup" : "login")}
+        >
+          {tab === "verify" ? "bilgilerimi düzelt" : "girişe dön"}
         </button>
       )}
     </form>

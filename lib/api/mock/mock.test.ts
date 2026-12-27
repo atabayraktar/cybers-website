@@ -19,11 +19,10 @@ describe("mock api", () => {
     const ids = new Set(cats.map((c) => c.id));
     products.forEach((p) => expect(ids.has(p.categoryId)).toBe(true));
   });
-  it("returns typed content, events, orders", async () => {
-    const [c, e, o] = await Promise.all([api.getContent(), api.getEvents(), api.getOrders()]);
+  it("returns typed content and events", async () => {
+    const [c, e] = await Promise.all([api.getContent(), api.getEvents()]);
     expect(c.showcaseProductIds).toHaveLength(4);
     expect(c.infoBar.length).toBeGreaterThan(0);
     expect(e.length).toBeGreaterThan(0);
-    expect(o[0].statusHistory.length).toBeGreaterThan(0);
   });
 });

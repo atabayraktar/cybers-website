@@ -1,34 +1,40 @@
-import { beforeEach, describe, expect, it } from "vitest";
-import { useAccount } from "./account";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { useAuth } from "./auth";
 
+const user = { name: "Ada", email: "ada@x.com", phone: "" };
+const answer = (body: object, status = 200) =>
+  vi.stubGlobal(
+    "fetch",
+    vi.fn(async () => Response.json(body, { status })),
+  );
+
 beforeEach(() => {
-  useAuth.setState({ user: null });
+  useAuth.setState({ user: null, addresses: [] });
   localStorage.clear();
 });
+afterEach(() => vi.unstubAllGlobals());
 
 describe("auth store", () => {
-  it("logs in, updates and logs out", () => {
-    useAuth.getState().login("ada@x.com");
-    expect(useAuth.getState().user?.name).toBe("ada");
-    useAuth.getState().update({ phone: "5551234567" });
-    expect(useAuth.getState().user?.phone).toBe("5551234567");
-    useAuth.getState().logout();
+  it("shows the account the server answers with, and remembers no address", async () => {
+    answer({ user, addresses: [{ id: "a1", line: "Gizli Sokak" }] });
+    expect(await useAuth.getState().act("giris", {})).toBeUndefined();
+    expect(useAuth.getState().user?.name).toBe("Ada");
+    expect(useAuth.getState().addresses).toHaveLength(1);
+    expect(localStorage.getItem("cybers-uye")).toContain("ada@x.com");
+    expect(localStorage.getItem("cybers-uye")).not.toContain("Gizli");
+  });
+  it("returns the server's problem and stays signed out", async () => {
+    answer({ error: "E-posta veya şifre yanlış." }, 401);
+    expect(await useAuth.getState().act("giris", {})).toMatch("yanlış");
     expect(useAuth.getState().user).toBeNull();
   });
-  it("persists the user to localStorage", () => {
-    useAuth.getState().signup("Ada", "ada@x.com");
-    expect(localStorage.getItem("cybers-auth")).toContain("ada@x.com");
-  });
-});
-
-describe("account store", () => {
-  it("keeps one default address and updates order status", () => {
-    const a = { fullName: "A", phone: "1", city: "c", district: "d", line: "l" };
-    useAccount.getState().saveAddress(a);
-    useAccount.getState().saveAddress({ ...a, isDefault: true });
-    expect(useAccount.getState().addresses.filter((x) => x.isDefault)).toHaveLength(1);
-    useAccount.getState().setOrderStatus("o1", "delivered");
-    expect(useAccount.getState().orders.find((o) => o.id === "o1")?.status).toBe("delivered");
+  it("signs out when the session ended, not when the connection fails", async () => {
+    useAuth.setState({ user });
+    vi.stubGlobal("fetch", vi.fn().mockRejectedValue(new Error("offline")));
+    await useAuth.getState().refresh();
+    expect(useAuth.getState().user).toEqual(user);
+    answer({ error: "x" }, 401);
+    await useAuth.getState().refresh();
+    expect(useAuth.getState().user).toBeNull();
   });
 });

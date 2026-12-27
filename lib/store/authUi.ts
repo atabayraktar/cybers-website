@@ -1,7 +1,7 @@
 import { create } from "zustand";
 
-export type AuthTab = "login" | "signup" | "forgot" | "sent" | "reset";
-export type ProfileTab = "info" | "addresses" | "cards" | "orders";
+export type AuthTab = "login" | "signup" | "verify" | "forgot" | "reset";
+export type ProfileTab = "info" | "addresses" | "orders";
 
 type UiState = {
   auth: AuthTab | null;

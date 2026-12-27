@@ -3,10 +3,21 @@ import { useState } from "react";
 import { AddressForm } from "@/components/checkout/AddressForm";
 import { Button } from "@/components/ui/Button";
 import { emptyAddress, validateAddress, type AddressInput } from "@/lib/checkout/validate";
-import { useAccount } from "@/lib/store/account";
+import { useAuth } from "@/lib/store/auth";
 
 export function AddressesTab() {
-  const { addresses, saveAddress, removeAddress, setDefaultAddress } = useAccount();
+  const { addresses, act } = useAuth();
+  const [problem, setProblem] = useState("");
+  const run = async (action: string, body: object) => {
+    const error = await act(action, body);
+    setProblem(error ?? "");
+    return !error;
+  };
+  const alert = problem && (
+    <p role="alert" className="font-mono text-xs text-[#d92d20]">
+      {problem}
+    </p>
+  );
   const [edit, setEdit] = useState<{ id?: string; v: AddressInput } | null>(null);
   const [errors, setErrors] = useState({});
 
@@ -14,17 +25,12 @@ export function AddressesTab() {
     return (
       <form
         className="flex flex-col gap-4"
-        onSubmit={(e) => {
+        onSubmit={async (e) => {
           e.preventDefault();
           const er = validateAddress(edit.v, false);
           setErrors(er);
           if (Object.keys(er).length) return;
-          saveAddress({
-            ...edit.v,
-            id: edit.id,
-            isDefault: addresses.find((a) => a.id === edit.id)?.isDefault,
-          });
-          setEdit(null);
+          if (await run("adres", { ...edit.v, id: edit.id })) setEdit(null);
         }}
       >
         <AddressForm
@@ -33,9 +39,18 @@ export function AddressesTab() {
           onChange={(v) => setEdit({ ...edit, v })}
           showEmail={false}
         />
+        {alert}
         <div className="flex gap-2">
           <Button type="submit" label="kaydet" pastel={3} />
-          <Button type="button" label="vazgeç" variant="ghost" onClick={() => setEdit(null)} />
+          <Button
+            type="button"
+            label="vazgeç"
+            variant="ghost"
+            onClick={() => {
+              setProblem("");
+              setEdit(null);
+            }}
+          />
         </div>
       </form>
     );
@@ -69,13 +84,19 @@ export function AddressesTab() {
                 type="button"
                 label="varsayılan yap"
                 variant="ghost"
-                onClick={() => setDefaultAddress(a.id)}
+                onClick={() => run("adres-varsayilan", { id: a.id })}
               />
             )}
-            <Button type="button" label="sil" variant="ghost" onClick={() => removeAddress(a.id)} />
+            <Button
+              type="button"
+              label="sil"
+              variant="ghost"
+              onClick={() => run("adres-sil", { id: a.id })}
+            />
           </div>
         </div>
       ))}
+      {alert}
       <Button
         type="button"
         label="yeni adres ekle"

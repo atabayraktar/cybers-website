@@ -109,6 +109,5 @@ export interface Api {
   getProduct(slug: string): Promise<Product | null>;
   getCategories(): Promise<Category[]>;
   getEvents(): Promise<EventItem[]>;
-  getOrders(): Promise<Order[]>;
   getContent(): Promise<SiteContent>;
 }

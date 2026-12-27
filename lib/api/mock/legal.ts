@@ -104,7 +104,7 @@ export const legalDocs: LegalDoc[] = [
     sections: [
       {
         heading: "Hangi bilgileri alıyoruz",
-        body: "Sipariş verirken ad soyad, e-posta, telefon ve teslimat adresi; ödeme güvenliği için IP adresi alınır. Bu bilgiler siparişi hazırlamak, teslim etmek ve seninle iletişim kurmak için kullanılır.",
+        body: "Üye olursan ad soyad, e-posta, şifrenin geri çevrilemeyen özeti ve eklersen telefon ile adreslerin hesabında tutulur. Hesabını, hesabım bölümünden istediğin zaman kalıcı olarak silebilirsin.\n\nSipariş verirken ad soyad, e-posta, telefon ve teslimat adresi; ödeme güvenliği için IP adresi alınır. Bu bilgiler siparişi hazırlamak, teslim etmek ve seninle iletişim kurmak için kullanılır.",
       },
       {
         heading: "Kart bilgileri",
@@ -116,7 +116,7 @@ export const legalDocs: LegalDoc[] = [
       },
       {
         heading: "Tarayıcıda saklananlar",
-        body: "Sepet, favoriler ve oturum gibi bilgiler sitenin çalışması için kendi tarayıcında saklanır. Tarayıcı ayarlarından silebilirsin. Site reklam veya analiz çerezi kullanmaz. Ödeme adımında iyzico kendi zorunlu çerezlerini kullanabilir.",
+        body: "Sepet ve favoriler gibi bilgiler sitenin çalışması için kendi tarayıcında saklanır. Giriş yaptığında oturumunu açık tutan, 30 gün geçerli zorunlu bir çerez kullanılır. Tarayıcı ayarlarından silebilirsin. Site reklam veya analiz çerezi kullanmaz. Ödeme adımında iyzico kendi zorunlu çerezlerini kullanabilir.",
       },
       {
         heading: "Güvenlik",
@@ -135,11 +135,11 @@ export const legalDocs: LegalDoc[] = [
       { heading: "Veri sorumlusu", body: seller },
       {
         heading: "İşlenen veriler",
-        body: "Kimlik (ad soyad), iletişim (e-posta, telefon, adres), müşteri işlem (sipariş, iade ve ödeme sonucu) ve işlem güvenliği (IP adresi) verileri.",
+        body: "Kimlik (ad soyad), iletişim (e-posta, telefon, adres), üyelik (hesap bilgileri), müşteri işlem (sipariş, iade ve ödeme sonucu) ve işlem güvenliği (IP adresi) verileri.",
       },
       {
         heading: "Amaçlar ve hukuki sebepler",
-        body: "Veriler; siparişin alınması, ödenmesi, teslimi ve iadesi için sözleşmenin kurulması veya ifası, fatura ve saklama yükümlülükleri için hukuki yükümlülüğün yerine getirilmesi, uyuşmazlıklar için bir hakkın tesisi, kullanılması veya korunması sebeplerine dayanarak 6698 sayılı Kanun'un 5. maddesi kapsamında işlenir.",
+        body: "Veriler; üyelik hesabının açılması ve yürütülmesi ile siparişin alınması, ödenmesi, teslimi ve iadesi için sözleşmenin kurulması veya ifası, fatura ve saklama yükümlülükleri için hukuki yükümlülüğün yerine getirilmesi, uyuşmazlıklar için bir hakkın tesisi, kullanılması veya korunması sebeplerine dayanarak 6698 sayılı Kanun'un 5. maddesi kapsamında işlenir.",
       },
       {
         heading: "Toplama yöntemi",
