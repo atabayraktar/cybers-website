@@ -34,8 +34,8 @@ export function changesBetween(saved: AdminData, draft: AdminData): Changes {
 const KEYS = ["products", "categories", "events", "site"] as const;
 
 type AdminState = {
-  /** Nobody is signed in to the panel. */
-  out: boolean;
+  /** Nobody is signed in to the panel; null: as the server said when the page opened. */
+  out: boolean | null;
   leave: () => Promise<void>;
   /** What is in the database. */
   saved: AdminData | null;
@@ -54,7 +54,7 @@ type AdminState = {
 
 /** Edits stay in memory until "kaydet" puts them on the site. */
 export const useAdmin = create<AdminState>()((set, get) => ({
-  out: false,
+  out: null,
   leave: async () => {
     await adminFetch("giris/cikis", {});
     set({ out: true, saved: null, draft: null });

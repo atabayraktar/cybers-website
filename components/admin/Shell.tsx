@@ -94,11 +94,13 @@ function SaveBar() {
   );
 }
 
-export function Shell({ children }: { children: React.ReactNode }) {
+export function Shell({ signedIn, children }: { signedIn: boolean; children: React.ReactNode }) {
   const ready = useAdmin((s) => !!s.draft);
   const error = useAdmin((s) => s.error);
-  const out = useAdmin((s) => s.out);
-  useEffect(() => void useAdmin.getState().load(), []);
+  const out = useAdmin((s) => s.out) ?? !signedIn;
+  useEffect(() => {
+    if (signedIn) void useAdmin.getState().load();
+  }, [signedIn]);
   if (out) return <Login />;
   return (
     <div className="min-h-dvh pb-28 lg:grid lg:grid-cols-[14rem_minmax(0,1fr)]">

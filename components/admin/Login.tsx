@@ -37,7 +37,7 @@ export function Login() {
         onSubmit={submit}
         className="w-full max-w-sm border-2 border-ink bg-page p-6 sm:p-8"
       >
-        <Glitch trigger={ticket}>
+        <Glitch trigger={ticket} rows=":scope > * > *">
           <div className="flex flex-col gap-5">
             <Logo aria-hidden className="h-auto w-40" />
             <h1 className="font-display text-2xl leading-tight">

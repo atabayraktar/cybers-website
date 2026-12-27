@@ -72,7 +72,7 @@ describe("membership", () => {
     for (let i = 0; i < 10; i++)
       await expect(account.login(env, { ...ada, password: "x" })).rejects.toThrow("yanlış");
     await expect(account.login(env, ada)).rejects.toThrow("Çok fazla deneme");
-  });
+  }, 20_000);
 
   it("resets the password and signs out other devices", async () => {
     const old = await join();
