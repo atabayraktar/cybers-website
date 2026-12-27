@@ -565,8 +565,16 @@ function slug(): TriMesh {
 }
 
 /** Hero set, in MESH order (lib/ascii/mesh.ts). */
-let cache: TriMesh[] | null = null;
-export function triMeshes(): TriMesh[] {
-  cache ??= [mug(), bowl(), plate(), tallMug(), vase(), slug(), wrinkledCup(), ashtray(), jug()];
-  return cache;
-}
+const cache: TriMesh[] = [];
+export const triBuilders: readonly (() => TriMesh)[] = [
+  mug,
+  bowl,
+  plate,
+  tallMug,
+  vase,
+  slug,
+  wrinkledCup,
+  ashtray,
+  jug,
+].map((build, i) => () => (cache[i] ??= build()));
+export const triMeshes = (): TriMesh[] => triBuilders.map((build) => build());

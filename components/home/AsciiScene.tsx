@@ -1,6 +1,8 @@
 "use client";
 import { useEffect, useRef } from "react";
-import { createEngine } from "@/lib/ascii/engine";
+import { createEngine, RAMP, type Engine } from "@/lib/ascii/engine";
+import { createGLRenderer } from "@/lib/ascii/glRenderer";
+import { triBuilders } from "@/lib/ascii/tri";
 import { useReducedMotion } from "@/lib/hooks/useReducedMotion";
 
 /**
@@ -14,8 +16,16 @@ export default function AsciiScene() {
   const reduced = useReducedMotion();
   useEffect(() => {
     const seed = Number(document.documentElement.dataset.seed ?? 1);
-    const engine = createEngine(ref.current!, { reduced, seed, overlay: over.current });
-    return engine.destroy;
+    let engine: Engine | undefined;
+    let gone = false;
+    void createGLRenderer(triBuilders, RAMP.length).then((gl) => {
+      if (gone) gl?.destroy();
+      else engine = createEngine(ref.current!, { reduced, seed, overlay: over.current, gl });
+    });
+    return () => {
+      gone = true;
+      engine?.destroy();
+    };
   }, [reduced]);
   return (
     <>

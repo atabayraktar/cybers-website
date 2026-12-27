@@ -73,6 +73,11 @@ void main(){
   o = vec4(level / 255.0, 0.0, 0.0, 1.0);
 }`;
 
+/** Lets the page breathe between two pieces of setup work. */
+const pause = (ms = 0) => new Promise<void>((r) => setTimeout(r, ms));
+const MAX_POLLS = 200;
+
+/** Starts compiling; asking for the result right away would freeze the page, so see `finish`. */
 function program(gl: WebGL2RenderingContext, vs: string, fs: string) {
   const p = gl.createProgram()!;
   for (const [type, src] of [
@@ -82,15 +87,44 @@ function program(gl: WebGL2RenderingContext, vs: string, fs: string) {
     const s = gl.createShader(type)!;
     gl.shaderSource(s, src);
     gl.compileShader(s);
-    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s) ?? "");
     gl.attachShader(p, s);
   }
   gl.linkProgram(p);
-  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p) ?? "");
   return p;
 }
 
-export function createGLRenderer(meshes: TriMesh[], levels: number): GLRenderer | null {
+/** Waits for the driver to compile in the background where it can tell us, then checks the result. */
+async function finish(gl: WebGL2RenderingContext, programs: WebGLProgram[]) {
+  const ext = gl.getExtension("KHR_parallel_shader_compile");
+  for (const p of programs) {
+    for (let i = 0; ext && i < MAX_POLLS; i++) {
+      if (gl.isContextLost() || gl.getProgramParameter(p, ext.COMPLETION_STATUS_KHR)) break;
+      await pause(16);
+    }
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p) ?? "");
+  }
+}
+
+/** Waits until the GPU has done everything sent so far, without blocking the page. */
+async function settled(gl: WebGL2RenderingContext) {
+  const sync = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
+  gl.flush();
+  if (!sync) return;
+  for (let i = 0; i < MAX_POLLS && !gl.isContextLost(); i++) {
+    await pause(16);
+    if (gl.getSyncParameter(sync, gl.SYNC_STATUS) === gl.SIGNALED) break;
+  }
+  gl.deleteSync(sync);
+}
+
+/**
+ * Setup runs in small steps with pauses, so opening the home page never freezes scrolling or taps.
+ * `meshes` are builders, called one per step.
+ */
+export async function createGLRenderer(
+  meshes: readonly (() => TriMesh)[],
+  levels: number,
+): Promise<GLRenderer | null> {
   const canvas = document.createElement("canvas");
   canvas.width = canvas.height = 1;
   const gl = canvas.getContext("webgl2", {
@@ -105,6 +139,7 @@ export function createGLRenderer(meshes: TriMesh[], levels: number): GLRenderer 
   try {
     scene = program(gl, SCENE_VS, SCENE_FS);
     cell = program(gl, FS_TRI_VS, CELL_FS);
+    await finish(gl, [scene, cell]);
   } catch {
     return null;
   }
@@ -119,7 +154,7 @@ export function createGLRenderer(meshes: TriMesh[], levels: number): GLRenderer 
     levels: gl.getUniformLocation(cell, "uLevels"),
   };
 
-  const vaos = meshes.map((m) => {
+  const upload = (m: TriMesh) => {
     const vao = gl.createVertexArray()!;
     gl.bindVertexArray(vao);
     const attr = (loc: number, data: Float32Array, size: number) => {
@@ -136,7 +171,12 @@ export function createGLRenderer(meshes: TriMesh[], levels: number): GLRenderer 
     gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib);
     gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, m.idx, gl.STATIC_DRAW);
     return { vao, count: m.idx.length };
-  });
+  };
+  const vaos: ReturnType<typeof upload>[] = [];
+  for (const build of meshes) {
+    await pause();
+    vaos.push(upload(build()));
+  }
   const empty = gl.createVertexArray();
   gl.bindVertexArray(null);
 
@@ -200,39 +240,48 @@ export function createGLRenderer(meshes: TriMesh[], levels: number): GLRenderer 
     return D;
   };
 
+  const draw = (bodies: GLBody[], cols: number, rows: number, gridW: number, gridH: number) => {
+    alloc(cols, rows);
+    const D = camera(gridW, gridH);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, sceneFbo);
+    gl.viewport(0, 0, cols * SS, rows * SS);
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.enable(gl.DEPTH_TEST);
+    gl.disable(gl.CULL_FACE);
+    gl.useProgram(scene);
+    gl.uniformMatrix4fv(U.vp, false, vp);
+    gl.uniform3f(U.cam, 0, 0, D);
+    for (const b of bodies) {
+      const m = vaos[b.mesh];
+      if (!m) continue;
+      gl.uniformMatrix3fv(U.rot, false, b.rot);
+      gl.uniform3f(U.t, b.x - gridW / 2, gridH / 2 - b.y, 0);
+      gl.uniform1f(U.s, b.r);
+      gl.bindVertexArray(m.vao);
+      gl.drawElements(gl.TRIANGLES, m.count, gl.UNSIGNED_INT, 0);
+    }
+    gl.disable(gl.DEPTH_TEST);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, cellFbo);
+    gl.viewport(0, 0, cols, rows);
+    gl.useProgram(cell);
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_2D, sceneTex);
+    gl.uniform1i(U.tex, 0);
+    gl.uniform2f(U.grid, cols, rows);
+    gl.uniform1f(U.levels, levels);
+    gl.bindVertexArray(empty);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  };
+
+  // the first draw makes the driver build its pipelines: do a tiny one now and wait for it in the background
+  const rot = rotation(new Float32Array(9), 0, 0, 0);
+  draw([{ mesh: 0, x: 8, y: 8, r: 4, rot }], 16, 16, 16, 16);
+  await settled(gl);
+
   return {
     render(bodies, cols, rows, gridW, gridH) {
-      alloc(cols, rows);
-      const D = camera(gridW, gridH);
-      gl.bindFramebuffer(gl.FRAMEBUFFER, sceneFbo);
-      gl.viewport(0, 0, cols * SS, rows * SS);
-      gl.clearColor(0, 0, 0, 0);
-      gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-      gl.enable(gl.DEPTH_TEST);
-      gl.disable(gl.CULL_FACE);
-      gl.useProgram(scene);
-      gl.uniformMatrix4fv(U.vp, false, vp);
-      gl.uniform3f(U.cam, 0, 0, D);
-      for (const b of bodies) {
-        const m = vaos[b.mesh];
-        if (!m) continue;
-        gl.uniformMatrix3fv(U.rot, false, b.rot);
-        gl.uniform3f(U.t, b.x - gridW / 2, gridH / 2 - b.y, 0);
-        gl.uniform1f(U.s, b.r);
-        gl.bindVertexArray(m.vao);
-        gl.drawElements(gl.TRIANGLES, m.count, gl.UNSIGNED_INT, 0);
-      }
-      gl.disable(gl.DEPTH_TEST);
-      gl.bindFramebuffer(gl.FRAMEBUFFER, cellFbo);
-      gl.viewport(0, 0, cols, rows);
-      gl.useProgram(cell);
-      gl.activeTexture(gl.TEXTURE0);
-      gl.bindTexture(gl.TEXTURE_2D, sceneTex);
-      gl.uniform1i(U.tex, 0);
-      gl.uniform2f(U.grid, cols, rows);
-      gl.uniform1f(U.levels, levels);
-      gl.bindVertexArray(empty);
-      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      draw(bodies, cols, rows, gridW, gridH);
       gl.readPixels(0, 0, cols, rows, gl.RGBA, gl.UNSIGNED_BYTE, px);
       // GL rows run bottom-up
       for (let y = 0; y < rows; y++) {

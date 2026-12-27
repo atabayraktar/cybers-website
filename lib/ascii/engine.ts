@@ -1,7 +1,6 @@
-import { createGLRenderer, rotation, type GLBody } from "./glRenderer";
+import { rotation, type GLBody, type GLRenderer } from "./glRenderer";
 import { MESH, meshes, type Mesh } from "./mesh";
 import { createBodies, stepBodies, type Body, type Pointer } from "./scene";
-import { triMeshes } from "./tri";
 import { trailRects } from "./trailRects";
 
 export type Engine = { destroy: () => void };
@@ -136,13 +135,19 @@ export function renderMesh(
  */
 export function createEngine(
   canvas: HTMLCanvasElement,
-  opts: { reduced: boolean; seed: number; overlay?: HTMLCanvasElement | null },
+  opts: {
+    reduced: boolean;
+    seed: number;
+    overlay?: HTMLCanvasElement | null;
+    /** From createGLRenderer; null = no WebGL2, points are used instead. */
+    gl: GLRenderer | null;
+  },
 ): Engine {
   const ctx = canvas.getContext("2d", { alpha: true })!;
   // overlay sits above the trail photos with mix-blend-mode: difference; white glyphs there = negative
   const ov = opts.overlay?.getContext("2d", { alpha: true }) ?? null;
   let ovDirty = false;
-  const gl = createGLRenderer(triMeshes(), RAMP.length);
+  const { gl } = opts;
   const M = gl ? [] : meshes();
   let w = 0,
     h = 0,
