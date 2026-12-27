@@ -7,7 +7,7 @@ import { moveItem, slugify } from "@/lib/admin/array";
 import type { Product } from "@/lib/api/types";
 import { useAdmin } from "@/lib/store/admin";
 import { PhotoAdder } from "./PhotoAdder";
-import { Area, Chips, IconButton, Toggle } from "./ui";
+import { Area, Chips, IconButton } from "./ui";
 
 /** Slides in from the right. Every edit goes straight to the draft; the save bar writes it. */
 export function ProductDrawer({ id, onClose }: { id: string | null; onClose: () => void }) {
@@ -81,11 +81,9 @@ function Editor({ p, onClose }: { p: Product; onClose: () => void }) {
   return (
     <div className="flex flex-col gap-6 p-5 pb-32 sm:p-6 sm:pb-32">
       <div className="flex items-center justify-between gap-3">
-        <Toggle
-          on={p.published}
-          label={p.published ? "yayında" : "gizli"}
-          onChange={(published) => set({ published })}
-        />
+        <p className="bg-ink px-2 py-1 font-mono text-xs text-white">
+          {p.stock > 0 ? "stokta" : "tükendi"}
+        </p>
         <IconButton icon="close" label="Kapat" onClick={onClose} />
       </div>
 

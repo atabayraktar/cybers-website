@@ -72,7 +72,7 @@ export const leave = (env: Db, token: string) =>
 /* ---- the shop's content ---- */
 
 export async function readAll(env: Db): Promise<AdminData> {
-  const [products, parts] = await Promise.all([readProducts(env, true), readParts(env)]);
+  const [products, parts] = await Promise.all([readProducts(env), readParts(env)]);
   return { products, ...parts };
 }
 
@@ -105,19 +105,10 @@ export async function saveChanges(env: Db, c: Changes) {
     ...changed.map(({ product: p, wasStock }) =>
       env.DB.prepare(
         `INSERT INTO products (id, slug, price, stock, published, created_at, data)
-         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)
-         ON CONFLICT(id) DO UPDATE SET slug = ?2, price = ?3, published = ?5, created_at = ?6, data = ?7,
-           stock = MAX(0, stock + ?8)`,
-      ).bind(
-        p.id,
-        p.slug,
-        p.price,
-        p.stock,
-        p.published ? 1 : 0,
-        p.createdAt,
-        JSON.stringify(p),
-        p.stock - wasStock,
-      ),
+         VALUES (?1, ?2, ?3, ?4, 1, ?5, ?6)
+         ON CONFLICT(id) DO UPDATE SET slug = ?2, price = ?3, published = 1, created_at = ?5, data = ?6,
+           stock = MAX(0, stock + ?7)`,
+      ).bind(p.id, p.slug, p.price, p.stock, p.createdAt, JSON.stringify(p), p.stock - wasStock),
     ),
     ...parts.map((k) =>
       env.DB.prepare("INSERT OR REPLACE INTO content VALUES (?, ?)").bind(k, JSON.stringify(c[k])),

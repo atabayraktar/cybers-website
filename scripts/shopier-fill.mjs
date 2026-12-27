@@ -1,5 +1,5 @@
 /**
- * Fills published products that have no size text from the owner's own Shopier account, through the
+ * Fills products that have no size text from the owner's own Shopier account, through the
  * official API (read only). Needs SHOPIER_TOKEN in .env.local. Run: npm run shopier:fill
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";

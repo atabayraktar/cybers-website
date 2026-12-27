@@ -191,4 +191,4 @@ export const homeShare = () =>
   });
 
 export const usable = (p) =>
-  p.published && p.images[0]?.src.startsWith("/") && existsSync(`public${p.images[0].src}`);
+  p.images[0]?.src.startsWith("/") && existsSync(`public${p.images[0].src}`);

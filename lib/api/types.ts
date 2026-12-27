@@ -18,7 +18,6 @@ export type Product = {
   description: string;
   images: ProductImage[];
   createdAt: string;
-  published: boolean;
 };
 export type Category = { id: string; slug: string; name: string; order: number };
 export type EventItem = {

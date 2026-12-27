@@ -9,17 +9,15 @@ import { onColor } from "@/lib/theme/contrast";
 import { ProductDrawer } from "./ProductDrawer";
 import { Chips, pastel } from "./ui";
 
-type Status = "live" | "out" | "hidden" | "all";
+type Status = "live" | "out" | "all";
 const STATUS: Record<Status, (p: Product) => boolean> = {
-  live: (p) => p.published && p.stock > 0,
-  out: (p) => p.published && p.stock === 0,
-  hidden: (p) => !p.published,
+  live: (p) => p.stock > 0,
+  out: (p) => p.stock === 0,
   all: () => true,
 };
 const LABEL: Record<Status, string> = {
-  live: "satışta",
+  live: "stokta",
   out: "tükendi",
-  hidden: "gizli",
   all: "hepsi",
 };
 const lower = (s: string) => s.toLocaleLowerCase("tr");
@@ -54,10 +52,9 @@ export function Products() {
       description: "",
       images: [],
       createdAt: new Date().toISOString(),
-      published: false,
     };
     useAdmin.getState().patch({ products: [product, ...products] });
-    setStatus("hidden");
+    setStatus("live");
     setQ("");
     setOpen(id);
   }
@@ -114,7 +111,7 @@ const hash = (id: string) => [...id].reduce((a, c) => (a * 31 + c.charCodeAt(0))
 
 function Card({ p, on, onOpen }: { p: Product; on: boolean; onOpen: () => void }) {
   const img = p.images[0];
-  const state = !p.published ? "gizli" : p.stock === 0 ? "tükendi" : null;
+  const state = p.stock === 0 ? "tükendi" : null;
   return (
     <li>
       <button

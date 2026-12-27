@@ -25,18 +25,11 @@ const query = (sql) =>
 const save = (name, data) =>
   writeFileSync(`content/${name}.json`, `${JSON.stringify(data, null, 2)}\n`);
 
-const products = query(
-  "SELECT price, stock, published, data FROM products ORDER BY created_at DESC, id",
-).map((r) => ({ ...JSON.parse(r.data), price: r.price, stock: r.stock, published: !!r.published }));
+const products = query("SELECT price, stock, data FROM products ORDER BY created_at DESC, id").map(
+  (r) => ({ ...JSON.parse(r.data), price: r.price, stock: r.stock, published: undefined }),
+);
 const parts = query("SELECT key, value FROM content");
 if (!products.length || parts.length !== 3) throw new Error("The live database looks empty");
-save(
-  "products",
-  products.filter((p) => p.published),
-);
-save(
-  "products-archive",
-  products.filter((p) => !p.published),
-);
+save("products", products);
 for (const { key, value } of parts) save(key, JSON.parse(value));
 console.log(`content: ${products.length} products from the live database`);

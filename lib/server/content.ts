@@ -4,20 +4,19 @@ import type { Env } from "./env";
 
 type Db = Pick<Env, "DB">;
 export type Shop = {
-  /** Published only, newest first. */
+  /** Newest first, sold ones too. */
   products: Product[];
   categories: Category[];
   events: EventItem[];
   site: SiteData;
 };
-type ProductRow = { price: number; stock: number; published: number; data: string };
+type ProductRow = { price: number; stock: number; data: string };
 
 /** The columns win over the JSON: stock changes with every sale. */
 export const toProduct = (r: ProductRow): Product => ({
   ...(JSON.parse(r.data) as Product),
   price: r.price,
   stock: r.stock,
-  published: !!r.published,
 });
 
 export async function readParts(env: Db): Promise<Omit<Shop, "products">> {
@@ -32,13 +31,13 @@ export async function readParts(env: Db): Promise<Omit<Shop, "products">> {
 }
 export const readSite = async (env: Db) => (await readParts(env)).site;
 
-export async function readProducts(env: Db, all = false) {
+export async function readProducts(env: Db) {
   const { results } = await env.DB.prepare(
     // a piece someone is paying for right now still counts: pages are kept, holds may be given back
-    `SELECT p.price, p.stock + COALESCE(h.n, 0) stock, p.published, p.data FROM products p
+    `SELECT p.price, p.stock + COALESCE(h.n, 0) stock, p.data FROM products p
      LEFT JOIN (SELECT i.product_id, COUNT(*) n FROM orders o JOIN order_items i ON i.order_id = o.id
        WHERE o.status = 'pending' GROUP BY i.product_id) h ON h.product_id = p.id
-     ${all ? "" : "WHERE p.published = 1"} ORDER BY p.created_at DESC, p.id`,
+     ORDER BY p.created_at DESC, p.id`,
   ).all<ProductRow>();
   return results.map(toProduct);
 }

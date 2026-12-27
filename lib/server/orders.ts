@@ -88,7 +88,7 @@ export async function placeOrder(env: Db, userId: string | null, b: Record<strin
   await releaseExpired(env);
 
   const { results } = await env.DB.prepare(
-    `SELECT id, price, data FROM products WHERE published = 1 AND stock > 0
+    `SELECT id, price, data FROM products WHERE stock > 0
      AND id IN (${ids.map(() => "?").join()})`,
   )
     .bind(...ids)

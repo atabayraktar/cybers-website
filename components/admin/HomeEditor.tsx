@@ -73,11 +73,7 @@ function Showcase({ ids }: { ids: string[] }) {
   const term = q.trim().toLocaleLowerCase("tr");
   const hits = products
     .filter(
-      (p) =>
-        p.published &&
-        p.stock > 0 &&
-        !ids.includes(p.id) &&
-        p.name.toLocaleLowerCase("tr").includes(term),
+      (p) => p.stock > 0 && !ids.includes(p.id) && p.name.toLocaleLowerCase("tr").includes(term),
     )
     .slice(0, 8);
   return (

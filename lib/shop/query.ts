@@ -54,5 +54,6 @@ export function filterProducts(
     "fiyat-artan": (a, b) => a.price - b.price,
     "fiyat-azalan": (a, b) => b.price - a.price,
   };
-  return list.sort(by[q.sirala]);
+  // what can be bought comes first, sold pieces after it
+  return list.sort((a, b) => Number(b.stock > 0) - Number(a.stock > 0) || by[q.sirala](a, b));
 }

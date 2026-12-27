@@ -33,7 +33,6 @@ const product = (id: string, more: Partial<Product> = {}): Product => ({
   description: "",
   images: [{ src: "/a.webp", alt: "", transparent: false }],
   createdAt: "2026-01-01",
-  published: true,
   ...more,
 });
 const add = (...list: Product[]) =>
@@ -93,7 +92,7 @@ describe("saving", () => {
   it("refuses what would break the site and writes nothing", async () => {
     await add(product("a"));
     await expect(add(product("z", { name: " " }), product("y"))).rejects.toThrow("adı boş");
-    expect(await readProducts(env, true)).toHaveLength(1);
+    expect(await readProducts(env)).toHaveLength(1);
   });
   it("uses the shipping price the owner saved", async () => {
     await admin.saveChanges(env, {

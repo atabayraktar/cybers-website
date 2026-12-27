@@ -6,16 +6,14 @@ import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 
 const q = (v) => (typeof v === "string" ? `'${v.replaceAll("'", "''")}'` : Number(v));
-const rows = ["products", "products-archive"].flatMap((f) =>
-  JSON.parse(readFileSync(`content/${f}.json`, "utf8")),
-);
+const rows = JSON.parse(readFileSync("content/products.json", "utf8"));
 const file = ".wrangler/seed.sql";
 writeFileSync(
   file,
   rows
     .map(
       (p) =>
-        `INSERT OR REPLACE INTO products VALUES (${[p.id, p.slug, p.price, p.stock, p.published, p.createdAt, JSON.stringify(p)].map(q).join(", ")});`,
+        `INSERT OR REPLACE INTO products VALUES (${[p.id, p.slug, p.price, p.stock, 1, p.createdAt, JSON.stringify(p)].map(q).join(", ")});`,
     )
     .concat(
       ["categories", "events", "site"].map(

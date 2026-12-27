@@ -47,9 +47,7 @@ export default async function Page({ params }: Params) {
   const cat = categories.find((c) => c.id === p.categoryId);
   // the ones listed after this product, its own category first
   const at = all.findIndex((x) => x.id === p.id);
-  const others = [...all.slice(at + 1), ...all.slice(0, at)].filter(
-    (x) => x.published && x.stock > 0,
-  );
+  const others = [...all.slice(at + 1), ...all.slice(0, at)].filter((x) => x.stock > 0);
   const more = [
     ...others.filter((x) => x.categoryId === p.categoryId),
     ...others.filter((x) => x.categoryId !== p.categoryId),

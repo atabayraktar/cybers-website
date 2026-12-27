@@ -1,7 +1,6 @@
 import type { Category, EventItem, Product, SiteData } from "@/lib/api/types";
 
 export type AdminData = {
-  /** Published and hidden together. */
   products: Product[];
   categories: Category[];
   events: EventItem[];

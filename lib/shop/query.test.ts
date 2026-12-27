@@ -28,9 +28,18 @@ describe("shop query", () => {
   it("filters price range and sorts", () => {
     const r = run({ min: "500", max: "600", sirala: "fiyat-artan" });
     expect(r.every((p) => p.price >= 500 && p.price <= 600)).toBe(true);
-    expect(r.map((p) => p.price)).toEqual([...r.map((p) => p.price)].sort((a, b) => a - b));
-    const d = run({ sirala: "fiyat-azalan" });
+    for (const part of [r.filter((p) => p.stock > 0), r.filter((p) => p.stock === 0)]) {
+      const prices = part.map((p) => p.price);
+      expect(prices).toEqual([...prices].sort((a, b) => a - b));
+    }
+    const d = run({ sirala: "fiyat-azalan", stok: "stokta" });
     expect(d[0].price).toBeGreaterThanOrEqual(d[d.length - 1].price);
+  });
+  it("lists what can be bought before the sold pieces", () => {
+    for (const sirala of ["yeni", "eski", "fiyat-artan"]) {
+      const open = run({ sirala }).map((p) => p.stock > 0);
+      expect(open.lastIndexOf(true)).toBeLessThan(open.indexOf(false));
+    }
   });
   it("shows only favorites", () => {
     expect(run({ favoriler: "1" }, [products[2].id]).map((p) => p.id)).toEqual([products[2].id]);

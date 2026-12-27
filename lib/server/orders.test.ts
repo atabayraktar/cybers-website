@@ -15,9 +15,9 @@ const address = {
   district: "Merkez",
   line: "Deneme Sokak No 1",
 };
-const add = (id: string, { stock = 1, published = 1 } = {}) =>
-  env.DB.prepare("INSERT INTO products VALUES (?, ?, 500, ?, ?, '2026-01-01', ?)")
-    .bind(id, id, stock, published, JSON.stringify({ name: `Kupa ${id}`, images: [] }))
+const add = (id: string, { stock = 1 } = {}) =>
+  env.DB.prepare("INSERT INTO products VALUES (?, ?, 500, ?, 1, '2026-01-01', ?)")
+    .bind(id, id, stock, JSON.stringify({ name: `Kupa ${id}`, images: [] }))
     .run();
 const stock = async (id: string) =>
   (await env.DB.prepare("SELECT stock FROM products WHERE id = ?")
@@ -57,10 +57,9 @@ describe("orders", () => {
     expect(await stock("b")).toBe(0);
   });
 
-  it("holds nothing when one of the pieces is gone, hidden or unknown", async () => {
+  it("holds nothing when one of the pieces is gone or unknown", async () => {
     await add("gone", { stock: 0 });
-    await add("hidden", { published: 0 });
-    for (const x of ["gone", "hidden", "nope"])
+    for (const x of ["gone", "nope"])
       await expect(place(["a", x])).rejects.toThrow("satışta değil");
     expect(await stock("a")).toBe(1);
   });

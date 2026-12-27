@@ -20,24 +20,23 @@ function todo({ site, events, products }: AdminData): { text: string; href: stri
   add(cards, `${cards} atölye kartında fotoğraf eksik`, "/admin/anasayfa");
   const gone = site.showcaseIds.filter((id) => {
     const p = products.find((x) => x.id === id);
-    return !p || !p.published || p.stock === 0;
+    return !p || p.stock === 0;
   }).length;
   add(gone, `vitrinde satışta olmayan ${gone} ürün var`, "/admin/anasayfa");
   const ev = events.filter((e) => /\[.*\]/.test(e.title + e.location + e.description)).length;
   add(ev, `${ev} etkinlik hâlâ örnek yazılarla duruyor`, "/admin/etkinlikler");
   const legal = holes([...Object.values(site.seller), ...Object.values(site.delivery)]);
   add(legal, `satıcı ve kargo bilgilerinde ${legal} alan boş (yasal sayfalar)`, "/admin/ayarlar");
-  const size = products.filter((p) => p.published && p.stock > 0 && !p.sizeText).length;
+  const size = products.filter((p) => p.stock > 0 && !p.sizeText).length;
   add(size, `satıştaki ${size} ürünün ölçüsü yazmıyor`, "/admin/urunler");
   return list;
 }
 
 export function Dashboard() {
   const d = useAdmin((s) => s.draft!);
-  const live = d.products.filter((p) => p.published);
   const tiles = [
-    [live.filter((p) => p.stock > 0).length, "satışta", "/admin/urunler"],
-    [live.filter((p) => p.stock === 0).length, "tükendi", "/admin/urunler"],
+    [d.products.filter((p) => p.stock > 0).length, "satışta", "/admin/urunler"],
+    [d.products.filter((p) => p.stock === 0).length, "tükendi", "/admin/urunler"],
     [d.events.filter((e) => !isPast(e)).length, "yaklaşan etkinlik", "/admin/etkinlikler"],
   ] as const;
   const missing = todo(d);

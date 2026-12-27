@@ -13,8 +13,7 @@ export function findProblem(d: AdminData): string | null {
     if (!Number.isFinite(p.price) || p.price < 0) return `${who}: fiyat geçersiz.`;
     if (!Number.isInteger(p.stock) || p.stock < 0) return `${who}: stok geçersiz.`;
     if (!cats.has(p.categoryId)) return `${who}: kategori seç.`;
-    if (p.published && !p.images.length)
-      return `${who}: yayına almak için en az bir fotoğraf ekle.`;
+    if (!p.images.length) return `${who}: en az bir fotoğraf ekle.`;
   }
   for (const e of d.events) {
     if (!e.title.trim()) return "Bir etkinliğin başlığı boş.";

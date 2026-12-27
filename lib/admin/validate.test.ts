@@ -13,9 +13,7 @@ describe("content files", () => {
     const d = { products: products as Product[], categories, events, site };
     const [a, b] = d.products;
     expect(findProblem({ ...d, products: [a, { ...b, slug: a.slug }] })).toMatch(/bağlantı adı/);
-    expect(findProblem({ ...d, products: [{ ...a, published: true, images: [] }] })).toMatch(
-      /fotoğraf/,
-    );
+    expect(findProblem({ ...d, products: [{ ...a, images: [] }] })).toMatch(/fotoğraf/);
     expect(findProblem({ ...d, events: [{ ...d.events[0], date: "" }] })).toMatch(/tarih/);
     expect(findProblem({ ...d, events: [{ ...d.events[0], images: ["/a.webp"] }] })).toMatch(
       /fotoğraf/,
