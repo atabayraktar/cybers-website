@@ -118,7 +118,7 @@ export function legalDocs({ seller: SELLER, delivery: DELIVERY }: SiteData): Leg
         },
         {
           heading: "Tarayıcıda saklananlar",
-          body: "Sepet ve favoriler gibi bilgiler sitenin çalışması için kendi tarayıcında saklanır. Giriş yaptığında oturumunu açık tutan, 30 gün geçerli zorunlu bir çerez kullanılır. Tarayıcı ayarlarından silebilirsin. Site reklam veya analiz çerezi kullanmaz. Ödeme adımında iyzico kendi zorunlu çerezlerini kullanabilir.",
+          body: "Sepet ve favoriler gibi bilgiler sitenin çalışması için kendi tarayıcında saklanır. Giriş yaptığında oturumunu açık tutan, 30 gün geçerli zorunlu bir çerez kullanılır. Tarayıcı ayarlarından silebilirsin. Site reklam veya analiz çerezi kullanmaz. Hangi sayfaların kaç kez açıldığını Cloudflare Web Analytics ile, çerez kullanmadan ve kimseyi tek tek izlemeden sayarız. Ödeme adımında iyzico kendi zorunlu çerezlerini kullanabilir.",
         },
         {
           heading: "Güvenlik",

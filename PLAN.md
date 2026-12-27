@@ -65,4 +65,4 @@ Son güncelleme: 27 Aralık 2026
 - [ ] (Ata) ETBİS: basit usulde gerekli mi, muhasebeciye sor; gerekiyorsa kaydol
 - [x] Google Search Console: `cybers.studio` eklendi, sitemap gönderildi (cyber's Google hesabı; DNS'teki google-site-verification kaydı silinmemeli)
 - [x] Google İşletme Profili'nde site adresi `cybers.studio`
-- [ ] İsteğe bağlı: çerezsiz ziyaretçi istatistiği (Cloudflare Web Analytics)
+- [x] Çerezsiz ziyaretçi istatistiği: Cloudflare Web Analytics, kodu Cloudflare kendisi ekliyor (panelde Analytics > Web analytics)
