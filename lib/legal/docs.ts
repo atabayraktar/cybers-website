@@ -153,7 +153,7 @@ export function legalDocs({ seller: SELLER, delivery: DELIVERY }: SiteData): Leg
         },
         {
           heading: "Saklama süresi",
-          body: "Veriler, ilgili mevzuatta öngörülen veya işleme amacı için gereken süre boyunca saklanır; süre sonunda silinir, yok edilir veya anonim hale getirilir.",
+          body: "Veriler, ilgili mevzuatta öngörülen veya işleme amacı için gereken süre boyunca saklanır; süre sonunda silinir, yok edilir veya anonim hale getirilir. Güvenlik amacıyla haftalık yedek alınır; silinen veriler yedeklerden en geç 60 gün içinde çıkar.",
         },
         {
           heading: "Haklarınız",

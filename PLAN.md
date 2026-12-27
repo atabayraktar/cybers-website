@@ -3,7 +3,7 @@
 Bu dosya kaldığımız yeri tutar. Yeni oturumda önce burayı oku, biten işi işaretle.
 Son güncelleme: 27 Aralık 2026
 
-**Şu an neredeyiz:** Site https://cybers.studio, panel https://admin.cybers.studio (mail koduyla giriş). Üyelik, ürünler, yazılar, siparişler ve stok veritabanında. Panelde kaydedilen değişiklik yeniden yayınlamadan siteye geçer. Sırada: haftalık yedek, Shopier stok eşitleme (403 çözülünce), sonra kargo.
+**Şu an neredeyiz:** Site https://cybers.studio, panel https://admin.cybers.studio (mail koduyla giriş). Üyelik, ürünler, yazılar, siparişler ve stok veritabanında. Panelde kaydedilen değişiklik yeniden yayınlamadan siteye geçer. Sırada: Shopier stok eşitleme (403 çözülünce), sonra kargo.
 
 ## Kararlar
 
@@ -41,9 +41,9 @@ Son güncelleme: 27 Aralık 2026
 - [x] Mail: üyelik doğrulama, sipariş alındı, kargoya verildi; atölyeye "yeni sipariş" ve "iade gerekiyor"
 - [x] `admin.cybers.studio`: sadece `ADMIN_EMAILS` gizli ayarındaki adreslere kod gider (`npx wrangler secret put ADMIN_EMAILS`)
 - [x] Panel: ürün, stok, sipariş durumu, etkinlik, yazılar, fotoğraf yükleme; telefondan kullanılır
-- [ ] Panelde üye listesi
+- [x] Panelde üye listesi
 - [x] KVKK ve gizlilik metinleri üyeliğe göre güncellendi (siparişler gelince tekrar bak)
-- [ ] Haftalık yedek (D1 ayrıca 30 gün geriye dönebiliyor)
+- [x] Haftalık yedek: pazartesi 06:00, 60 gün saklanır (`worker.mjs`, `lib/server/backup.ts`). Liste ve geri yükleme: `npm run db:restore`. D1 ayrıca 30 gün geriye dönebiliyor
 - [x] Testler: aynı ürünü aynı anda alma, başkasının siparişini görememe, panelin dışarıya kapalı olması
 
 ## 3. Kargo
@@ -62,5 +62,6 @@ Son güncelleme: 27 Aralık 2026
 ## 5. Açılış
 
 - [ ] (Ata) ETBİS: basit usulde gerekli mi, muhasebeciye sor; gerekiyorsa kaydol
-- [ ] Google Search Console: `cybers.studio` ekle, sitemap gönder
+- [x] Google Search Console: `cybers.studio` eklendi, sitemap gönderildi (cyber's Google hesabı; DNS'teki google-site-verification kaydı silinmemeli)
+- [x] Google İşletme Profili'nde site adresi `cybers.studio`
 - [ ] İsteğe bağlı: çerezsiz ziyaretçi istatistiği (Cloudflare Web Analytics)

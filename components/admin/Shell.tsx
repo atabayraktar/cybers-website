@@ -17,6 +17,7 @@ const LINKS = [
   ["/admin/anasayfa", "ana sayfa"],
   ["/admin/etkinlikler", "etkinlikler"],
   ["/admin/siparisler", "siparişler"],
+  ["/admin/uyeler", "üyeler"],
   ["/admin/ayarlar", "ayarlar"],
 ] as const;
 

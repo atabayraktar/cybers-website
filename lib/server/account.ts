@@ -2,6 +2,7 @@ import type { Account, User } from "@/lib/account/types";
 import { MIN_PASSWORD } from "@/lib/account/types";
 import { emptyAddress, isEmail, validateAddress, type AddressInput } from "@/lib/checkout/validate";
 import { checkPassword, hashPassword, newCode, newId, newToken, sha256 } from "./crypto";
+import type { Member } from "@/lib/api/types";
 import type { Env } from "./env";
 import { sendMail } from "./mail";
 
@@ -287,6 +288,18 @@ export async function removeAccount(env: Db, u: UserRow, b: Body) {
     env.DB.prepare("DELETE FROM codes WHERE email = ?").bind(u.email),
     env.DB.prepare("DELETE FROM users WHERE id = ?").bind(u.id),
   ]);
+}
+
+/** For the panel: newest first, with what each has bought so far. */
+export async function allMembers(env: Db): Promise<Member[]> {
+  const { results } = await env.DB.prepare(
+    `SELECT u.id, u.name, u.email, u.phone, u.created_at AS createdAt,
+       COUNT(o.id) AS orders, COALESCE(SUM(o.total), 0) AS spent
+     FROM users u LEFT JOIN orders o
+       ON o.user_id = u.id AND o.status IN ('received', 'preparing', 'shipped', 'delivered')
+     GROUP BY u.id ORDER BY u.created_at DESC`,
+  ).all<Member>();
+  return results;
 }
 
 export async function saveAddress(env: Db, u: UserRow, b: Body) {

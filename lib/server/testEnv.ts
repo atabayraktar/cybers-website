@@ -18,7 +18,8 @@ export function fakeEnv() {
         first: async () => db.prepare(sql).get(...args) ?? null,
         all: async () => ({ results: db.prepare(sql).all(...args) }),
         run: async () => run(),
-        now: run,
+        // in a batch a SELECT gives its rows
+        now: () => (/^\s*SELECT/i.test(sql) ? { results: db.prepare(sql).all(...args) } : run()),
       };
     };
     return make([]);
@@ -42,5 +43,6 @@ export function fakeEnv() {
     },
     EMAIL: { send: async (m: (typeof mails)[number]) => void mails.push(m) },
   } as unknown as Env;
-  return { env, mails };
+  // several statements at once, for the backup test
+  return { env: Object.assign(env, { exec: (sql: string) => void db.exec(sql) }), mails };
 }

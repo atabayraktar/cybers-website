@@ -1,7 +1,9 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "cybers-website",
-  "main": ".open-next/worker.js",
+  "main": "worker.mjs",
+  // weekly backup, Mondays 03:00 UTC (06:00 in Turkey)
+  "triggers": { "crons": ["0 3 * * MON"] },
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
@@ -33,6 +35,8 @@
     { "binding": "NEXT_INC_CACHE_KV", "id": "538a4e41accd4aa4be049bf5120a6a60" },
     // photos added in the panel
     { "binding": "PHOTOS", "id": "304636594a5d4085a6841084454780b0" },
+    // weekly copies of the shop's data; never served by the site
+    { "binding": "BACKUPS", "id": "149816268fec4c75abbf73e133bc4722" },
   ],
   "images": { "binding": "IMAGES" },
   "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["merhaba@cybers.studio"] }],

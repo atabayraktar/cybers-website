@@ -4,7 +4,7 @@ import type { Product } from "@/lib/api/types";
 import { categories, site } from "@/lib/content";
 import * as admin from "./admin";
 import { readProducts, readSite } from "./content";
-import { login, signup, verifySignup } from "./account";
+import { allMembers, login, signup, verifySignup } from "./account";
 import { placeOrder } from "./orders";
 import { fakeEnv } from "./testEnv";
 
@@ -113,5 +113,27 @@ describe("saving", () => {
     expect(o.total).toBe(623);
     // still shown as available while it is only held
     expect((await readProducts(env))[0].stock).toBe(1);
+  });
+});
+
+describe("member list", () => {
+  it("shows each member with paid orders only", async () => {
+    const add = (sql: string) => env.DB.prepare(sql).run();
+    await add(
+      "INSERT INTO users (id, email, name, password_hash, created_at) VALUES ('a', 'a@x.com', 'A', 'h', 1), ('b', 'b@x.com', 'B', 'h', 2)",
+    );
+    const order = (id: string, status: string) =>
+      add(
+        `INSERT INTO orders (id, user_id, visitor, status, email, address, shipping_price, total, created_at, hold_until) VALUES ('${id}', 'a', 'v', '${status}', 'a@x.com', '{}', 0, 300, 1, 1)`,
+      );
+    await order("1", "received");
+    await order("2", "shipped");
+    await order("3", "expired");
+    const list = await allMembers(env);
+    expect(list.map((m) => [m.id, m.orders, m.spent])).toEqual([
+      ["b", 0, 0],
+      ["a", 2, 600],
+    ]);
+    expect(JSON.stringify(list)).not.toContain("password");
   });
 });

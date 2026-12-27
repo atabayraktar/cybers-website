@@ -96,3 +96,14 @@ export type SiteData = {
   >;
   delivery: Record<"carrier" | "returnCarrier" | "dispatch" | "standard", string>;
 };
+
+/** One row of the panel's member list. */
+export type Member = {
+  id: string;
+  name: string;
+  email: string;
+  phone: string;
+  createdAt: number;
+  orders: number;
+  spent: number;
+};
