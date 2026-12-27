@@ -1,6 +1,6 @@
 # Yol haritası
 
-Bu dosya kaldığımız yeri tutar. Yeni oturumda önce burayı oku, biten işi işaretle.
+Kararlar ve bitenler burada. Sadece kalan işler: `KALANLAR.md`, yeni oturumda önce onu oku. Biten işi burada işaretle, oradan sil.
 Son güncelleme: 27 Aralık 2026
 
 **Şu an neredeyiz:** Site https://cybers.studio, panel https://admin.cybers.studio (mail koduyla giriş). Üyelik, ürünler, yazılar, siparişler ve stok veritabanında. Panelde kaydedilen değişiklik yeniden yayınlamadan siteye geçer. Sırada: Shopier stok eşitleme (403 çözülünce), sonra kargo.
@@ -36,7 +36,7 @@ Son güncelleme: 27 Aralık 2026
 - [x] Üyelik: kayıt, giriş, mail kodu, şifremi unuttum, adresler, hesabı silme; şifreler sadece hash olarak; deneme sınırı (`lib/server/account.ts`, tablo değişikliği `migrations/`, uygulama `npm run db:live`)
 - [x] Örnek siparişler, sahte giriş ve kart kaydetme kaldırıldı
 - [x] Sipariş: fiyat ve stok sunucuda hesaplanır, üyesiz sipariş de olur
-- [ ] Shopier API'si ürünlere 403 veriyor; Shopier'den erişim istenmeli
+- [ ] Shopier API'si ürünlere 403 veriyor; destek maili atıldı, cevap bekleniyor
 - [x] Stok: ödeme sırasında 30 dakika ayırma, aynı tek parça iki kişiye satılamaz
 - [ ] Shopier ile stok eşitleme (sitede satılınca Shopier'de, orada satılınca sitede düşer); önce Shopier API'sinin buna izin verdiğini doğrula
 - [x] Mail: üyelik doğrulama, sipariş alındı, kargoya verildi; atölyeye "yeni sipariş" ve "iade gerekiyor"
