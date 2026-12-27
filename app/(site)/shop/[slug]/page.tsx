@@ -9,19 +9,20 @@ import { StockNote } from "@/components/product/StockNote";
 import { DesktopImages, MobileGallery } from "@/components/product/ProductImages";
 import { FavoriteButton } from "@/components/shop/FavoriteButton";
 import { ScrambleText } from "@/components/ui/ScrambleText";
-import { api } from "@/lib/api";
 import { formatTL } from "@/lib/cart/calc";
 import { categoryPath, ldJson, plainName, productDescription, productLd, share } from "@/lib/seo";
+import { getShop, productPicture } from "@/lib/server/shop";
 
 type Params = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {
-  return (await api.getProducts()).map((p) => ({ slug: p.slug }));
+  return (await getShop()).products.map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
-  const [p, categories] = await Promise.all([api.getProduct(slug), api.getCategories()]);
+  const { products, categories } = await getShop();
+  const p = products.find((x) => x.slug === slug);
   if (!p) return {};
   const description = productDescription(
     p,
@@ -32,17 +33,14 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: plainName(p),
     description,
     alternates: { canonical: url },
-    openGraph: share(url, { title: plainName(p), description, image: p.slug }),
+    openGraph: share(url, { title: plainName(p), description, image: productPicture(p) }),
   };
 }
 
 export default async function Page({ params }: Params) {
   const { slug } = await params;
-  const [p, categories, all] = await Promise.all([
-    api.getProduct(slug),
-    api.getCategories(),
-    api.getProducts(),
-  ]);
+  const { products: all, categories, site } = await getShop();
+  const p = all.find((x) => x.slug === slug);
   if (!p) notFound();
   const cat = categories.find((c) => c.id === p.categoryId);
   // the ones listed after this product, its own category first
@@ -94,7 +92,7 @@ export default async function Page({ params }: Params) {
               <ScrambleText text={p.sizeText} trigger="inView" />
             </p>
             <p className="max-w-prose font-mono text-sm tall:text-base tall:leading-relaxed">
-              {p.description}
+              {[p.description, site.texts.care].filter(Boolean).join("\n\n")}
             </p>
           </section>
           <DesktopImages product={p} />

@@ -1,4 +1,4 @@
-import { api } from "@/lib/api";
+import { getShop } from "@/lib/server/shop";
 import { InfoBarTrack } from "./InfoBarTrack";
 
 export function InfoBarShell({ children }: { children?: React.ReactNode }) {
@@ -10,10 +10,11 @@ export function InfoBarShell({ children }: { children?: React.ReactNode }) {
 }
 
 export async function InfoBar() {
-  const { infoBar } = await api.getContent();
+  const { site } = await getShop();
+  const texts = site.infoBar.filter((i) => i.on && i.text.trim()).map((i) => i.text);
   return (
     <InfoBarShell>
-      <InfoBarTrack texts={infoBar} />
+      <InfoBarTrack texts={texts} />
     </InfoBarShell>
   );
 }

@@ -1,7 +1,6 @@
-import type { Category, EventItem, Product } from "@/lib/api/types";
+import type { Category, EventItem, Product, SiteData } from "@/lib/api/types";
 import { formatTL } from "@/lib/cart/calc";
-import { site } from "@/lib/content";
-import { SITE_URL, SOCIALS } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 export const BRAND = "cyber's atelier";
 export const HOME_TITLE = "cyber's atelier | El yapımı seramik, Çanakkale";
@@ -71,7 +70,7 @@ export function productDescription(p: Product, c?: Category) {
   return [
     `${plainName(p)}: tek parça, ${kind}`,
     p.sizeText,
-    p.description.replace(site.texts.care, "").replace(/\s*\(ikinci görsel\)/, ""),
+    p.description.replace(/\s*\(ikinci görsel\)/, ""),
     p.stock > 0 ? formatTL(p.price) : "Tükendi",
     "Çanakkale'de cyber's atelier'de üretildi",
   ]
@@ -87,7 +86,7 @@ export function productDescription(p: Product, c?: Category) {
  */
 export const share = (
   url: string,
-  { title = HOME_TITLE, description = HOME_DESCRIPTION, image = "site-home" } = {},
+  { title = HOME_TITLE, description = HOME_DESCRIPTION, image = "/og/site-home.jpg" } = {},
 ) => ({
   type: "website" as const,
   siteName: BRAND,
@@ -95,7 +94,7 @@ export const share = (
   url,
   title,
   description,
-  images: [{ url: `/og/${image}.jpg`, width: 1200, height: 630, type: "image/jpeg", alt: title }],
+  images: [{ url: image, width: 1200, height: 630, type: "image/jpeg", alt: title }],
 });
 
 const place = {
@@ -104,7 +103,7 @@ const place = {
   addressCountry: "TR",
 };
 
-export const homeLd = (events: EventItem[]) => ({
+export const homeLd = (events: EventItem[], site: SiteData) => ({
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -124,7 +123,7 @@ export const homeLd = (events: EventItem[]) => ({
         { "@type": "Person", name: "Ata" },
       ],
       knowsAbout: ["seramik", "polimer kil", "el yapımı obje", "linol baskı"],
-      sameAs: SOCIALS.map((s) => s.href).filter((h) => h.startsWith("http")),
+      sameAs: site.socials.map((s) => s.href).filter((h) => h.startsWith("http")),
     },
     {
       "@type": "WebSite",

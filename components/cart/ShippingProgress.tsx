@@ -1,8 +1,10 @@
-import { FREE_SHIPPING_THRESHOLD, formatTL, freeShippingRemaining } from "@/lib/cart/calc";
+import { useShopInfo } from "@/components/layout/ShopInfo";
+import { formatTL, freeShippingRemaining } from "@/lib/cart/calc";
 
 export function ShippingProgress({ subtotal }: { subtotal: number }) {
-  const left = freeShippingRemaining(subtotal);
-  const pct = Math.min(100, (subtotal / FREE_SHIPPING_THRESHOLD) * 100);
+  const { shipping } = useShopInfo();
+  const left = freeShippingRemaining(subtotal, shipping);
+  const pct = Math.min(100, (subtotal / (shipping.freeFrom || 1)) * 100);
   return (
     <div className="font-mono text-sm">
       <p>{left === 0 ? "kargo bedava!" : `${formatTL(left)} daha ekle, kargo bedava`}</p>

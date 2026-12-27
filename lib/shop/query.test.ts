@@ -1,8 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { categories } from "@/lib/content";
-import { products } from "@/lib/api/mock/products";
+import rows from "@/content/products.json";
+import type { Product } from "@/lib/api/types";
 import { filterProducts, parseQuery, toggleSlug } from "./query";
 
+const products = rows as Product[];
 const run = (sp: Record<string, string>, favs: string[] = []) =>
   filterProducts(products, parseQuery(sp), favs, categories);
 

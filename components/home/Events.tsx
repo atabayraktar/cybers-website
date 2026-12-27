@@ -1,12 +1,11 @@
 "use client";
 import { Scatter } from "@/components/stickers/Scatter";
 import type { EventItem } from "@/lib/api/types";
-import { site } from "@/lib/content";
 import { isPast, sortEvents } from "@/lib/events/sort";
 import { CREAM_SLOT, pickSlots, SLOT } from "@/lib/theme/slots";
 import { EventBox } from "./EventBox";
 
-export function Events({ events }: { events: EventItem[] }) {
+export function Events({ events, none }: { events: EventItem[]; none: string }) {
   const list = sortEvents(events);
   /* Each box gets its own colour; neighbours differ and none is the cream pastel, too close to the section ground. */
   const slots = pickSlots(list.length, {
@@ -36,7 +35,7 @@ export function Events({ events }: { events: EventItem[] }) {
             ]}
           />
           <p className="relative z-10 font-display text-[clamp(1.75rem,4vw,3rem)] leading-tight">
-            {site.texts.noEvents}
+            {none}
           </p>
         </div>
       ) : (

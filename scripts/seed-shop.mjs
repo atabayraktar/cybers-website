@@ -1,6 +1,6 @@
 /**
- * Copies content/products*.json into the database: `npm run db:seed` (this computer) or
- * `npm run db:seed -- --remote`. For the first fill only: it overwrites prices and stock.
+ * Copies content/*.json into the database: `npm run db:seed` (this computer) or
+ * `npm run db:seed -- --remote`. For the first fill only: it overwrites prices, stock and texts.
  */
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
@@ -16,6 +16,12 @@ writeFileSync(
     .map(
       (p) =>
         `INSERT OR REPLACE INTO products VALUES (${[p.id, p.slug, p.price, p.stock, p.published, p.createdAt, JSON.stringify(p)].map(q).join(", ")});`,
+    )
+    .concat(
+      ["categories", "events", "site"].map(
+        (k) =>
+          `INSERT OR REPLACE INTO content VALUES ('${k}', ${q(JSON.stringify(JSON.parse(readFileSync(`content/${k}.json`, "utf8"))))});`,
+      ),
     )
     .join("\n"),
 );

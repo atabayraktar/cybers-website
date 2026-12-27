@@ -1,6 +1,7 @@
 "use client";
 import Image from "next/image";
 import { EmptyCart } from "@/components/cart/EmptyCart";
+import { useShopInfo } from "@/components/layout/ShopInfo";
 import { Button } from "@/components/ui/Button";
 import { formatTL } from "@/lib/cart/calc";
 import { shopierUrl } from "@/lib/shopier";
@@ -8,6 +9,7 @@ import { useCartProducts, useHydrated } from "@/lib/store/catalog";
 
 /** Until iyzico is connected nothing can be paid here, so every piece links to its Shopier page. */
 export function ShopierHandoff() {
+  const { shopier } = useShopInfo();
   const hydrated = useHydrated();
   const products = useCartProducts();
   if (!hydrated) return <div className="lane-pad py-16 font-mono text-sm">yükleniyor…</div>;
@@ -49,7 +51,7 @@ export function ShopierHandoff() {
             </div>
             <Button
               label="Shopier'de al"
-              href={shopierUrl(p.id)}
+              href={shopierUrl(p.id, shopier)}
               pastel={i + 2}
               className="max-sm:w-full"
             />

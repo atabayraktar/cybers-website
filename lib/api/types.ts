@@ -65,13 +65,6 @@ export type SavedCard = {
   last4: string;
   holder: string;
 };
-export type SiteContent = {
-  infoBar: string[];
-  heroImages: { src: string; alt: string }[];
-  showcaseProductIds: string[];
-  about: SiteData["about"];
-  postcards: Postcard[];
-};
 /** Empty `src`: the postcard shows its placeholder. */
 export type Postcard = { src: string; alt: string };
 export type SocialName = "Instagram" | "TikTok" | "Mail" | "Shopier";
@@ -103,11 +96,3 @@ export type SiteData = {
   >;
   delivery: Record<"carrier" | "returnCarrier" | "dispatch" | "standard", string>;
 };
-
-export interface Api {
-  getProducts(): Promise<Product[]>;
-  getProduct(slug: string): Promise<Product | null>;
-  getCategories(): Promise<Category[]>;
-  getEvents(): Promise<EventItem[]>;
-  getContent(): Promise<SiteContent>;
-}

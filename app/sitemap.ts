@@ -1,12 +1,14 @@
 import type { MetadataRoute } from "next";
-import { api } from "@/lib/api";
 import { categoryPath } from "@/lib/seo";
+import { getShop, sorted } from "@/lib/server/shop";
 import { LEGAL, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [products, categories] = await Promise.all([api.getProducts(), api.getCategories()]);
+  const shop = await getShop();
+  const { products } = shop;
+  const categories = sorted(shop);
   const newest = (list: { createdAt: string }[]) =>
     list.map((p) => p.createdAt).sort((a, b) => b.localeCompare(a))[0];
   const at = (path: string) => `${SITE_URL}${path === "/" ? "" : path}`;

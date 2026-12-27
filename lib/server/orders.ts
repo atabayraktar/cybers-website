@@ -1,6 +1,7 @@
 import type { Order, OrderStatus, Product, SavedCard } from "@/lib/api/types";
 import { shippingFee, subtotal } from "@/lib/cart/calc";
 import { emptyAddress, validateAddress, type AddressInput } from "@/lib/checkout/validate";
+import { readSite } from "./content";
 import { Problem } from "./account";
 import { newId } from "./crypto";
 import type { Env } from "./env";
@@ -89,7 +90,7 @@ export async function placeOrder(env: Db, userId: string | null, b: Record<strin
   if (results.length !== ids.length) throw sold;
 
   const sub = subtotal(results.map((p) => p.price));
-  const fee = shippingFee(sub);
+  const fee = shippingFee(sub, (await readSite(env)).shipping);
   const id = newId();
   const now = Date.now();
   try {

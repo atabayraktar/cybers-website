@@ -9,6 +9,7 @@
   "routes": [
     { "pattern": "cybers.studio", "custom_domain": true },
     { "pattern": "www.cybers.studio", "custom_domain": true },
+    { "pattern": "admin.cybers.studio", "custom_domain": true },
   ],
   // one public address only: no duplicate of the shop on workers.dev
   "workers_dev": false,
@@ -20,7 +21,20 @@
       "database_id": "56c8a920-94d6-4e7a-a8f5-891418aece6f",
       "migrations_dir": "migrations",
     },
+    // the same database, under the name the page cache looks for
+    {
+      "binding": "NEXT_TAG_CACHE_D1",
+      "database_name": "cybers",
+      "database_id": "56c8a920-94d6-4e7a-a8f5-891418aece6f",
+    },
   ],
+  "kv_namespaces": [
+    // pages, kept until something in them changes
+    { "binding": "NEXT_INC_CACHE_KV", "id": "538a4e41accd4aa4be049bf5120a6a60" },
+    // photos added in the panel
+    { "binding": "PHOTOS", "id": "304636594a5d4085a6841084454780b0" },
+  ],
+  "images": { "binding": "IMAGES" },
   "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["merhaba@cybers.studio"] }],
   // sign-up, sign-in and code tries per visitor
   "ratelimits": [

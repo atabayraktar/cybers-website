@@ -1,5 +1,3 @@
-import { site } from "@/lib/content";
-
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://cybers.studio";
 
 export const NAV = [
@@ -9,8 +7,6 @@ export const NAV = [
   { label: "etkinlikler", href: "/#etkinlikler", section: "etkinlikler" },
   { label: "iletişim", href: "/#iletisim", section: "iletisim" },
 ] as const;
-
-export const SOCIALS = site.socials;
 
 export const LEGAL = [
   { label: "Mesafeli Satış Sözleşmesi", href: "/yasal/mesafeli-satis-sozlesmesi" },

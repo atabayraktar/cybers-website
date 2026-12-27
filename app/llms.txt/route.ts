@@ -1,26 +1,22 @@
-import { api } from "@/lib/api";
 import { formatTL } from "@/lib/cart/calc";
-import { site } from "@/lib/content";
 import { eventWhen } from "@/lib/events/sort";
 import { categoryPath, categoryText, HOME_DESCRIPTION, plainName } from "@/lib/seo";
-import { LEGAL, SITE_URL, SOCIALS } from "@/lib/site";
+import { getShop, sorted } from "@/lib/server/shop";
+import { LEGAL, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
 /** Plain summary of the shop for AI assistants (llmstxt.org): who, what, how it works, every product. */
 export async function GET() {
-  const [content, products, categories, events] = await Promise.all([
-    api.getContent(),
-    api.getProducts(),
-    api.getCategories(),
-    api.getEvents(),
-  ]);
+  const shop = await getShop();
+  const { products, events, site } = shop;
+  const categories = sorted(shop);
   const link = (name: string, path: string, note?: string) =>
     `- [${name}](${path.startsWith("http") ? path : SITE_URL + path})${note ? `: ${note}` : ""}`;
   const text = [
     "# cyber's atelier",
     `> ${HOME_DESCRIPTION}`,
-    content.about.text,
+    site.about.text,
     [
       "- Her ürün el yapımıdır ve her üründen sadece bir adet vardır.",
       "- Fiyatlar Türk lirasıdır.",
@@ -59,7 +55,7 @@ export async function GET() {
         .join("\n"),
     ]),
     "## İletişim",
-    SOCIALS.map((s) => link(s.label, s.href, s.handle.replace("\n", ""))).join("\n"),
+    site.socials.map((s) => link(s.label, s.href, s.handle.replace("\n", ""))).join("\n"),
     "## Optional",
     LEGAL.map((l) => link(l.label, l.href)).join("\n"),
   ].join("\n\n");

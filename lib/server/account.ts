@@ -29,7 +29,7 @@ export type Services = Pick<Env, "DB" | "EMAIL">;
 type Body = Record<string, unknown>;
 type UserRow = User & { id: string; password_hash: string };
 
-const str = (b: Body, k: string, max = 200) => {
+export const str = (b: Body, k: string, max = 200) => {
   const v = b[k];
   if (v !== undefined && typeof v !== "string") throw new Problem("Bilgiler okunamadı.");
   const s = (v ?? "").trim();
@@ -108,8 +108,8 @@ export async function readAccount(env: Db, u: UserRow): Promise<Account> {
 
 /* ---- mailed codes ---- */
 
-type Purpose = "signup" | "reset";
-async function issueCode(env: Db, purpose: Purpose, email: string, payload: object = {}) {
+type Purpose = "signup" | "reset" | "panel";
+export async function issueCode(env: Db, purpose: Purpose, email: string, payload: object = {}) {
   const now = Date.now();
   await env.DB.prepare("DELETE FROM codes WHERE created_at < ?")
     .bind(now - 60 * MIN)
@@ -136,7 +136,7 @@ async function issueCode(env: Db, purpose: Purpose, email: string, payload: obje
   return { ticket, code };
 }
 
-async function takeCode(env: Db, purpose: Purpose, b: Body) {
+export async function takeCode(env: Db, purpose: Purpose, b: Body) {
   const ticket = str(b, "ticket");
   const code = str(b, "code", 20).replace(/\s/g, "");
   // the try is counted before the code is compared

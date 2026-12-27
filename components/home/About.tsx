@@ -1,7 +1,7 @@
 import { Logo } from "@/components/layout/Logo";
 import { Scatter } from "@/components/stickers/Scatter";
 import { Cutout } from "@/components/ui/Cutout";
-import type { SiteContent } from "@/lib/api/types";
+import type { SiteData } from "@/lib/api/types";
 import { pickSlots } from "@/lib/theme/slots";
 import { NoteCard } from "./NoteCard";
 import { Parallax } from "./Parallax";
@@ -77,8 +77,8 @@ export function About({
   about,
   postcards,
 }: {
-  about: SiteContent["about"];
-  postcards: SiteContent["postcards"];
+  about: SiteData["about"];
+  postcards: SiteData["postcards"];
 }) {
   const piece = (id: string) => PIECES.find((p) => p.id === id)!;
   const [s0, s1, s2, s3, s4] = pickSlots(5, { start: 2, step: 5 });

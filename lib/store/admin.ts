@@ -1,55 +1,76 @@
 import { create } from "zustand";
 import type { Product } from "@/lib/api/types";
-import type { AdminData, PublishState } from "@/lib/admin/types";
+import type { AdminData, Changes } from "@/lib/admin/types";
 import { findProblem } from "@/lib/admin/validate";
 
 export async function adminFetch<T>(path: string, body?: unknown): Promise<T> {
   const r = await fetch(`/api/admin/${path}`, {
     method: body === undefined ? "GET" : "POST",
-    headers: { "content-type": "application/json", "x-cybers-admin": "1" },
+    headers: { "content-type": "application/json" },
     body: body === undefined ? undefined : JSON.stringify(body),
   });
   const j = await r.json().catch(() => ({ error: "Panel sunucusu yanıt vermedi." }));
+  if (r.status === 401) useAdmin.setState({ out: true });
   if (!r.ok) throw new Error(j.error);
   return j as T;
+}
+
+/** Only the differences travel, so nothing else in the shop is overwritten. */
+export function changesBetween(saved: AdminData, draft: AdminData): Changes {
+  const was = new Map(saved.products.map((p) => [p.id, p]));
+  const left = new Set(draft.products.map((p) => p.id));
+  const changes: Changes = {
+    products: draft.products
+      .filter((p) => was.get(p.id) !== p)
+      .map((product) => ({ product, wasStock: was.get(product.id)?.stock ?? 0 })),
+    removed: saved.products.filter((p) => !left.has(p.id)).map((p) => p.id),
+  };
+  if (draft.categories !== saved.categories) changes.categories = draft.categories;
+  if (draft.events !== saved.events) changes.events = draft.events;
+  if (draft.site !== saved.site) changes.site = draft.site;
+  return changes;
 }
 
 const KEYS = ["products", "categories", "events", "site"] as const;
 
 type AdminState = {
-  /** What is on disk. */
+  /** Nobody is signed in to the panel. */
+  out: boolean;
+  leave: () => Promise<void>;
+  /** What is in the database. */
   saved: AdminData | null;
   /** What the panel shows, edits included. */
   draft: AdminData | null;
   instagram: string[];
   busy: boolean;
   error: string;
-  publish: PublishState;
   load: () => Promise<void>;
   patch: (p: Partial<AdminData>) => void;
   patchSite: (p: Partial<AdminData["site"]>) => void;
   patchProduct: (id: string, p: Partial<Product>) => void;
   reset: () => void;
   save: () => Promise<boolean>;
-  startPublish: () => Promise<void>;
-  pollPublish: () => Promise<void>;
 };
 
-/** Edits stay in memory until "kaydet" writes them to /content. */
+/** Edits stay in memory until "kaydet" puts them on the site. */
 export const useAdmin = create<AdminState>()((set, get) => ({
+  out: false,
+  leave: async () => {
+    await adminFetch("giris/cikis", {});
+    set({ out: true, saved: null, draft: null });
+  },
   saved: null,
   draft: null,
   instagram: [],
   busy: false,
   error: "",
-  publish: { state: "idle", step: "" },
   load: async () => {
-    if (get().draft) return;
+    if (get().draft) return set({ out: false });
     try {
       const { data, instagram } = await adminFetch<{ data: AdminData; instagram: string[] }>(
         "icerik",
       );
-      set({ saved: data, draft: data, instagram, error: "" });
+      set({ saved: data, draft: data, instagram, error: "", out: false });
     } catch (e) {
       set({ error: (e as Error).message });
     }
@@ -74,9 +95,7 @@ export const useAdmin = create<AdminState>()((set, get) => ({
     }
     set({ busy: true, error: "" });
     try {
-      const changed = Object.fromEntries(
-        KEYS.filter((k) => draft[k] !== saved[k]).map((k) => [k, draft[k]]),
-      );
+      const changed = changesBetween(saved, draft);
       const { data } = await adminFetch<{ data: AdminData }>("icerik", changed);
       // keep whatever was typed while the request was on its way
       set((s) => ({ saved: data, draft: s.draft === draft ? data : s.draft, busy: false }));
@@ -84,21 +103,6 @@ export const useAdmin = create<AdminState>()((set, get) => ({
     } catch (e) {
       set({ busy: false, error: (e as Error).message });
       return false;
-    }
-  },
-  startPublish: async () => {
-    if (isDirty(get()) && !(await get().save())) return;
-    try {
-      set({ publish: await adminFetch<PublishState>("yayinla", {}), error: "" });
-    } catch (e) {
-      set({ error: (e as Error).message });
-    }
-  },
-  pollPublish: async () => {
-    try {
-      set({ publish: await adminFetch<PublishState>("yayinla") });
-    } catch {
-      // the dev server may be busy building; the next poll will tell
     }
   },
 }));

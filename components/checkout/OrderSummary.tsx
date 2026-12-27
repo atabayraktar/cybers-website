@@ -1,13 +1,16 @@
+"use client";
 import Image from "next/image";
 import { ViewTransition } from "react";
 import { productSlot } from "@/lib/theme/slots";
+import { useShopInfo } from "@/components/layout/ShopInfo";
 import { formatTL, shippingFee, subtotal } from "@/lib/cart/calc";
 import type { Product } from "@/lib/api/types";
 
 /** TODO polish: images slide in as steps complete. */
 export function OrderSummary({ products }: { products: Product[] }) {
+  const { shipping } = useShopInfo();
   const sub = subtotal(products.map((p) => p.price));
-  const fee = shippingFee(sub);
+  const fee = shippingFee(sub, shipping);
   return (
     <aside
       aria-label="Sipariş özeti"

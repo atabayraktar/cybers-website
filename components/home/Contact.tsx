@@ -1,6 +1,6 @@
 import { Scatter, type Spot } from "@/components/stickers/Scatter";
 import { SocialIcon } from "@/components/ui/SocialIcon";
-import { SOCIALS } from "@/lib/site";
+import type { SiteData } from "@/lib/api/types";
 import { CREAM_SLOT, pickSlots, SLOT } from "@/lib/theme/slots";
 
 /** One shape per link so the row reads as a sheet of die-cut stickers, not a button bar. */
@@ -24,8 +24,8 @@ const SPOTS: Spot[] = [
   { s: "laptop", at: "left-[46%] top-[10%]", size: 64, angle: 5, desktop: true },
 ];
 
-export function Contact() {
-  const slots = pickSlots(SOCIALS.length, { start: 1, step: 5, avoid: [SLOT.contact, CREAM_SLOT] });
+export function Contact({ socials }: { socials: SiteData["socials"] }) {
+  const slots = pickSlots(socials.length, { start: 1, step: 5, avoid: [SLOT.contact, CREAM_SLOT] });
   return (
     <section
       id="iletisim"
@@ -36,7 +36,7 @@ export function Contact() {
       <Scatter spots={SPOTS} />
       <h2 className="sr-only">bize ulaşın</h2>
       <ul className="relative z-10 grid grid-cols-2 items-start gap-x-4 gap-y-8 sm:max-w-[64rem] sm:grid-cols-4 sm:gap-x-[3%] sm:pt-6 land:max-w-[46rem] land:pt-2">
-        {SOCIALS.map((s, i) => (
+        {socials.map((s, i) => (
           <li key={s.label} className={i % 2 ? "sm:mt-[18%]" : ""}>
             <a
               href={s.href}

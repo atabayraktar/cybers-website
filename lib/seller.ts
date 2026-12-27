@@ -1,16 +1,12 @@
-import { site } from "@/lib/content";
+import type { SiteData } from "@/lib/api/types";
 
 /**
  * The shop's legal identity, filled in from the admin panel (ayarlar). Shown in the legal documents
  * only, never on the home page (owner's decision). A value in [brackets] is still missing and shows
  * up as such; do not deploy for the iyzico review while any are left. An empty value hides its row.
+ * Label / value rows for the seller block of the legal documents.
  */
-export const SELLER = site.seller;
-/** The law wants the return carrier named; returns through it are free for the customer. */
-export const DELIVERY = site.delivery;
-
-/** Label / value rows for the seller block of the legal documents. */
-export const sellerRows = (): [label: string, value: string][] =>
+export const sellerRows = (SELLER: SiteData["seller"]): [label: string, value: string][] =>
   (
     [
       ["Satıcı", SELLER.name],

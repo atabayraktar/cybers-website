@@ -2,8 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Scatter } from "@/components/stickers/Scatter";
 import { SocialIcon } from "@/components/ui/SocialIcon";
-import { site } from "@/lib/content";
-import { LEGAL, SOCIALS } from "@/lib/site";
+import { LEGAL } from "@/lib/site";
+import { getShop } from "@/lib/server/shop";
 import MadeByAta from "@/components/MadeByAta";
 import { FooterLogo } from "./FooterLogo";
 
@@ -38,7 +38,8 @@ const PAYMENTS = [
 const link =
   "inline-flex items-center transition-colors duration-150 hover:text-(--h) focus-visible:text-(--h) active:text-(--h)";
 
-export function Footer() {
+export async function Footer() {
+  const { site } = await getShop();
   return (
     <footer
       data-surface-on="var(--c-footer-on)"
@@ -61,7 +62,7 @@ export function Footer() {
           aria-label="Sosyal medya"
           className="flex justify-end gap-x-1 font-mono text-sm [grid-area:social] max-[319px]:gap-x-0 md:justify-start md:max-[959px]:-ml-2 min-[960px]:gap-x-6"
         >
-          {SOCIALS.map((s, i) => (
+          {site.socials.map((s, i) => (
             <a
               key={s.label}
               href={s.href}
@@ -90,7 +91,7 @@ export function Footer() {
             <Link
               key={l.href}
               href={l.href}
-              style={hoverVar(SOCIALS.length + i)}
+              style={hoverVar(site.socials.length + i)}
               className={`${link} min-h-8`}
             >
               {l.label}

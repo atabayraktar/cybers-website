@@ -1,7 +1,7 @@
 import type { Order } from "@/lib/api/types";
 import { formatTL } from "@/lib/cart/calc";
-import { SELLER } from "@/lib/seller";
 import type { Services } from "./account";
+import { readSite } from "./content";
 import { sendMail } from "./mail";
 import { markPaid, readOrder, type Paid } from "./orders";
 
@@ -22,9 +22,10 @@ export async function settlePayment(env: Services, id: string, paid: Paid) {
   const result = await markPaid(env, id, paid);
   if (result === "again") return result;
   const o = (await readOrder(env, id))!;
+  const atelier = (await readSite(env)).seller.email;
   if (result === "refund")
     await safely([
-      sendMail(env, SELLER.email, {
+      sendMail(env, atelier, {
         subject: `İade gerekiyor: ${o.number}`,
         lines: [
           `${o.number} numaralı siparişin parası alındı ama sipariş tamamlanamadı. Bu ödemeyi iyzico panelinden iade et.`,
@@ -44,7 +45,7 @@ export async function settlePayment(env: Services, id: string, paid: Paid) {
           `Teslimat adresi: ${place(o)}`,
         ],
       }),
-      sendMail(env, SELLER.email, {
+      sendMail(env, atelier, {
         subject: `Yeni sipariş: ${o.number}`,
         lines: [`${o.number} numaralı sipariş ödendi.`, ...itemLines(o), totals(o), place(o)],
       }),

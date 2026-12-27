@@ -1,12 +1,12 @@
-import { SELLER } from "@/lib/seller";
+import { readSite } from "./content";
 import type { Env } from "./env";
 
 const esc = (s: string) =>
   s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 
 /** Every mail has the same look: blue band with the logo name, a title, short lines, maybe a big code. */
-export function sendMail(
-  env: Pick<Env, "EMAIL">,
+export async function sendMail(
+  env: Pick<Env, "DB" | "EMAIL">,
   to: string,
   m: { subject: string; lines: string[]; code?: string },
 ) {
@@ -18,7 +18,7 @@ export function sendMail(
   return env.EMAIL.send({
     to,
     from: { email: "merhaba@cybers.studio", name: "cyber's atelier" },
-    replyTo: SELLER.email,
+    replyTo: (await readSite(env)).seller.email,
     subject: m.subject,
     text: [m.lines[0], m.code, ...m.lines.slice(1), "cyber's atelier, https://cybers.studio"]
       .filter(Boolean)

@@ -4,8 +4,8 @@ import siteJson from "@/content/site.json";
 import type { Category, EventItem, SiteData } from "@/lib/api/types";
 
 /**
- * Everything the shop owner can change lives as JSON in /content and is edited from /admin.
- * Products are loaded separately (lib/api/mock/products.ts) so small modules stay small.
+ * Snapshot of what the owner edits in the panel. The truth is in the database (lib/server/content.ts);
+ * `npm run content:pull` copies it here before every build. Never import this from browser code.
  */
 export const site = siteJson as SiteData;
 export const categories = categoriesJson as Category[];

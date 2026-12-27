@@ -16,10 +16,32 @@ const nextConfig: NextConfig = {
     // online nothing resizes on request: scripts/build-images.mjs makes every width at build time
     ...(!isDev && { loader: "custom" as const, loaderFile: "./lib/imageLoader.ts" }),
   },
-  // *.local.ts(x) files (admin panel, proxy) have no login yet: they exist in `next dev` only.
+  // *.local.ts(x) files (the test payment) exist in `next dev` only.
   pageExtensions: isDev ? ["local.tsx", "local.ts", "tsx", "ts"] : ["tsx", "ts"],
   async redirects() {
     return [
+      // the panel lives at admin.cybers.studio/admin/..., and only there
+      {
+        source: "/:path((?!admin|api|foto|_next|_i|.*\\.).*)",
+        has: [{ type: "host", value: "admin.cybers.studio" }],
+        destination: "/admin",
+        permanent: false,
+      },
+      {
+        source: "/admin/:path*",
+        has: [{ type: "host", value: "cybers.studio" }],
+        destination: "https://admin.cybers.studio/admin/:path*",
+        permanent: false,
+      },
+      {
+        source: "/:path*",
+        has: [
+          { type: "host", value: "admin.cybers.studio" },
+          { type: "header", key: "x-forwarded-proto", value: "http" },
+        ],
+        destination: "https://admin.cybers.studio/:path*",
+        permanent: true,
+      },
       {
         source: "/:path*",
         has: [

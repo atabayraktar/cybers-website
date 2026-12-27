@@ -1,9 +1,6 @@
 import { Shell } from "@/components/admin/Shell";
 
-/**
- * `.local.tsx`: builds that go online skip these files, so the panel exists only on
- * the owner's computer (`npm run dev`, localhost:3000/admin) and never on the public site.
- */
+/** admin.cybers.studio. The pages are empty shells: everything in them comes from /api/admin, after sign-in. */
 export const metadata = {
   title: { default: "panel", template: "%s | panel" },
   robots: { index: false, follow: false },

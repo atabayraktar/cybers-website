@@ -4,8 +4,8 @@ import { Events } from "@/components/home/Events";
 import { Showcase } from "@/components/home/Showcase";
 import { Contact } from "@/components/home/Contact";
 import { Hero } from "@/components/home/Hero";
-import { api } from "@/lib/api";
 import { homeLd, ldJson, share } from "@/lib/seo";
+import { getShop } from "@/lib/server/shop";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -13,22 +13,18 @@ export const metadata: Metadata = {
 };
 
 export default async function Home() {
-  const [content, products, events] = await Promise.all([
-    api.getContent(),
-    api.getProducts(),
-    api.getEvents(),
-  ]);
-  const showcase = content.showcaseProductIds
+  const { products, events, site } = await getShop();
+  const showcase = site.showcaseIds
     .map((id) => products.find((p) => p.id === id))
     .filter((p) => !!p);
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={ldJson(homeLd(events))} />
-      <Hero images={content.heroImages} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldJson(homeLd(events, site))} />
+      <Hero images={site.heroImages} />
       <Showcase products={showcase} />
-      <About about={content.about} postcards={content.postcards} />
-      <Events events={events} />
-      <Contact />
+      <About about={site.about} postcards={site.postcards} />
+      <Events events={events} none={site.texts.noEvents} />
+      <Contact socials={site.socials} />
     </>
   );
 }

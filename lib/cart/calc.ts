@@ -1,11 +1,9 @@
-import { site } from "@/lib/content";
+import type { SiteData } from "@/lib/api/types";
 
-export const FREE_SHIPPING_THRESHOLD = site.shipping.freeFrom;
-export const STANDARD_SHIPPING = site.shipping.standard;
+export type Shipping = SiteData["shipping"];
 
 export const subtotal = (prices: number[]) => prices.reduce((a, b) => a + b, 0);
-export const isFreeShipping = (sub: number) => sub >= FREE_SHIPPING_THRESHOLD;
-export const freeShippingRemaining = (sub: number) => Math.max(0, FREE_SHIPPING_THRESHOLD - sub);
-export const shippingFee = (sub: number) =>
-  sub === 0 || isFreeShipping(sub) ? 0 : STANDARD_SHIPPING;
+export const freeShippingRemaining = (sub: number, s: Shipping) => Math.max(0, s.freeFrom - sub);
+export const shippingFee = (sub: number, s: Shipping) =>
+  sub === 0 || sub >= s.freeFrom ? 0 : s.standard;
 export const formatTL = (n: number) => `${n.toLocaleString("tr-TR")} TL`;

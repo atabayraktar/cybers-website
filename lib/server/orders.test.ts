@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { shippingFee } from "@/lib/cart/calc";
+import { site } from "@/lib/content";
 import type { Env } from "./env";
 import * as mails from "./orderMails";
 import * as orders from "./orders";
@@ -39,7 +39,7 @@ afterEach(() => void vi.useRealTimers());
 describe("orders", () => {
   it("takes the price from the database and holds the piece", async () => {
     const o = await place(["a"], { price: 1, total: 1 });
-    expect(o.total).toBe(500 + shippingFee(500));
+    expect(o.total).toBe(500 + site.shipping.standard);
     expect(o.items).toEqual([expect.objectContaining({ name: "Kupa a", price: 500 })]);
     expect(await stock("a")).toBe(0);
   });

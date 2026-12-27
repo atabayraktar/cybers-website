@@ -5,7 +5,9 @@ import { useEffect } from "react";
 import { Logo } from "@/components/layout/Logo";
 import { Button } from "@/components/ui/Button";
 import { ScrambleText } from "@/components/ui/ScrambleText";
+import { SITE_URL } from "@/lib/site";
 import { isDirty, useAdmin } from "@/lib/store/admin";
+import { Login } from "./Login";
 import { pastel } from "./ui";
 
 const LINKS = [
@@ -40,33 +42,6 @@ function Nav() {
         );
       })}
     </nav>
-  );
-}
-
-function Publish() {
-  const { state, step } = useAdmin((s) => s.publish);
-  const running = state === "running";
-  useEffect(() => {
-    void useAdmin.getState().pollPublish();
-  }, []);
-  useEffect(() => {
-    if (!running) return;
-    const t = setInterval(() => void useAdmin.getState().pollPublish(), 2000);
-    return () => clearInterval(t);
-  }, [running]);
-  return (
-    <div className="flex flex-col items-start gap-2">
-      <Button
-        type="button"
-        label={running ? "yayınlanıyor…" : "siteye yayınla"}
-        pastel={3}
-        disabled={running}
-        onClick={() => void useAdmin.getState().startPublish()}
-      />
-      <p role="status" className="min-h-4 max-w-52 font-mono text-[11px] leading-snug">
-        {state === "done" ? "yayında! sayfayı yenileyince görünür." : step}
-      </p>
-    </div>
   );
 }
 
@@ -121,7 +96,9 @@ function SaveBar() {
 export function Shell({ children }: { children: React.ReactNode }) {
   const ready = useAdmin((s) => !!s.draft);
   const error = useAdmin((s) => s.error);
+  const out = useAdmin((s) => s.out);
   useEffect(() => void useAdmin.getState().load(), []);
+  if (out) return <Login />;
   return (
     <div className="min-h-dvh pb-28 lg:grid lg:grid-cols-[14rem_minmax(0,1fr)]">
       <aside className="flex flex-col gap-5 p-5 max-lg:border-b-2 max-lg:border-ink lg:sticky lg:top-0 lg:h-dvh lg:overflow-y-auto lg:py-8 lg:pl-8">
@@ -130,14 +107,20 @@ export function Shell({ children }: { children: React.ReactNode }) {
         </Link>
         <Nav />
         <div className="flex flex-wrap items-start gap-x-6 gap-y-3 lg:mt-auto lg:flex-col">
-          <Publish />
           <a
-            href="/"
+            href={SITE_URL}
             target="_blank"
             className="font-mono text-xs underline underline-offset-4 max-lg:py-3.5"
           >
             siteye bak
           </a>
+          <button
+            type="button"
+            className="font-mono text-xs underline underline-offset-4 max-lg:py-3.5"
+            onClick={() => void useAdmin.getState().leave()}
+          >
+            çıkış yap
+          </button>
         </div>
       </aside>
       <main className="min-w-0 p-5 lg:py-8 lg:pr-8">

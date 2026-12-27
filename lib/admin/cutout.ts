@@ -1,5 +1,3 @@
-import sharp from "sharp";
-
 export type CutOptions = { tol?: number; dark?: number; solid?: boolean };
 
 /**
@@ -7,19 +5,14 @@ export type CutOptions = { tol?: number; dark?: number; solid?: boolean };
  * so a pixel counts as background when it lies on the line from black to the backdrop colour.
  * Flood fill from the border keeps same-coloured paint inside the product; big enclosed areas
  * (a ring, a handle) are cleared too. `solid`: a cup without a handle, has no holes and no bites.
- * Returns a trimmed transparent webp.
+ * Changes the RGBA pixels in place and returns the box that holds the product, or null.
  */
-export async function cutout(
-  input: Buffer,
+export function cutPixels(
+  d: Uint8ClampedArray,
+  w: number,
+  h: number,
   { tol = 20, dark = 0.42, solid = false }: CutOptions = {},
-): Promise<{ image: Buffer; share: number }> {
-  const { data: d, info } = await sharp(input)
-    .rotate()
-    .resize(1000, 1000, { fit: "inside", withoutEnlargement: true })
-    .ensureAlpha()
-    .raw()
-    .toBuffer({ resolveWithObject: true });
-  const { width: w, height: h } = info;
+): { x: number; y: number; w: number; h: number } | null {
   const n = w * h;
 
   // backdrop: per-channel median of the top corners and side edges
@@ -89,12 +82,7 @@ export async function cutout(
   const biggest = Math.max(...sizes);
 
   const alpha = new Uint8Array(n);
-  let kept = 0;
-  for (let p = 0; p < n; p++)
-    if (label[p] && sizes[label[p]] > biggest * 0.01) {
-      alpha[p] = 255;
-      kept++;
-    }
+  for (let p = 0; p < n; p++) if (label[p] && sizes[label[p]] > biggest * 0.01) alpha[p] = 255;
   if (solid) {
     // everything between the first and last product pixel of a column, then of a row, is product
     const span = (count: number, len: number, at: (a: number, b: number) => number) => {
@@ -112,11 +100,7 @@ export async function cutout(
     span(w, h, (x, y) => y * w + x);
     span(h, w, (y, x) => y * w + x);
   }
-  const soft = await sharp(alpha, { raw: { width: w, height: h, channels: 1 } })
-    .blur(0.8)
-    .toColourspace("b-w")
-    .raw()
-    .toBuffer();
+  const soft = blur(alpha, w, h);
   for (let p = 0; p < n; p++) {
     const a = Math.min(255, Math.max(0, (soft[p] - 110) * 2)); // pulls the edge in by about half a pixel
     d[p * 4 + 3] = a;
@@ -127,9 +111,36 @@ export async function cutout(
         d[p * 4 + k] = Math.min(255, Math.max(0, (d[p * 4 + k] - (1 - t) * bg[k]) / t));
       }
   }
-  const image = await sharp(d, { raw: { width: w, height: h, channels: 4 } })
-    .trim({ background: { r: 0, g: 0, b: 0, alpha: 0 }, threshold: 1 })
-    .webp({ quality: 88, alphaQuality: 95 })
-    .toBuffer();
-  return { image, share: kept / n };
+  let [x0, y0, x1, y1] = [w, h, -1, -1];
+  for (let p = 0; p < n; p++)
+    if (d[p * 4 + 3] > 1) {
+      const x = p % w;
+      const y = (p - x) / w;
+      x0 = Math.min(x0, x);
+      x1 = Math.max(x1, x);
+      y0 = Math.min(y0, y);
+      y1 = Math.max(y1, y);
+    }
+  return x1 < 0 ? null : { x: x0, y: y0, w: x1 - x0 + 1, h: y1 - y0 + 1 };
+}
+
+/** Small gaussian (sigma 0.8), rows then columns. */
+function blur(a: Uint8Array, w: number, h: number) {
+  const kernel = [-2, -1, 0, 1, 2].map((i) => Math.exp((-i * i) / 1.28));
+  const sum = kernel.reduce((s, v) => s + v, 0);
+  const pass = (from: ArrayLike<number>, dx: number, dy: number) => {
+    const to = new Float32Array(w * h);
+    for (let y = 0; y < h; y++)
+      for (let x = 0; x < w; x++) {
+        let v = 0;
+        for (let i = -2; i <= 2; i++) {
+          const cx = Math.min(w - 1, Math.max(0, x + i * dx));
+          const cy = Math.min(h - 1, Math.max(0, y + i * dy));
+          v += from[cy * w + cx] * kernel[i + 2];
+        }
+        to[y * w + x] = v / sum;
+      }
+    return to;
+  };
+  return pass(pass(a, 1, 0), 0, 1);
 }

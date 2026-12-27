@@ -1,7 +1,25 @@
 // @vitest-environment node
 import sharp from "sharp";
 import { describe, expect, it } from "vitest";
-import { cutout } from "./cutout";
+import { cutPixels, type CutOptions } from "./cutout";
+
+async function cutout(input: Buffer, o?: CutOptions) {
+  const { data, info } = await sharp(input)
+    .ensureAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  const box = cutPixels(
+    new Uint8ClampedArray(data.buffer, data.byteOffset, data.length),
+    info.width,
+    info.height,
+    o,
+  )!;
+  const image = await sharp(data, { raw: { width: info.width, height: info.height, channels: 4 } })
+    .extract({ left: box.x, top: box.y, width: box.w, height: box.h })
+    .png()
+    .toBuffer();
+  return { image };
+}
 
 const photo = (svg: string) =>
   sharp(

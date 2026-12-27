@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ViewTransition } from "react";
 import { Button } from "@/components/ui/Button";
 import { productSlot } from "@/lib/theme/slots";
+import { useShopInfo } from "@/components/layout/ShopInfo";
 import { formatTL, shippingFee, subtotal } from "@/lib/cart/calc";
 import { useCart } from "@/lib/store/cart";
 import { useCartProducts, useHydrated } from "@/lib/store/catalog";
@@ -11,6 +12,7 @@ import { EmptyCart } from "./EmptyCart";
 import { ShippingProgress } from "./ShippingProgress";
 
 export function CartView() {
+  const { shipping } = useShopInfo();
   const ready = useHydrated();
   const items = useCartProducts();
   const remove = useCart((s) => s.remove);
@@ -19,7 +21,7 @@ export function CartView() {
     return <p className="font-mono text-sm">yükleniyor…</p>;
   if (items.length === 0) return <EmptyCart />;
   const sub = subtotal(items.map((p) => p.price));
-  const fee = shippingFee(sub);
+  const fee = shippingFee(sub, shipping);
 
   return (
     <div className="grid gap-8 min-[700px]:grid-cols-[minmax(0,1fr)_minmax(16rem,20rem)] land:gap-4 tall:grid-cols-1 lg:grid-cols-[1fr_24rem]">

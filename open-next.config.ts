@@ -1,10 +1,17 @@
 import { defineCloudflareConfig } from "@opennextjs/cloudflare";
-import staticAssetsIncrementalCache from "@opennextjs/cloudflare/overrides/incremental-cache/static-assets-incremental-cache";
+import kvIncrementalCache from "@opennextjs/cloudflare/overrides/incremental-cache/kv-incremental-cache";
+import memoryQueue from "@opennextjs/cloudflare/overrides/queue/memory-queue";
+import d1NextTagCache from "@opennextjs/cloudflare/overrides/tag-cache/d1-next-tag-cache";
 
-/** Pages are made at build time and served from the assets; only API routes run code per request. */
+/**
+ * Pages are made at build time and kept in KV. Saving in the panel marks them old in D1 (revalidatePath);
+ * each is then made anew from the database at its next visit.
+ */
 const config = {
   ...defineCloudflareConfig({
-    incrementalCache: staticAssetsIncrementalCache,
+    incrementalCache: kvIncrementalCache,
+    tagCache: d1NextTagCache,
+    queue: memoryQueue,
     enableCacheInterception: true,
   }),
   buildCommand: "npm run build && node scripts/warm-files.mjs",

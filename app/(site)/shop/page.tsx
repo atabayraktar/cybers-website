@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { ShopView } from "@/components/shop/ShopView";
-import { api } from "@/lib/api";
 import { ldJson, listLd, share } from "@/lib/seo";
+import { getShop, sorted } from "@/lib/server/shop";
 
 const TITLE = "El yapımı seramik ürünler";
 const DESCRIPTION =
@@ -11,11 +11,13 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/shop" },
-  openGraph: share("/shop", { title: TITLE, description: DESCRIPTION, image: "site-shop" }),
+  openGraph: share("/shop", { title: TITLE, description: DESCRIPTION, image: "/og/site-shop.jpg" }),
 };
 
 export default async function Page() {
-  const [products, categories] = await Promise.all([api.getProducts(), api.getCategories()]);
+  const shop = await getShop();
+  const { products } = shop;
+  const categories = sorted(shop);
   return (
     <div className="lane-pad relative overflow-x-clip py-16 pt-20 max-lg:pt-6 land:pb-10">
       <script

@@ -18,7 +18,7 @@ Website and online shop for cyber's atelier, a handmade ceramics studio run by A
 - Glitch/scramble text, custom cursor, mouse trail and smooth scrolling
 - Shop with product pages, cart and a checkout flow using the iyzico payment form
 - Events section for workshop announcements
-- Admin panel (local only: `npm run dev`, then `/admin`) that edits the JSON files in `content/`
+- Admin panel at `admin.cybers.studio` (`/admin` in development): owners sign in with a mailed code; saving updates the site at once. Locally, put the allowed address in `.dev.vars` as `ADMIN_EMAILS` and read the code from `.wrangler/tmp/email/`
 - Turkish only, prices in TL with VAT included
 
 ## Tech stack

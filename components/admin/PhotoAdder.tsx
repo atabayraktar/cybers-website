@@ -1,17 +1,10 @@
 "use client";
 import Image from "next/image";
-import { useId, useState } from "react";
+import { useEffect, useId, useMemo, useState } from "react";
 import { Button } from "@/components/ui/Button";
-import { adminFetch } from "@/lib/store/admin";
+import { slugify } from "@/lib/admin/array";
+import { cut as cutPhoto, download, readable, store } from "./photo";
 import { Toggle } from "./ui";
-
-const readFile = (f: File) =>
-  new Promise<string>((res, rej) => {
-    const r = new FileReader();
-    r.onload = () => res(String(r.result));
-    r.onerror = rej;
-    r.readAsDataURL(f);
-  });
 
 type Props = {
   /** Used for the file name. */
@@ -27,8 +20,11 @@ type Props = {
 /** Pick a photo, optionally cut its background away, look at both versions, then use it. */
 export function PhotoAdder({ name, cutting, source, onDone, onCancel }: Props) {
   const id = useId();
-  const [src, setSrc] = useState(source ?? "");
-  const [cut, setCut] = useState("");
+  const [photo, setPhoto] = useState<Blob | null>(null);
+  const [cutout, setCutout] = useState<Blob | null>(null);
+  const own = useObjectUrl(photo);
+  const src = own || (source ?? "");
+  const cut = useObjectUrl(cutout);
   const [solid, setSolid] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -43,27 +39,15 @@ export function PhotoAdder({ name, cutting, source, onDone, onCancel }: Props) {
     }
     setBusy(false);
   };
-  const preview = (from: string, isSolid: boolean) =>
-    run(async () => {
-      const r = await adminFetch<{ src: string }>("gorsel", {
-        src: from,
-        cut: true,
-        solid: isSolid,
-      });
-      setCut(r.src);
-    });
+  const original = async () => photo ?? (await download(source!));
+  const preview = (isSolid: boolean) =>
+    run(async () => setCutout(await cutPhoto(await original(), isSolid)));
   const use = (transparent: boolean) =>
     run(async () => {
-      const r = await adminFetch<{ src: string }>("gorsel", {
-        src,
-        name,
-        cut: transparent,
-        solid,
-        save: true,
-      });
-      setSrc("");
-      setCut("");
-      onDone({ src: r.src, transparent });
+      const saved = await store(transparent ? cutout! : await original(), slugify(name));
+      setPhoto(null);
+      setCutout(null);
+      onDone({ src: saved, transparent });
     });
 
   return (
@@ -73,15 +57,15 @@ export function PhotoAdder({ name, cutting, source, onDone, onCancel }: Props) {
           <input
             id={id}
             type="file"
-            accept="image/*"
+            accept="image/*,.heic"
             className="peer sr-only"
             onChange={(e) => {
               const f = e.target.files?.[0];
               e.target.value = "";
               if (f)
                 void run(async () => {
-                  setCut("");
-                  setSrc(await readFile(f));
+                  setCutout(null);
+                  setPhoto(await readable(f));
                 });
             }}
           />
@@ -89,7 +73,11 @@ export function PhotoAdder({ name, cutting, source, onDone, onCancel }: Props) {
             htmlFor={id}
             className="grid min-h-16 cursor-pointer place-items-center border-2 border-dashed border-ink px-4 text-center font-mono text-sm transition-colors hover:bg-[#fff06b] peer-focus-visible:outline-3 peer-focus-visible:outline-offset-3"
           >
-            {src ? "başka fotoğraf seç" : "+ fotoğraf seç"}
+            {busy && !src
+              ? "fotoğraf hazırlanıyor…"
+              : src
+                ? "başka fotoğraf seç"
+                : "+ fotoğraf seç"}
           </label>
         </>
       )}
@@ -105,7 +93,7 @@ export function PhotoAdder({ name, cutting, source, onDone, onCancel }: Props) {
               label="kulpsuz bardak / kase (içi delinmesin)"
               onChange={(v) => {
                 setSolid(v);
-                if (cut) void preview(src, v);
+                if (cut) void preview(v);
               }}
             />
           )}
@@ -115,7 +103,7 @@ export function PhotoAdder({ name, cutting, source, onDone, onCancel }: Props) {
                 type="button"
                 label={busy ? "bekle…" : "arka planı sil"}
                 disabled={busy}
-                onClick={() => void preview(src, solid)}
+                onClick={() => void preview(solid)}
               />
             )}
             {cut && (
@@ -140,8 +128,8 @@ export function PhotoAdder({ name, cutting, source, onDone, onCancel }: Props) {
               variant="ghost"
               label="vazgeç"
               onClick={() => {
-                setSrc(source ?? "");
-                setCut("");
+                setPhoto(null);
+                setCutout(null);
                 onCancel?.();
               }}
             />
@@ -155,6 +143,12 @@ export function PhotoAdder({ name, cutting, source, onDone, onCancel }: Props) {
       )}
     </div>
   );
+}
+
+function useObjectUrl(blob: Blob | null) {
+  const url = useMemo(() => (blob ? URL.createObjectURL(blob) : ""), [blob]);
+  useEffect(() => () => URL.revokeObjectURL(url), [url]);
+  return url;
 }
 
 function Shot({ src, label, cut }: { src: string; label: string; cut?: boolean }) {

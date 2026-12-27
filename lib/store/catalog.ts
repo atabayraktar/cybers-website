@@ -1,7 +1,6 @@
 "use client";
 import { useEffect, useMemo, useSyncExternalStore } from "react";
 import { create } from "zustand";
-import { api } from "@/lib/api";
 import type { Product } from "@/lib/api/types";
 import { useAuth } from "./auth";
 import { useCart } from "./cart";
@@ -15,7 +14,13 @@ export const useCatalog = create<CatalogState>((set) => ({
   load: () => {
     if (started) return;
     started = true;
-    void api.getProducts().then((products) => set({ products }));
+    void fetch("/api/urunler")
+      .then(async (r) => {
+        if (!r.ok) throw new Error();
+        set({ products: (await r.json()) as Product[] });
+      })
+      // tried again the next time something needs the catalogue
+      .catch(() => (started = false));
   },
 }));
 
