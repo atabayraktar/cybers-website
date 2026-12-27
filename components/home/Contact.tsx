@@ -56,7 +56,7 @@ export function Contact() {
                 <SocialIcon name={s.label} className="size-[27cqw]" />
               </span>
               <span className="mt-[1cqw] text-[clamp(0.75rem,9cqw,1rem)] font-bold">{s.label}</span>
-              <span className="max-w-[86%] text-center text-[clamp(0.55rem,6.4cqw,0.7rem)] leading-tight opacity-75">
+              <span className="max-w-[86%] text-center text-[clamp(0.55rem,6.4cqw,0.7rem)] leading-tight">
                 {s.handle.split("\n").map((line) => (
                   <span key={line} className="block">
                     {line}

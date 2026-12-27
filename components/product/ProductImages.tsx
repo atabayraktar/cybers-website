@@ -42,7 +42,8 @@ function Frame({
         src={img.src}
         alt={img.alt}
         fill
-        priority={priority}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : undefined}
         sizes={DETAIL_SIZES}
         className={img.transparent ? "object-contain p-[10%]" : "object-cover"}
       />

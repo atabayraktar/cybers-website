@@ -11,7 +11,7 @@ import { FavoriteButton } from "@/components/shop/FavoriteButton";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { api } from "@/lib/api";
 import { formatTL } from "@/lib/cart/calc";
-import { SITE_URL } from "@/lib/site";
+import { categoryPath, ldJson, plainName, productDescription, productLd, share } from "@/lib/seo";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -20,14 +20,19 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
-  const p = await api.getProduct((await params).slug);
+  const { slug } = await params;
+  const [p, categories] = await Promise.all([api.getProduct(slug), api.getCategories()]);
   if (!p) return {};
+  const description = productDescription(
+    p,
+    categories.find((c) => c.id === p.categoryId),
+  );
   const url = `/shop/${p.slug}`;
   return {
-    title: p.name.toLocaleLowerCase("tr"),
-    description: `${p.name}: ${p.description}`,
+    title: plainName(p),
+    description,
     alternates: { canonical: url },
-    openGraph: { images: ["/opengraph-image"], url },
+    openGraph: share(url, { title: plainName(p), description, image: p.slug }),
   };
 }
 
@@ -49,20 +54,6 @@ export default async function Page({ params }: Params) {
     ...others.filter((x) => x.categoryId === p.categoryId),
     ...others.filter((x) => x.categoryId !== p.categoryId),
   ].slice(0, 4);
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: p.name,
-    description: p.description,
-    image: p.images.map((i) => new URL(i.src, SITE_URL).href),
-    offers: {
-      "@type": "Offer",
-      url: `${SITE_URL}/shop/${p.slug}`,
-      priceCurrency: "TRY",
-      price: p.price,
-      availability: `https://schema.org/${p.stock > 0 ? "InStock" : "OutOfStock"}`,
-    },
-  };
   return (
     <div className="lane-pad relative overflow-x-clip pb-10 pt-4 lg:pb-16 lg:pt-24">
       <Scatter
@@ -78,10 +69,7 @@ export default async function Page({ params }: Params) {
           { s: "starfish", at: "left-[2%] top-40 lg:hidden", size: 48, angle: 3 },
         ]}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldJson(productLd(p, cat))} />
       {/* tablets and sideways phones: photo left (never taller than the screen), everything else right */}
       <div className="sm:max-lg:grid sm:max-lg:grid-cols-[min(50%,64dvh)_minmax(0,1fr)] tall:grid-cols-[55%_minmax(0,1fr)]! sm:max-lg:items-start sm:max-lg:gap-8">
         <MobileGallery product={p} />
@@ -94,10 +82,7 @@ export default async function Page({ params }: Params) {
               </Link>{" "}
               /{" "}
               {cat && (
-                <Link
-                  href={`/shop?kategori=${cat.slug}`}
-                  className="underline-offset-4 hover:underline"
-                >
+                <Link href={categoryPath(cat)} className="underline-offset-4 hover:underline">
                   {cat.name.toLowerCase()}
                 </Link>
               )}

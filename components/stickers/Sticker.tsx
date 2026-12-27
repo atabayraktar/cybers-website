@@ -64,7 +64,6 @@ export function Sticker({
       <Image
         src={stickerSrc(name)}
         alt=""
-        unoptimized
         width={size}
         height={size}
         className="size-full object-contain"

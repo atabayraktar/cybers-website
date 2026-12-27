@@ -188,9 +188,10 @@ export function createEngine(
     invert = isDark(s);
   };
 
-  const resize = () => {
+  const resize = (force = false) => {
     const r = canvas.getBoundingClientRect();
     if (!r.width || !r.height) return;
+    if (!force && r.width === w && r.height === h) return;
     dpr = Math.min(window.devicePixelRatio || 1, 2);
     w = r.width;
     h = r.height;
@@ -219,7 +220,10 @@ export function createEngine(
       ? []
       : bodies.map((b) => {
           const size = b.r * 2.1 * dpr;
-          return makeFrame(Math.max(16, Math.round(size / cw)), Math.max(8, Math.round(size / chh)));
+          return makeFrame(
+            Math.max(16, Math.round(size / cw)),
+            Math.max(8, Math.round(size / chh)),
+          );
         });
     shadeAll();
     paint();
@@ -323,7 +327,13 @@ export function createEngine(
     ovDirty = true;
   };
 
+  /* Phones: 30 frames a second. Characters move cell by cell, so it looks the same and saves battery. */
+  const minStep = matchMedia("(pointer: coarse)").matches ? 30 : 0;
   const frame = (now: number) => {
+    if (now - last < minStep) {
+      raf = requestAnimationFrame(frame);
+      return;
+    }
     const dt = Math.min(0.05, (now - last) / 1000);
     last = now;
     stepBodies(bodies, dt, w, h, pointer);
@@ -380,9 +390,11 @@ export function createEngine(
     document.documentElement.addEventListener("mouseleave", clear);
   }
   resize();
+  // only when the real font arrived after the first paint and changed the cell size
   document.fonts?.ready.then(() => {
+    const before = cw;
     setFont();
-    resize();
+    if (cw !== before) resize(true);
   });
 
   return {

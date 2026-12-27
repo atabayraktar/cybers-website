@@ -1,10 +1,11 @@
 import { Checkout } from "@/components/checkout/Checkout";
+import { share } from "@/lib/seo";
 
 export const metadata = {
   title: "ödeme",
   robots: { index: false },
   alternates: { canonical: "/odeme" },
-  openGraph: { images: ["/opengraph-image"], url: "/odeme" },
+  openGraph: share("/odeme"),
 };
 
 export default function Page() {

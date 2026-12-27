@@ -5,11 +5,11 @@ import { Showcase } from "@/components/home/Showcase";
 import { Contact } from "@/components/home/Contact";
 import { Hero } from "@/components/home/Hero";
 import { api } from "@/lib/api";
-import { SITE_URL } from "@/lib/site";
+import { homeLd, ldJson, share } from "@/lib/seo";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  openGraph: { images: ["/opengraph-image"], url: "/" },
+  openGraph: share("/"),
 };
 
 export default async function Home() {
@@ -23,17 +23,7 @@ export default async function Home() {
     .filter((p) => !!p);
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            name: "cyber's atelier",
-            url: SITE_URL,
-          }),
-        }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldJson(homeLd(events))} />
       <Hero images={content.heroImages} />
       <Showcase products={showcase} />
       <About about={content.about} postcards={content.postcards} />

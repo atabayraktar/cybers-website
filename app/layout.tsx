@@ -1,6 +1,8 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Fraunces, Geist, Geist_Mono } from "next/font/google";
+import { BRAND, HOME_DESCRIPTION, HOME_TITLE, share } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
+import { PAGE_BG } from "@/lib/theme/palette";
 import { themeScript } from "@/lib/theme/inline-script";
 import "./globals.css";
 
@@ -24,10 +26,16 @@ const mono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "<cyber's>", template: "%s | <cyber's>" },
-  description: "ceramic.exe — unique pieces — handbuilt. Ata ve Ekin'in seramik atölyesi.",
-  openGraph: { images: ["/opengraph-image"], locale: "tr_TR", type: "website" },
+  title: { default: HOME_TITLE, template: `%s | ${BRAND}` },
+  description: HOME_DESCRIPTION,
+  applicationName: BRAND,
+  openGraph: share("/"),
+  twitter: { card: "summary_large_image" },
+  robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  // phone numbers and order codes stay plain text
+  formatDetection: { telephone: false, address: false, email: false },
 };
+export const viewport: Viewport = { themeColor: PAGE_BG };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

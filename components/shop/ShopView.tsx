@@ -1,6 +1,6 @@
 "use client";
-import { usePathname, useSearchParams } from "next/navigation";
-import { useMemo, useSyncExternalStore } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useMemo, useSyncExternalStore } from "react";
 import type { Category, Product } from "@/lib/api/types";
 import { filterProducts, parseQuery } from "@/lib/shop/query";
 import { useFavorites } from "@/lib/store/favorites";
@@ -25,23 +25,38 @@ function holdPageStill() {
   still = setTimeout(() => delete root.dataset.filtering, 500);
 }
 
+/** The query in the address bar; on /shop/kategori/x the page itself picks the category. */
+function currentSearch() {
+  const params = new URLSearchParams(window.location.search);
+  const page = /^\/shop\/kategori\/([^/]+)/.exec(window.location.pathname);
+  if (page && !params.has("kategori")) params.set("kategori", page[1]);
+  return params.toString();
+}
+
+/** Tells the view about real navigations. Apart, because useSearchParams keeps its parent out of the HTML. */
+function WatchNavigation() {
+  const sp = useSearchParams();
+  useEffect(() => void window.dispatchEvent(new Event(FILTER_EVENT)), [sp]);
+  return null;
+}
+
 export function ShopView({
   products,
   categories,
+  category,
 }: {
   products: Product[];
   categories: Category[];
+  /** Set on a category page. */
+  category?: string;
 }) {
-  const sp = useSearchParams();
-  const pathname = usePathname();
+  const router = useRouter();
   const favIds = useFavorites((s) => s.ids);
   useHydrated();
-  /* Read from the address bar, not from `sp`: that one updates in a React transition, which is a
-     beat late. `sp` still re-renders us on real navigations. */
-  const search = useSyncExternalStore(
-    subscribe,
-    () => window.location.search.slice(1),
-    () => sp.toString(),
+  /* Read from the address bar, not from useSearchParams: that one updates in a React transition, which
+     is a beat late, and would leave the products out of the static HTML. */
+  const search = useSyncExternalStore(subscribe, currentSearch, () =>
+    category ? `kategori=${category}` : "",
   );
   const query = useMemo(
     () => parseQuery(Object.fromEntries(new URLSearchParams(search))),
@@ -59,13 +74,20 @@ export function ShopView({
   }, [products]);
 
   const setParams = (patch: Record<string, string | undefined>) => {
-    const next = new URLSearchParams(window.location.search);
+    const before = currentSearch();
+    const next = new URLSearchParams(before);
     for (const [key, value] of Object.entries(patch)) {
       if (value) next.set(key, value);
       else next.delete(key);
     }
     const qs = next.toString();
-    if (qs === new URLSearchParams(window.location.search).toString()) return;
+    if (qs === before) return;
+    const { pathname } = window.location;
+    // a category page always shows its category, so "all products" is a real step to the shop
+    if (pathname !== "/shop" && !next.has("kategori")) {
+      router.push(qs ? `/shop?${qs}` : "/shop", { scroll: false });
+      return;
+    }
     // filtering is client-side: update the URL without a navigation, so it is instant and never reloads
     window.history.replaceState(null, "", qs ? `${pathname}?${qs}` : pathname);
     holdPageStill();
@@ -77,6 +99,9 @@ export function ShopView({
   return (
     // sticky offsets sit just under the info bar, level with the fixed header icons
     <div className="grid gap-6 max-sm:gap-2 land:gap-2 lg:grid-cols-[13rem_1fr] lg:gap-10">
+      <Suspense fallback={null}>
+        <WatchNavigation />
+      </Suspense>
       {/* min-w-0: grid items default to min-content width, so the category row would stretch the page */}
       <div className="min-w-0 lg:sticky lg:top-[calc(var(--infobar-h)+0.75rem)] lg:self-start">
         <CategoryList categories={categories} active={query.kategori} onChange={setCategories} />
@@ -93,7 +118,9 @@ export function ShopView({
         <div className="z-20 bg-page lg:sticky lg:top-(--infobar-h) lg:-mx-2 lg:px-2 lg:pt-3 lg:pb-3">
           <FilterBar query={query} onChange={setParams} bounds={bounds} count={list.length} />
         </div>
+        <h2 className="sr-only">ürünler</h2>
         <ProductGrid
+          top
           products={list}
           emptyText={
             query.favoriler

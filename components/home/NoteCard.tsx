@@ -9,7 +9,7 @@ export function NoteCard({ title, text, slot }: { title: string; text: string; s
         backgroundColor: `var(--c-${slot})`,
         color: `var(--c-${slot}-on)`,
       }}
-      className="paper relative w-full rounded-(--r) px-[8%] pb-5 pt-9 font-mono text-xs leading-relaxed shadow-[0_8px_0_rgb(0_0_0/0.18)] sm:pb-6 sm:pt-10 xl:text-sm"
+      className="paper relative w-full rounded-(--r) px-[8%] pb-5 pt-9 text-center font-mono text-xs leading-relaxed shadow-[0_8px_0_rgb(0_0_0/0.18)] sm:pb-6 sm:pt-10 xl:text-sm"
     >
       <div aria-hidden className="absolute inset-x-[7%] top-2.5 flex justify-between sm:top-3">
         {[0, 1, 2, 3].map((n) => (
@@ -21,7 +21,7 @@ export function NoteCard({ title, text, slot }: { title: string; text: string; s
       </div>
       <Sticker name="heart" size={48} angle={8} className="absolute -right-3 -top-5" />
       <h3 className="font-display text-xl leading-tight sm:text-2xl">{title}</h3>
-      <p className="mt-3 whitespace-pre-line">{text}</p>
+      <p className="mt-3 whitespace-pre-line text-balance">{text}</p>
     </article>
   );
 }
