@@ -9,7 +9,7 @@ const H = 630;
 const GROUNDS = ["#ff8a8a", "#fff06b", "#c9b6ff", "#a8d8ff", "#ffc59e", "#ffb3e6", "#bdf5d8"];
 const LOGO = readFileSync("public/brand/cybers-logo.svg", "utf8");
 /** Bump when the drawing code changes, so cached pictures are made again. */
-export const SHARE_VERSION = "share2";
+export const SHARE_VERSION = "share3";
 
 const hash = (s) => [...s].reduce((n, c) => (Math.imul(n, 31) + c.charCodeAt(0)) >>> 0, 7);
 export const groundFor = (id) => GROUNDS[hash(id) % GROUNDS.length];
@@ -84,14 +84,14 @@ async function tag() {
   return { input, left: 44, top: H - 44 - height - 36 };
 }
 
-async function scene({ ground, ink, pieces, logoY = H / 2, tagged = true }) {
+async function scene({ ground, ink, pieces, logoY = H / 2, tagged = true, big = true }) {
   const width = 1100;
   const mark = await logo(ink, width);
   const { height } = await sharp(mark).metadata();
   const layers = (await Promise.all(pieces.map(piece))).flat();
   return sharp({ create: { width: W, height: H, channels: 3, background: ground } })
     .composite([
-      { input: mark, left: (W - width) / 2, top: Math.round(logoY - height / 2) },
+      ...(big ? [{ input: mark, left: (W - width) / 2, top: Math.round(logoY - height / 2) }] : []),
       ...layers,
       ...(tagged ? [await tag()] : []),
     ])
@@ -135,6 +135,8 @@ export const productShare = (p) =>
     // a photo with its studio backdrop: that colour everywhere, so the photo has no frame
     ground: p.images[0].bg ?? groundFor(p.id),
     ink: dark(p.images[0].bg) ? "#fff" : "#111",
+    // the square photo would cut the big logo in two
+    big: !p.images[0].bg,
     pieces: [
       ...corners(p.id),
       p.images[0].bg
