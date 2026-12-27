@@ -42,7 +42,7 @@ Claude:
 
 - [ ] Önce test anahtarlarıyla dene: başarılı, başarısız, yarıda kalan ödeme, iade
 - [ ] Müşteri ödeyip sayfayı kapatırsa siparişin kaybolmamasını sağla
-- [ ] Siparişleri sitede aç, Shopier yönlendirmesini kaldır
+- [ ] Siparişleri sitede aç, Shopier yönlendirmesini kaldır (sipariş notu alanı hazır, son kontrol adımında; o zaman görünür)
 
 Birlikte:
 
