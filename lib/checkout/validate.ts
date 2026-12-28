@@ -29,6 +29,8 @@ export function validateAddress(a: AddressInput, needEmail = true): AddressError
   if (!/^0?\d{10}$/.test(a.phone.replace(/[\s()-]/g, ""))) e.phone = "Telefon 10 haneli olmalı.";
   if (!a.city.trim()) e.city = "İl gerekli.";
   if (!a.district.trim()) e.district = "İlçe gerekli.";
-  if (a.line.trim().length < 8) e.line = "Açık adresi biraz daha ayrıntılı yaz.";
+  // the carriers take 11 to 200 letters
+  if (a.line.trim().length < 11) e.line = "Açık adresi biraz daha ayrıntılı yaz.";
+  else if (a.line.trim().length > 200) e.line = "Açık adres en fazla 200 harf olabilir.";
   return e;
 }

@@ -49,9 +49,10 @@ Son güncelleme: 27 Aralık 2026
 
 ## 3. Kargo
 
-- [ ] (Ata) Kargo başvurusu; iade adresi, iade kargosu ve anlaşma kodu, kargo ücreti (şu an 90 TL geçici)
-- [ ] API: gönderi oluşturma, etiket, takip no, müşteriye takip maili
-- [ ] Teslimat ve iade metinlerindeki boşlukları doldur
+- [x] Kargo başvurusu (Basit Kargo). Gönderim HepsiJET (4 desiye kadar 107,91 TL), iade Sürat (HepsiJET iade almıyor), müşteriye 110 TL, 2.500 TL üzeri ücretsiz, iade adresi atölye, kutu 30x20x20
+- [x] API kodu: gönderi oluşturma, etiket, takip no, müşteriye takip maili (`lib/server/cargo.ts`). Webhook imzasız olduğu için kullanılmıyor, durum yarım saatte bir sorulur
+- [ ] (Ata) `BASITKARGO_TOKEN` gizli ayarı ve bakiye; sonra ilk gerçek gönderiyle dene
+- [x] Teslimat ve iade metinlerindeki boşlukları doldur
 
 ## 4. iyzico
 

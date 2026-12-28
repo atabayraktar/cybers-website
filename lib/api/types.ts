@@ -61,12 +61,17 @@ export type Order = {
   address: Address;
   /** What the buyer wrote for the atelier. */
   note?: string;
+  /** The shipment at Basit Kargo; `state` in its words. */
+  cargo?: { id: string; barcode: string; state: string };
   card?: { brand: SavedCard["brand"]; last4: string };
   discount: number;
   total: number;
   status: OrderStatus;
   statusHistory: { status: OrderStatus; at: string }[];
 };
+/** A box: cm and kg. */
+export type Parcel = Record<"width" | "depth" | "height" | "weight", number>;
+export type CargoQuote = { code: string; name: string; price: number; days?: number };
 export type SavedCard = {
   id: string;
   brand: "visa" | "mastercard" | "troy" | "amex";
@@ -87,6 +92,8 @@ export type SiteData = {
   texts: { footer: string; noEvents: string; care: string };
   socials: { label: SocialName; handle: string; href: string }[];
   shipping: { freeFrom: number; standard: number };
+  /** The usual box, filled in for every new shipment. */
+  parcel: Parcel;
   /** `percent` off the pieces when there are at least `from` of them; 0 percent: no discount. */
   discount: { from: number; percent: number };
   seller: Record<

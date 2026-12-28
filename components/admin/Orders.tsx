@@ -7,6 +7,7 @@ import { monthSummary } from "@/lib/admin/summary";
 import type { Order, OrderStatus } from "@/lib/api/types";
 import { formatTL } from "@/lib/cart/calc";
 import { adminFetch } from "@/lib/store/admin";
+import { CargoBox } from "./CargoBox";
 import { Chips, pastel } from "./ui";
 
 const STATUSES = Object.keys(STATUS_LABEL) as OrderStatus[];
@@ -41,14 +42,23 @@ export function Orders() {
       {orders.length === 0 && <p className="font-mono text-sm">sipariş yok.</p>}
       <ul className="grid items-start gap-5 xl:grid-cols-2">
         {orders.map((o) => (
-          <OrderCard key={o.id} o={o} save={ask} />
+          // a shipment made or cancelled fills the fields anew
+          <OrderCard key={o.id + (o.cargo?.id ?? "")} o={o} save={ask} onOrders={setOrders} />
         ))}
       </ul>
     </div>
   );
 }
 
-function OrderCard({ o, save }: { o: Order; save: Save }) {
+function OrderCard({
+  o,
+  save,
+  onOrders,
+}: {
+  o: Order;
+  save: Save;
+  onOrders: (l: Order[]) => void;
+}) {
   const [carrier, setCarrier] = useState(o.shipping.carrier ?? "");
   const [no, setNo] = useState(o.shipping.trackingNo ?? "");
   const same = carrier === (o.shipping.carrier ?? "") && no === (o.shipping.trackingNo ?? "");
@@ -86,6 +96,7 @@ function OrderCard({ o, save }: { o: Order; save: Save }) {
           onChange={(s) => void save({ id: o.id, status: s })}
           options={STATUSES.map((id) => ({ id, label: STATUS_LABEL[id] }))}
         />
+        {STATUSES.includes(o.status) && <CargoBox o={o} onOrders={onOrders} />}
         <div className="flex flex-wrap items-end gap-3">
           <Field
             className="min-w-32 flex-1"

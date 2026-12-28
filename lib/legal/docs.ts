@@ -114,7 +114,7 @@ export function legalDocs({ seller: SELLER, delivery: DELIVERY }: SiteData): Leg
         },
         {
           heading: "Kimlerle paylaşıyoruz",
-          body: `Bilgiler yalnızca gerektiği kadar ödeme kuruluşu iyzico, kargo firması (${DELIVERY.carrier}), barındırma hizmeti sağlayıcımız ve yasal olarak yetkili kurumlarla paylaşılır. Satılmaz ve reklam amacıyla üçüncü kişilere verilmez.`,
+          body: `Bilgiler yalnızca gerektiği kadar ödeme kuruluşu iyzico, kargo hizmeti sağlayıcıları (${DELIVERY.carrier}), barındırma hizmeti sağlayıcımız ve yasal olarak yetkili kurumlarla paylaşılır. Satılmaz ve reklam amacıyla üçüncü kişilere verilmez.`,
         },
         {
           heading: "Tarayıcıda saklananlar",
@@ -149,7 +149,7 @@ export function legalDocs({ seller: SELLER, delivery: DELIVERY }: SiteData): Leg
         },
         {
           heading: "Aktarım",
-          body: "Veriler, yukarıdaki amaçlarla sınırlı olarak ödeme kuruluşuna (iyzico), kargo firmasına, barındırma ve e-posta hizmeti sağlayıcılarına ve yetkili kamu kurumlarına aktarılabilir. Barındırma ve e-posta hizmeti sağlayıcılarının sunucuları yurt dışında bulunabilir.",
+          body: "Veriler, yukarıdaki amaçlarla sınırlı olarak ödeme kuruluşuna (iyzico), kargo hizmeti sağlayıcılarına (Basit Kargo ve gönderiyi taşıyan kargo firması), barındırma ve e-posta hizmeti sağlayıcılarına ve yetkili kamu kurumlarına aktarılabilir. Barındırma ve e-posta hizmeti sağlayıcılarının sunucuları yurt dışında bulunabilir.",
         },
         {
           heading: "Saklama süresi",

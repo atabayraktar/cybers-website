@@ -25,6 +25,9 @@ export function findProblem(d: AdminData): string | null {
   const s = d.site.shipping;
   if ([s.freeFrom, s.standard].some((n) => !Number.isFinite(n) || n < 0))
     return "Kargo ücretlerinden biri geçersiz.";
+  // missing only when a panel opened before this setting existed saves
+  if (Object.values(d.site.parcel ?? {}).some((n) => !Number.isFinite(n) || n <= 0))
+    return "Kutu ölçülerinden biri geçersiz.";
   const { from, percent } = d.site.discount;
   if (!Number.isInteger(from) || from < 1) return "İndirim en az 1 üründen başlamalı.";
   if (!Number.isInteger(percent) || percent < 0 || percent > 90)

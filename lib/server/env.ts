@@ -15,6 +15,7 @@ export type Env = {
   IMAGES: ImagesBinding;
   PHOTOS: KVNamespace;
   /** Secret: who may enter the panel, separated by commas. */ ADMIN_EMAILS?: string;
+  /** Secret: the shop's key at Basit Kargo. */ BASITKARGO_TOKEN?: string;
 };
 
 export const cloudflare = async () => {

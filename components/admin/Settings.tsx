@@ -1,5 +1,6 @@
 "use client";
 import { Area, Box, pastel } from "./ui";
+import { ParcelFields } from "./ParcelFields";
 import { Field } from "@/components/ui/Field";
 import type { SiteData } from "@/lib/api/types";
 import { useAdmin } from "@/lib/store/admin";
@@ -20,7 +21,7 @@ const SELLER: [keyof SiteData["seller"], string][] = [
 ];
 const DELIVERY: [keyof SiteData["delivery"], string][] = [
   ["carrier", "kargo firması"],
-  ["returnCarrier", "iade kargo firması ve anlaşma kodu"],
+  ["returnCarrier", "iade kargo firması"],
   ["dispatch", "kargoya veriliş süresi"],
   ["standard", "standart teslim süresi"],
 ];
@@ -60,6 +61,13 @@ export function Settings() {
               />
             ))}
           </div>
+        </Box>
+        <Box
+          title="kargo kutusu"
+          hint="siparişlerde hazır gelir, orada değiştirilebilir"
+          color={pastel(6)}
+        >
+          <ParcelFields value={site.parcel} onChange={(parcel) => patch({ parcel })} />
         </Box>
         <Box
           title="çoklu ürün indirimi"

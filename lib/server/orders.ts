@@ -27,6 +27,9 @@ type Row = {
   total: number;
   carrier: string;
   tracking_no: string;
+  cargo_id: string;
+  cargo_barcode: string;
+  cargo_state: string;
   card: string | null;
   history: string;
   created_at: number;
@@ -210,6 +213,9 @@ const toOrder = (o: Row, all: ItemRow[]): Order => {
     },
     address: { ...(JSON.parse(o.address) as AddressInput), id: "order" },
     note: o.note || undefined,
+    cargo: o.cargo_id
+      ? { id: o.cargo_id, barcode: o.cargo_barcode, state: o.cargo_state }
+      : undefined,
     card: o.card ? (JSON.parse(o.card) as Card) : undefined,
     // what was charged stays true when the owner changes the discount later
     discount: subtotal(items.map((i) => i.price)) + o.shipping_price - o.total,

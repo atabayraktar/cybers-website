@@ -1,13 +1,13 @@
 # Kalan işler
 
 Yeni oturumda önce burayı oku. Biten işi buradan sil, `PLAN.md` içinde işaretle (kararlar ve bitenler orada).
-Son güncelleme: 27 Aralık 2026
+Son güncelleme: 28 Aralık 2026
 
 - Site: https://cybers.studio
 - Panel: https://admin.cybers.studio (mailine kod gelir)
 - Ziyaretçi sayıları: Cloudflare > Observability > Analytics > Web analytics > cybers.studio
 
-**Neredeyiz:** Site ve panel canlıda, yarım kalan iş yok. Dışarıdan beklenenler: Shopier'in izin cevabı, kargo başvurusu, muhasebecinin ETBİS cevabı. Sıradaki adım kargo.
+**Neredeyiz:** Site ve panel canlıda, yarım kalan iş yok. Dışarıdan beklenenler: Shopier'in izin cevabı, Basit Kargo anahtarı ve bakiyesi, muhasebecinin ETBİS cevabı. Kargo yayına alınınca sıradaki adım iyzico başvurusu.
 
 ## ETBİS
 
@@ -15,19 +15,19 @@ Son güncelleme: 27 Aralık 2026
 
 ## Kargo
 
+Basit Kargo kodu hazır (`lib/server/cargo.ts`): panelde siparişten fiyat, kargo kodu, etiket, iptal. Durum yarım saatte bir sorulur; yola çıkınca müşteriye mail gider, teslim edilince sipariş kapanır, paket geri dönerse atölyeye mail gelir.
+
 Ata:
 
-- [ ] Basit Kargo'ya (ya da seçilecek firmaya) başvur, API erişimi iste
-- [ ] Şu bilgileri Claude'a ver:
-  - gerçek kargo ücreti (sitede şu an geçici olarak 90 TL yazıyor)
-  - iade adresi
-  - iade kargo firması ve anlaşma kodu
-  - 2.500 TL üzeri ücretsiz kargo kalsın mı
+- [ ] Basit Kargo > Entegrasyonlar > API > Yeni Token Üret; sonra proje klasöründe `npx wrangler secret put BASITKARGO_TOKEN` (token sohbete yazılmaz)
+- [ ] Basit Kargo'ya bakiye yükle, kod üretince ücret oradan düşer
 
 Claude:
 
-- [ ] Teslimat ve iade sayfalarındaki boşlukları doldur
-- [ ] Kargo API'sini bağla: gönderi, etiket, takip no, müşteriye otomatik takip maili
+- [ ] Yayına al: `npm run db:live`, canlı içerikte kargo ve iade bilgileri, `npm run deploy`
+- [ ] Anahtar girilince gerçek yanıtla dene: fiyat listesi, ilk gerçek gönderi, etiket. Takip linki yanıtta varsa maile ve hesabım sayfasına ekle (dokümanda bulunamadı)
+
+Cayma iadesinde iade kodu Basit Kargo panelinden alınır (İade / Değişim, Sürat Kargo) ve müşteriye maille gönderilir.
 
 ## iyzico
 

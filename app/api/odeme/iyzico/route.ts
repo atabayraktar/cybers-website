@@ -1,5 +1,6 @@
 import { iyzicoEnabled, initCheckoutForm, price } from "@/lib/payment/iyzico";
 import { Problem, userOf } from "@/lib/server/account";
+import { checkPlace } from "@/lib/server/cargo";
 import { cloudflare } from "@/lib/server/env";
 import { json, readSession, sameSite } from "@/lib/server/http";
 import { placeOrder, release } from "@/lib/server/orders";
@@ -22,7 +23,8 @@ export async function POST(req: Request) {
   try {
     const user = await userOf(env, await readSession());
     const body = (await req.json().catch(() => ({}))) as Record<string, unknown> | null;
-    const o = await placeOrder(env, user?.id ?? null, body ?? {});
+    const address = await checkPlace(env, body?.address);
+    const o = await placeOrder(env, user?.id ?? null, { ...body, address });
     if (demo) return json({ mode: "demo", order: o.id });
 
     const a = o.address;
