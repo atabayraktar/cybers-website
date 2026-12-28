@@ -2,8 +2,8 @@ import type { Category, EventItem, Product, SiteData } from "@/lib/api/types";
 import { formatTL } from "@/lib/cart/calc";
 import { SITE_URL } from "@/lib/site";
 
-export const BRAND = "cyber's atelier";
-export const HOME_TITLE = "cyber's atelier | El yapımı seramik, Çanakkale";
+export const BRAND = "cyber's studio";
+export const HOME_TITLE = "cyber's studio | El yapımı seramik, Çanakkale";
 export const HOME_DESCRIPTION =
   "Çanakkale'de Ekin ve Ata'nın seramik atölyesi. Tek parça, el yapımı seramik bardak, kupa, kase, vazo ve charm'lar. Aynısından ikinci bir tane yok.";
 
@@ -72,7 +72,7 @@ export function productDescription(p: Product, c?: Category) {
     p.sizeText,
     p.description.replace(/\s*\(ikinci görsel\)/, ""),
     p.stock > 0 ? formatTL(p.price) : "Tükendi",
-    "Çanakkale'de cyber's atelier'de üretildi",
+    "Çanakkale'de cyber's studio'da üretildi",
   ]
     .map((s) => s.trim().replace(/\.$/, ""))
     .filter(Boolean)
@@ -110,7 +110,7 @@ export const homeLd = (events: EventItem[], site: SiteData) => ({
       "@type": "OnlineStore",
       "@id": ORG_ID,
       name: BRAND,
-      alternateName: ["cybers atelier", "<cyber's>", "ceramic.exe"],
+      alternateName: ["cybers studio", "cybers atelier", "<cyber's>", "ceramic.exe"],
       url: SITE_URL,
       logo: abs("/apple-icon.png"),
       image: abs("/og/site-home.jpg"),

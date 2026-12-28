@@ -6,6 +6,7 @@ import {
   validateAddress,
   type AddressInput,
 } from "@/lib/checkout/validate";
+import { trackingUrl } from "@/lib/shipping";
 import { readSite } from "./content";
 import { Problem } from "./account";
 import { newId } from "./crypto";
@@ -211,6 +212,7 @@ const toOrder = (o: Row, all: ItemRow[]): Order => {
       price: o.shipping_price,
       carrier: o.carrier || undefined,
       trackingNo: o.tracking_no || undefined,
+      trackingUrl: trackingUrl(o.carrier, o.tracking_no),
     },
     address: { ...(JSON.parse(o.address) as AddressInput), id: "order" },
     note: o.note || undefined,

@@ -7,7 +7,7 @@ type Variant = "solid" | "soft" | "ghost";
 type Props = {
   label: string;
   variant?: Variant;
-  /** Pastel index (0-13); hover color comes from pastel+5. */
+  /** Palette slot (0-19); hover color comes from pastel+5. */
   pastel?: number;
   href?: string;
   className?: string;

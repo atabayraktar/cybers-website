@@ -66,7 +66,7 @@ export function CartView() {
               type="button"
               aria-label={`${p.name} sepetten çıkar`}
               onClick={() => remove(p.id)}
-              className="min-h-11 rounded-(--r) border-2 border-ink px-3 hover:bg-c1"
+              className="min-h-11 rounded-(--r) border-2 border-ink px-3 hover:bg-c1 hover:text-c1-on"
             >
               kaldır
             </button>

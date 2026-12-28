@@ -1,14 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { contrastRatio, onColor } from "./contrast";
-import { PASTELS } from "./palette";
+import { PASTELS, SURFACES } from "./palette";
 import { computeTheme, mulberry32 } from "./seed";
 import { themeScript } from "./inline-script";
 
-const pool = PASTELS.map(({ bg, on }) => ({ bg, on }));
+const cards = PASTELS.map(({ bg, on }) => ({ bg, on }));
+const theme = (seed: number) => computeTheme(seed, SURFACES, cards);
 
 describe("contrast", () => {
   it("gives every pool entry an on color with ratio >= 4.5", () => {
-    for (const p of PASTELS) expect(contrastRatio(p.bg, p.on)).toBeGreaterThanOrEqual(4.5);
+    for (const p of [...PASTELS, ...SURFACES])
+      expect(contrastRatio(p.bg, p.on)).toBeGreaterThanOrEqual(4.5);
   });
   it("white on dark, black on light", () => {
     expect(onColor("#000000")).toBe("#fff");
@@ -35,33 +37,35 @@ describe("palette mix", () => {
 });
 
 describe("shuffle", () => {
-  it("never puts equal colors next to each other (1000 seeds, incl. wrap)", () => {
+  it("hands out every colour once, cards apart from the rest (1000 seeds)", () => {
     for (let seed = 0; seed < 1000; seed++) {
-      const v = computeTheme(seed * 7919, pool);
-      const row = pool.map((_, n) => v[`--c-${n}`]);
-      expect(new Set(row).size).toBe(pool.length);
-      row.forEach((c, i) => expect(c).not.toBe(row[(i + 1) % row.length]));
+      const v = theme(seed * 7919);
+      const got = (p: string, n: number) => Array.from({ length: n }, (_, i) => v[`--${p}-${i}`]);
+      expect(new Set(got("c", 20))).toEqual(new Set(SURFACES.map((s) => s.bg)));
+      expect(new Set(got("p", 16))).toEqual(new Set(PASTELS.map((s) => s.bg)));
+      expect(v["--c-19"]).toBe("#ECEDE8");
+      expect(v["--p-15"]).toBe("#F2EAD3");
     }
   });
-  it("gives the hero (slot 1) only light pastels, never cream (1000 seeds)", () => {
-    const light = ["#BDF5D8", "#FF8A8A", "#FFF06B", "#C9B6FF", "#A8D8FF", "#FFC59E", "#FFB3E6"];
+  it("gives the hero any of the 20, with its own logo colour, never the info bar's (2000 seeds)", () => {
     const seen = new Set<string>();
-    for (let seed = 0; seed < 1000; seed++) {
-      const c = computeTheme(seed * 7919, pool)["--c-1"].toUpperCase();
-      expect(light).toContain(c);
-      seen.add(c);
+    for (let seed = 0; seed < 2000; seed++) {
+      const v = theme(seed * 7919);
+      const pair = SURFACES.find((s) => s.bg === v["--c-hero"])!;
+      expect(v["--c-hero-on"]).toBe(pair.logo);
+      expect(v["--c-0"]).not.toBe(pair.bg);
+      seen.add(pair.bg);
     }
-    expect(seen.size).toBe(light.length);
+    expect(seen.size).toBe(20);
   });
   it("is deterministic per seed and differs between seeds", () => {
-    expect(computeTheme(42, pool)).toEqual(computeTheme(42, pool));
-    expect(computeTheme(42, pool)["--c-0"] + computeTheme(43, pool)["--c-1"]).toBeTruthy();
-    expect(computeTheme(1, pool)).not.toEqual(computeTheme(2, pool));
+    expect(theme(42)).toEqual(theme(42));
+    expect(theme(42)["--c-0"] + theme(43)["--c-1"]).toBeTruthy();
+    expect(theme(1)).not.toEqual(theme(2));
   });
   it("seeds only the info bar and hero; the cream surfaces are left to globals.css", () => {
-    const v = computeTheme(5, pool);
+    const v = theme(5);
     expect(v["--c-infobar"]).toBe("var(--c-0)");
-    expect(v["--c-hero"]).toBe("var(--c-1)");
     for (const s of ["showcase", "contact", "events", "footer"])
       expect(v[`--c-${s}`]).toBeUndefined();
   });

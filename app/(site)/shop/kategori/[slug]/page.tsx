@@ -22,7 +22,7 @@ export async function generateMetadata(props: Params): Promise<Metadata> {
   const url = categoryPath(c);
   return {
     title,
-    description: `${description} Çanakkale'de, cyber's atelier'de üretildi.`,
+    description: `${description} Çanakkale'de, cyber's studio'da üretildi.`,
     alternates: { canonical: url },
     openGraph: share(url, { title, description, image: categoryPicture(c.slug) }),
   };

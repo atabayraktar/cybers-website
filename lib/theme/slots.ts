@@ -1,9 +1,9 @@
-import { POOL_SIZE } from "./palette";
+import { CARD_POOL_SIZE, POOL_SIZE } from "./palette";
 
 /** Pool slots taken by the section surfaces (infobar, hero, showcase, contact, events, footer). */
 export const SLOT = { infobar: 0, hero: 1, showcase: 2, contact: 3, events: 4, footer: 5 } as const;
 
-/** computeTheme always parks the cream pastel (close to the page ground) in the last slot. */
+/** computeTheme always parks the palest colour (close to the page ground) in the last slot. */
 export const CREAM_SLOT = POOL_SIZE - 1;
 
 /** First slot at or after `preferred` (wrapping) that is not in `avoid`. */
@@ -22,7 +22,7 @@ export function pickSlot(
 /** `count` slots stepping by `step` from `start`; each differs from its predecessor and from `avoid`. */
 export function pickSlots(
   count: number,
-  { start = 0, step = 5, avoid = [] as readonly number[], size = POOL_SIZE } = {},
+  { start = 0, step = 7, avoid = [] as readonly number[], size = POOL_SIZE } = {},
 ): number[] {
   const out: number[] = [];
   for (let i = 0; i < count; i++) {
@@ -31,7 +31,8 @@ export function pickSlots(
   return out;
 }
 
-const SAFE = Array.from({ length: POOL_SIZE }, (_, i) => i).filter((i) => i !== SLOT.showcase);
+/* Product cards have a pool of their own, --p-N. */
+const SAFE = Array.from({ length: CARD_POOL_SIZE }, (_, i) => i).filter((i) => i !== SLOT.showcase);
 
 /**
  * One color per product, shared by card, showcase tile and detail image so the shared-element morph
@@ -72,5 +73,7 @@ export function gridSlots(ids: readonly string[]): number[] {
 export const hoverSlot = (slot: number, avoid: readonly number[] = []) =>
   pickSlot(slot + 5, [slot, ...avoid]);
 
-export const cssVar = (slot: number) => `var(--c-${slot})`;
-export const cssOn = (slot: number) => `var(--c-${slot}-on)`;
+/** A product card's colour and its text colour. */
+export const cardSlot = (slot: number) => ({ bg: `var(--p-${slot})`, on: `var(--p-${slot}-on)` });
+export const cardHoverSlot = (slot: number, avoid: readonly number[] = []) =>
+  cardSlot(pickSlot(slot + 5, [slot, ...avoid], CARD_POOL_SIZE));

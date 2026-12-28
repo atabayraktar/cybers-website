@@ -14,7 +14,7 @@ export async function GET() {
   const link = (name: string, path: string, note?: string) =>
     `- [${name}](${path.startsWith("http") ? path : SITE_URL + path})${note ? `: ${note}` : ""}`;
   const text = [
-    "# cyber's atelier",
+    "# cyber's studio",
     `> ${HOME_DESCRIPTION}`,
     site.about.text,
     [

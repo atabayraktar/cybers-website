@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/Button";
 import { ModalDemo } from "@/components/ui/ModalDemo";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { contrastRatio } from "@/lib/theme/contrast";
-import { BRAND_BLUE, PAGE_BG, PASTELS } from "@/lib/theme/palette";
+import { BRAND_BLUE, PAGE_BG, PASTELS, SURFACES } from "@/lib/theme/palette";
 
 export const metadata: Metadata = {
   title: "Tasarım sistemi",
@@ -22,13 +22,28 @@ export default function Ds() {
       </h1>
 
       <section>
-        <h2 className={h2}>Palet ve kontrast</h2>
+        <h2 className={h2}>Zeminler ve hero logo renkleri</h2>
+        <ul className="mb-8 grid grid-cols-[repeat(auto-fill,minmax(9rem,1fr))] gap-3">
+          {SURFACES.map((p) => (
+            <li
+              key={p.bg}
+              className="rounded-(--r) p-3 font-mono text-xs"
+              style={{ background: p.bg, color: p.on }}
+            >
+              <Logo className="mb-3 h-auto w-full" style={{ color: p.logo }} />
+              {p.bg} / {p.logo}
+              <br />
+              yazı {p.on}, {contrastRatio(p.bg, p.on).toFixed(1)}:1
+            </li>
+          ))}
+        </ul>
+        <h2 className={h2}>Ürün kartı paleti</h2>
         <ul className="grid grid-cols-[repeat(auto-fill,minmax(9rem,1fr))] gap-3">
-          {PASTELS.map((p, i) => (
+          {PASTELS.map((p) => (
             <li
               key={p.name}
               className="rounded-(--r) border-2 border-ink p-3 font-mono text-xs"
-              style={{ background: `var(--c-${i})`, color: `var(--c-${i}-on)` }}
+              style={{ background: p.bg, color: p.on }}
             >
               <b className="font-bold">{p.name}</b>
               <br />

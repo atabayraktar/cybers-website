@@ -14,7 +14,6 @@ export function Showcase({ products }: { products: Product[] }) {
     <section
       id="vitrin"
       data-section="vitrin"
-      data-surface-on="var(--c-showcase-on)"
       className="lane-pad relative flex flex-col gap-8 bg-showcase py-20 land:gap-5 land:py-10 text-showcase-on"
     >
       <Scatter

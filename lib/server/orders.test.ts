@@ -129,6 +129,13 @@ describe("orders", () => {
     const ship = { id: o.id, status: "shipped", carrier: "PTT", trackingNo: "123" };
     expect((await orders.updateOrder(env, ship))?.shipping.trackingNo).toBe("123");
     expect(await orders.updateOrder(env, ship)).toBeNull();
+    const url = "https://www.hepsijet.com/gonderi-takibi/123";
+    await orders.updateOrder(env, { id: o.id, carrier: "HepsiJET" });
+    const sent = (await orders.readOrder(env, o.id))!;
+    expect(sent.shipping.trackingUrl).toBe(url);
+    await mails.mailShipped(env, sent);
+    expect(fake.mails.at(-1)!.text).toContain(url);
+    expect(fake.mails.at(-1)!.html).toContain(`<a href="${url}"`);
     await expect(orders.updateOrder(env, { id: o.id, status: "refund" })).rejects.toThrow();
   });
 

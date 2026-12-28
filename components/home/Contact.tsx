@@ -25,12 +25,11 @@ const SPOTS: Spot[] = [
 ];
 
 export function Contact({ socials }: { socials: SiteData["socials"] }) {
-  const slots = pickSlots(socials.length, { start: 1, step: 5, avoid: [SLOT.contact, CREAM_SLOT] });
+  const slots = pickSlots(socials.length, { start: 1, avoid: [SLOT.contact, CREAM_SLOT] });
   return (
     <section
       id="iletisim"
       data-section="iletisim"
-      data-surface-on="var(--c-contact-on)"
       className="lane-pad relative flex flex-col gap-10 overflow-hidden bg-contact py-20 land:gap-5 land:py-10 text-contact-on"
     >
       <Scatter spots={SPOTS} />

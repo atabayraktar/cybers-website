@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props) {
   const doc = getLegalDoc(slug, (await getShop()).site);
   return {
     title: doc?.title,
-    description: `${doc?.title}: cyber's atelier internet satışları için.`,
+    description: `${doc?.title}: cyber's studio internet satışları için.`,
     alternates: { canonical: `/yasal/${slug}` },
     openGraph: share(`/yasal/${slug}`, { title: doc?.title }),
   };

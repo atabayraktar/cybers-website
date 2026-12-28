@@ -156,12 +156,11 @@ export function About({
   postcards: SiteData["postcards"];
 }) {
   const piece = (id: string) => PIECES.find((p) => p.id === id)!;
-  const [s0, s1, s2, s3, s4] = pickSlots(5, { start: 2, step: 5 });
+  const [s0, s1, s2, s3, s4] = pickSlots(5, { start: 2 });
   return (
     <section
       id="hakkimizda"
       data-section="hakkimizda"
-      data-surface-on="#fff"
       className="relative h-[calc(max(120svh,300vw,76rem)-5.5rem)] overflow-x-clip bg-brand text-white sm:h-[max(125svh,160vw,80rem)] lg:h-[max(200svh,115vw,82rem)]"
     >
       <Parallax>

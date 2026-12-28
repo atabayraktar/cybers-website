@@ -46,7 +46,7 @@ export function OrdersTab() {
             {(o.status === "shipped" || o.status === "delivered") && o.shipping.trackingNo && (
               <p>
                 {o.shipping.carrier} · takip no: {o.shipping.trackingNo}
-                {o.shipping.trackingUrl && o.shipping.trackingUrl !== "#" && (
+                {o.shipping.trackingUrl && (
                   <>
                     {" "}
                     <a

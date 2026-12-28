@@ -84,6 +84,7 @@ export const mailShipped = (env: Services, o: Order) =>
         [o.shipping.carrier, o.shipping.trackingNo && `takip no: ${o.shipping.trackingNo}`]
           .filter(Boolean)
           .join(", "),
+        o.shipping.trackingUrl ?? "",
         ...itemLines(o),
       ].filter(Boolean),
     }),

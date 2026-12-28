@@ -1,6 +1,6 @@
 # Cybers
 
-Website and online shop for cyber's atelier, a handmade ceramics studio run by Ata and Ekin. Every piece is one of a kind, so the shop is built around unique items rather than stock counts.
+Website and online shop for cyber's studio, a handmade ceramics studio run by Ata and Ekin. Every piece is one of a kind, so the shop is built around unique items rather than stock counts.
 
 **Status:** in progress, live at https://cybers.studio
 

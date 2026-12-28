@@ -16,5 +16,5 @@ it("keeps a card on its photo's colour, with readable text", () => {
     "--hover": "#14374b",
     "--on": "#fff",
   });
-  expect(cardColors(product())).toMatchObject({ "--rest": expect.stringContaining("var(--c-") });
+  expect(cardColors(product())).toMatchObject({ "--rest": expect.stringContaining("var(--p-") });
 });

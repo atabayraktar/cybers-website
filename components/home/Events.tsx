@@ -7,10 +7,9 @@ import { EventBox } from "./EventBox";
 
 export function Events({ events, none }: { events: EventItem[]; none: string }) {
   const list = sortEvents(events);
-  /* Each box gets its own colour; neighbours differ and none is the cream pastel, too close to the section ground. */
+  /* Each box gets its own colour; neighbours differ and none is the palest one, too close to the section ground. */
   const slots = pickSlots(list.length, {
     start: 6,
-    step: 5,
     avoid: [SLOT.events, SLOT.contact, SLOT.footer, CREAM_SLOT],
   });
   /* Fixed column count on desktop, so we know which boxes start a row. */
@@ -19,7 +18,6 @@ export function Events({ events, none }: { events: EventItem[]; none: string }) 
     <section
       id="etkinlikler"
       data-section="etkinlikler"
-      data-surface-on="var(--c-events-on)"
       className="relative overflow-hidden bg-events text-events-on"
     >
       <h2 className="sr-only">etkinlikler</h2>

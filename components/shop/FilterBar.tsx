@@ -117,7 +117,7 @@ export function FilterBar({ query, onChange, bounds, count }: Props) {
                 type="button"
                 disabled={filters === 0}
                 onClick={() => onChange({ stok: undefined, min: undefined, max: undefined })}
-                className="min-h-10 px-2 font-mono text-sm transition-colors duration-200 hover:bg-c2 disabled:opacity-40 disabled:hover:bg-transparent"
+                className="min-h-10 px-2 font-mono text-sm transition-colors duration-200 hover:bg-c2 hover:text-c2-on disabled:pointer-events-none disabled:opacity-40"
               >
                 sıfırla
               </button>
@@ -160,7 +160,7 @@ export function FilterBar({ query, onChange, bounds, count }: Props) {
                     onChange({ sirala: s === "yeni" ? undefined : s });
                     close();
                   }}
-                  className={`${option} ${on ? "bg-ink text-page" : "hover:bg-c2 focus-visible:bg-c2"}`}
+                  className={`${option} ${on ? "bg-ink text-page" : "hover:bg-c2 hover:text-c2-on focus-visible:bg-c2 focus-visible:text-c2-on"}`}
                 >
                   {SORT_LABEL[s]}
                   {on && (

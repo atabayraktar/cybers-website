@@ -9,6 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 /**
  * Big centered logo (the page h1). On lg+ it flies into the corner-logo slot while scrolling (scrub),
  * measured First (centered) to Last (corner svg), then hands over to the real corner logo and nav.
+ * On the way its colour goes from the hero's logo colour to ink, the corner logo's colour.
  * CSS vars --logo-x/y/w on the hero also drive the negative mask in MouseTrail.
  */
 export function HeroLogoFlip() {
@@ -38,6 +39,7 @@ export function HeroLogoFlip() {
         hero.style.setProperty("--logo-x", px(lerp(first.x, c.left - h.left)));
         hero.style.setProperty("--logo-y", px(lerp(first.y, c.top - h.top)));
         hero.style.setProperty("--logo-w", px(lerp(first.w, c.width)));
+        el.style.color = `color-mix(in srgb, var(--ink) ${(p * 100).toFixed(1)}%, var(--c-hero-on))`;
         const landed = p > 0.995;
         if (landed !== (root.dataset.landed === "1")) {
           if (landed) root.dataset.landed = "1";
@@ -66,6 +68,7 @@ export function HeroLogoFlip() {
       });
       return () => {
         tween.kill();
+        el.style.color = "";
         hero.removeAttribute("data-flip");
         hero.removeAttribute("data-landed");
         delete root.dataset.landed;
@@ -77,7 +80,7 @@ export function HeroLogoFlip() {
   return (
     <h1 ref={logo} className="hero-logo z-10">
       <Logo className="h-auto w-full" />
-      <span className="sr-only">cyber&apos;s atelier, ceramic.exe</span>
+      <span className="sr-only">cyber&apos;s studio, ceramic.exe</span>
     </h1>
   );
 }

@@ -41,10 +41,7 @@ const link =
 export async function Footer() {
   const { site } = await getShop();
   return (
-    <footer
-      data-surface-on="var(--c-footer-on)"
-      className="relative overflow-hidden border-t-2 border-ink bg-footer px-[clamp(1.25rem,4vw,5rem)] py-10 text-footer-on max-sm:in-[body:has([data-bottom-bar])]:pb-28"
-    >
+    <footer className="relative overflow-hidden border-t-2 border-ink bg-footer px-[clamp(1.25rem,4vw,5rem)] py-10 text-footer-on max-sm:in-[body:has([data-bottom-bar])]:pb-28">
       <Scatter
         spots={[
           { s: "heart", at: "left-[24%] top-3", size: 64, angle: 3 },

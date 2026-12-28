@@ -102,7 +102,7 @@ export function CartDropdown() {
                 type="button"
                 aria-label={`${p.name} sepetten çıkar`}
                 onClick={() => remove(p.id)}
-                className="grid size-11 shrink-0 place-items-center rounded-(--r) hover:bg-c1"
+                className="grid size-11 shrink-0 place-items-center rounded-(--r) hover:bg-c1 hover:text-c1-on"
               >
                 ×
               </button>
@@ -123,7 +123,7 @@ export function CartDropdown() {
         </div>
       )}
       <div className="mt-3 flex shrink-0 gap-2 land:mt-2">
-        <Link href="/sepet" className={`${btn} bg-ink text-page hover:bg-c2 hover:text-ink`}>
+        <Link href="/sepet" className={`${btn} bg-ink text-page hover:bg-c2 hover:text-c2-on`}>
           Sepete git
         </Link>
         <button
@@ -133,7 +133,7 @@ export function CartDropdown() {
             // nothing to continue on these pages, so go to the products
             if (pathname === "/" || /^\/(sepet|odeme)/.test(pathname)) router.push("/shop");
           }}
-          className={`${btn} hover:bg-c2`}
+          className={`${btn} hover:bg-c2 hover:text-c2-on`}
         >
           Alışverişe devam
         </button>

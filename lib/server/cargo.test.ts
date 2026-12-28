@@ -6,7 +6,7 @@ import { allOrders, markPaid, placeOrder, readOrder } from "./orders";
 import { fakeEnv } from "./testEnv";
 
 let env: Env;
-let mails: { to: string; subject: string; text: string }[];
+let mails: { to: string; subject: string; text: string; html: string }[];
 let id: string;
 let calls: { method: string; path: string; key?: string; body?: Record<string, never> }[];
 /** What Basit Kargo answers, by "METHOD /path". */

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { POOL_SIZE } from "@/lib/theme/palette";
 
 /**
  * Picture postcard: white border, photo, a perforated stamp and a wavy postmark on top. Without
@@ -48,8 +49,8 @@ export function Postcard({
         <div
           className="grid aspect-[4/5] place-items-center font-display text-[clamp(0.6rem,1.4vw,1.1rem)] leading-none"
           style={{
-            background: `var(--c-${(slot + 7) % 16})`,
-            color: `var(--c-${(slot + 7) % 16}-on)`,
+            background: `var(--c-${(slot + 7) % POOL_SIZE})`,
+            color: `var(--c-${(slot + 7) % POOL_SIZE}-on)`,
           }}
         >
           &lt;c&gt;
