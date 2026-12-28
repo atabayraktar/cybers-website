@@ -5,7 +5,7 @@ Yeni oturumda önce burayı oku. Biten işi sil. Son güncelleme: 28 Aralık 202
 - Site: https://cybers.studio, panel: https://admin.cybers.studio (mailine kod gelir)
 - Ziyaretçi sayıları: Cloudflare > Observability > Analytics > Web analytics
 
-**Neredeyiz:** Site, panel ve kargo canlıda. Sıradaki adım iyzico başvurusu.
+**Neredeyiz:** Site, panel ve kargo canlıda, Claude'da bekleyen iş yok. Sıradaki adım Ata'nın iyzico başvurusu; onay gelince buradan devam.
 
 ## 1. iyzico
 
@@ -15,12 +15,16 @@ Yeni oturumda önce burayı oku. Biten işi sil. Son güncelleme: 28 Aralık 202
 - [ ] (Claude) Müşteri ödeyip sayfayı kapatırsa sipariş kaybolmasın: süresi dolan siparişi bırakmadan önce iyzico'ya sor ya da bildirimini (webhook) kullan
 - [ ] (Claude) Siparişleri sitede aç, Shopier yönlendirmesini kaldır (`NEXT_PUBLIC_ORDERS_OPEN`)
 - [ ] (Claude) KVKK ve gizlilik metinlerine siparişler açılınca tekrar bak
-- [ ] (Birlikte) Küçük tutarlı gerçek bir alışveriş ve iade
 
-## 2. İlk sipariş gelince
+## 2. Test siparişi (birlikte)
 
-- [ ] (Ata) Basit Kargo'ya bakiye yükle, kod üretince ücret oradan düşer
-- [ ] (Claude) İlk gerçek gönderiyi izle: fiyat, etiket, takip no, takip linki, "Cybers Studio" markası
+iyzico canlı anahtarlarla bağlanınca yapılır, ETBİS'i ve Shopier'i beklemez. Kargo gerçek gönderiyle hiç denenmedi, ilk deneme bu.
+
+- [ ] (Ata) Siteden ucuz bir ürünü gerçek kartla al
+- [ ] (Ata) Basit Kargo'ya bakiye yükle (HepsiJET yaklaşık 108 TL), panelden kargo kodu ve etiket al, paketi kendine ya da bir arkadaşına yolla
+- [ ] (Claude) İzle: sipariş ve stok, fiyat listesi, etiket, takip no, takip linki, mailler, "teslim edildi"ye geçiş, "Cybers Studio" markası
+- [ ] (Ata) Paketi alana WhatsApp mesajı geldi mi, hangi adla geldi, bak
+- [ ] (Birlikte) İade kodunu ve iyzico'dan para iadesini dene
 
 ## 3. Cevap beklenenler
 
