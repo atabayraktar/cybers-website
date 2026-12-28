@@ -59,6 +59,22 @@ export async function settlePayment(env: Services, id: string, paid: Paid) {
   return result;
 }
 
+export const mailReturn = async (env: Services, o: Order, code: string, carrier: string) => {
+  const { seller } = await readSite(env);
+  await safely([
+    sendMail(env, o.address.email!, {
+      subject: `İade kodun: ${o.number}`,
+      code,
+      lines: [
+        `Merhaba ${o.address.fullName}, ${o.number} numaralı siparişinin iadesi için kargo kodun:`,
+        `Paketi bu kodla ${carrier} şubesine ver. Kargo ücreti bize ait.`,
+        "Ürünü kırılmayacak şekilde paketle ve cayma bildiriminden itibaren 14 gün içinde kargoya ver.",
+        `İade adresi: ${seller.returnAddress}`,
+      ],
+    }),
+  ]);
+};
+
 export const mailShipped = (env: Services, o: Order) =>
   safely([
     sendMail(env, o.address.email!, {

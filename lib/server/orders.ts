@@ -30,6 +30,7 @@ type Row = {
   cargo_id: string;
   cargo_barcode: string;
   cargo_state: string;
+  return_code: string;
   card: string | null;
   history: string;
   created_at: number;
@@ -214,7 +215,12 @@ const toOrder = (o: Row, all: ItemRow[]): Order => {
     address: { ...(JSON.parse(o.address) as AddressInput), id: "order" },
     note: o.note || undefined,
     cargo: o.cargo_id
-      ? { id: o.cargo_id, barcode: o.cargo_barcode, state: o.cargo_state }
+      ? {
+          id: o.cargo_id,
+          barcode: o.cargo_barcode,
+          state: o.cargo_state,
+          returnCode: o.return_code || undefined,
+        }
       : undefined,
     card: o.card ? (JSON.parse(o.card) as Card) : undefined,
     // what was charged stays true when the owner changes the discount later

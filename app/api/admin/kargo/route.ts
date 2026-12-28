@@ -1,14 +1,23 @@
 import { Problem } from "@/lib/server/account";
-import { cancelCargo, cargoLabel, cargoQuotes, createCargo } from "@/lib/server/cargo";
+import {
+  cancelCargo,
+  cargoBalance,
+  cargoLabel,
+  cargoQuotes,
+  createCargo,
+  createReturn,
+} from "@/lib/server/cargo";
 import { json } from "@/lib/server/http";
 import { allOrders } from "@/lib/server/orders";
 import { panel } from "@/lib/server/panel";
 
 export const dynamic = "force-dynamic";
 
-/** The label of one order, ready to print. */
+/** With an order's id: its label, ready to print. Without: the balance. */
 export const GET = panel(async (req, { env }) => {
-  const { name, body } = await cargoLabel(env, new URL(req.url).searchParams.get("id"));
+  const id = new URL(req.url).searchParams.get("id");
+  if (!id) return json({ balance: await cargoBalance(env) });
+  const { name, body } = await cargoLabel(env, id);
   return new Response(body, {
     headers: {
       "Content-Type": "application/pdf",
@@ -23,6 +32,7 @@ export const POST = panel(async (req, { env }) => {
   if (b.do === "quotes") return json({ quotes: await cargoQuotes(env, b) });
   if (b.do === "create") await createCargo(env, b);
   else if (b.do === "cancel") await cancelCargo(env, b);
+  else if (b.do === "return") await createReturn(env, b);
   else throw new Problem("İstek okunamadı.");
   return json({ orders: await allOrders(env) });
 });

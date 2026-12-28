@@ -62,7 +62,7 @@ export type Order = {
   /** What the buyer wrote for the atelier. */
   note?: string;
   /** The shipment at Basit Kargo; `state` in its words. */
-  cargo?: { id: string; barcode: string; state: string };
+  cargo?: { id: string; barcode: string; state: string; returnCode?: string };
   card?: { brand: SavedCard["brand"]; last4: string };
   discount: number;
   total: number;

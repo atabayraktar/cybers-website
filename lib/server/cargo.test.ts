@@ -132,6 +132,23 @@ it("writes to the atelier once when a parcel comes back", async () => {
   expect(mails.map((m) => m.subject)).toEqual([expect.stringContaining("Paket geri dönüyor")]);
 });
 
+it("gets one return code for a delivered parcel and mails it", async () => {
+  await book();
+  await expect(cargo.createReturn(env, { id })).rejects.toThrow("teslim edilen");
+  answers["GET /v2/order/888-6AR-OUP"] = shipment("DELIVERED", "HJ42");
+  await cargo.followCargo(env);
+  answers["POST /returns"] = () =>
+    Response.json({ returnShipment: null, codeRefusal: "Yetersiz bakiye" });
+  await expect(cargo.createReturn(env, { id })).rejects.toThrow("Yetersiz bakiye");
+  answers["POST /returns"] = () =>
+    Response.json({ returnShipment: { barcode: "734002", handlerName: "Sürat Kargo" } });
+  await cargo.createReturn(env, { id });
+  expect((await readOrder(env, id))!.cargo!.returnCode).toBe("734002");
+  expect(mails.at(-1)).toMatchObject({ to: "ada@x.com" });
+  expect(mails.at(-1)!.text).toContain("734002");
+  await expect(cargo.createReturn(env, { id })).rejects.toThrow("zaten var");
+});
+
 it("stops a wrong town before the payment, but not when Basit Kargo is down", async () => {
   const a = { city: "istanbul", district: "kadikoy", line: "Deneme Sokak No 1" };
   expect(await cargo.checkPlace(env, a)).toEqual(a);

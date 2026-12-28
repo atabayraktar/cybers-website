@@ -51,7 +51,8 @@ Son güncelleme: 27 Aralık 2026
 
 - [x] Kargo başvurusu (Basit Kargo). Gönderim HepsiJET (4 desiye kadar 107,91 TL), iade Sürat (HepsiJET iade almıyor), müşteriye 110 TL, 2.500 TL üzeri ücretsiz, iade adresi atölye, kutu 30x20x20
 - [x] API kodu: gönderi oluşturma, etiket, takip no, müşteriye takip maili (`lib/server/cargo.ts`). Webhook imzasız olduğu için kullanılmıyor, durum yarım saatte bir sorulur
-- [ ] (Ata) `BASITKARGO_TOKEN` gizli ayarı ve bakiye; sonra ilk gerçek gönderiyle dene
+- [x] İade kodu panelden, müşteriye maille; siparişler sayfasında Basit Kargo bakiyesi
+- [ ] Bakiye (ilk siparişte) ve ilk gerçek gönderiyle deneme
 - [x] Teslimat ve iade metinlerindeki boşlukları doldur
 
 ## 4. iyzico

@@ -40,6 +40,7 @@ export function CargoBox({ o, onOrders }: { o: Order; onOrders: (l: Order[]) => 
       setError((e as Error).message);
     }
     setBusy(false);
+    setSure(false);
   };
 
   const change = (body: object) =>
@@ -79,6 +80,22 @@ export function CargoBox({ o, onOrders }: { o: Order; onOrders: (l: Order[]) => 
             />
           )}
         </div>
+        {o.cargo.returnCode ? (
+          <p>
+            iade kodu: <strong>{o.cargo.returnCode}</strong> (müşteriye maille gitti)
+          </p>
+        ) : (
+          o.status === "delivered" && (
+            <Button
+              type="button"
+              variant="ghost"
+              className="self-start"
+              disabled={busy}
+              label={sure ? "emin misin? ücreti bakiyeden düşer" : "iade kodu oluştur"}
+              onClick={() => (sure ? void change({ do: "return" }) : setSure(true))}
+            />
+          )
+        )}
         {problem}
       </div>
     );

@@ -3,7 +3,7 @@ import { Problem, type Services } from "./account";
 import { readSite } from "./content";
 import type { Env } from "./env";
 import { sendMail } from "./mail";
-import { mailShipped } from "./orderMails";
+import { mailReturn, mailShipped } from "./orderMails";
 import { readOrder, updateOrder } from "./orders";
 
 /** Basit Kargo, the broker all carriers are booked through. Docs: https://basitkargo.com/api */
@@ -193,6 +193,38 @@ export async function cargoLabel(env: Cargo, id: unknown) {
   if (!o.cargo) throw new Problem("Bu siparişin kargo kodu yok.", 409);
   const r = await call(env, "GET", `/label/pdf/${encodeURIComponent(o.cargo.id)}`);
   return { name: `${o.number}.pdf`, body: await r.arrayBuffer() };
+}
+
+/** What is left at Basit Kargo, TL. Also shows that the key works. */
+export const cargoBalance = async (env: Cargo) =>
+  Number(await (await call(env, "GET", "/firm/balance")).json());
+
+/** The carrier named in the legal texts; HepsiJET does not bring parcels back. */
+const RETURNS = "SURAT";
+
+/** A code for a parcel that comes back, paid from the balance; the buyer gets it by mail. */
+export async function createReturn(env: Cargo, b: Record<string, unknown>) {
+  const o = await open(env, b.id);
+  if (!o.cargo || o.status !== "delivered")
+    throw new Problem("İade kodu, panelden gönderilip teslim edilen siparişe alınır.", 409);
+  if (o.cargo.returnCode) throw new Problem("Bu siparişin iade kodu zaten var.", 409);
+  const r = await call(env, "POST", "/returns", {
+    key: `${o.id}-iade`,
+    wait: 90_000,
+    body: { orderId: o.cargo.id, handlerCode: RETURNS, paymentMethod: "ADVANCE" },
+  });
+  const made = (await r.json()) as {
+    returnShipment?: { barcode?: string | null; handlerName?: string } | null;
+    codeRefusal?: string | null;
+  };
+  const code = made.returnShipment?.barcode;
+  if (!code)
+    throw new Problem(
+      `İade açıldı ama kod alınamadı: ${made.codeRefusal ?? "sebep yazmıyor"}. Basit Kargo panelinde İade / Değişim'den kodu oluştur.`,
+      502,
+    );
+  await env.DB.prepare("UPDATE orders SET return_code = ? WHERE id = ?").bind(code, o.id).run();
+  await mailReturn(env, o, code, made.returnShipment?.handlerName ?? "Sürat Kargo");
 }
 
 const NEXT: Record<string, OrderStatus> = {

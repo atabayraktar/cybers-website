@@ -27,6 +27,12 @@ export function Orders() {
   };
   // eslint-disable-next-line react-hooks/set-state-in-effect -- filled from the server on open
   useEffect(() => void ask(), []);
+  const [cargo, setCargo] = useState("");
+  useEffect(() => {
+    adminFetch<{ balance: number }>("kargo")
+      .then((r) => setCargo(`Basit Kargo bakiyesi: ${formatTL(r.balance)}`))
+      .catch((e: Error) => setCargo(e.message));
+  }, [orders]);
   if (!orders) return <p className="font-mono text-sm">{error || "yükleniyor…"}</p>;
   const month = monthSummary(orders.filter((o) => STATUSES.includes(o.status)));
   return (
@@ -38,6 +44,12 @@ export function Orders() {
       )}
       <p className="font-mono text-sm">
         {month.label}: {month.count} sipariş · {formatTL(month.revenue)}
+        {cargo && (
+          <>
+            <br />
+            {cargo}
+          </>
+        )}
       </p>
       {orders.length === 0 && <p className="font-mono text-sm">sipariş yok.</p>}
       <ul className="grid items-start gap-5 xl:grid-cols-2">
