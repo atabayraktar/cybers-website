@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   // the badge covers buttons in the admin panel; errors still show
   devIndicators: false,
+  // no AGENTS.md written by `next dev`
+  agentRules: false,
   // hidden older products still point at their Shopier photos
   images: {
     remotePatterns: [{ protocol: "https", hostname: "cdn.shopier.app" }],
