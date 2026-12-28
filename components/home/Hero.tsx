@@ -12,6 +12,7 @@ export function Hero({ images }: { images: Img[] }) {
     <section
       id="hero"
       data-section="hero"
+      data-corner-color="var(--c-hero-corner)"
       className="hero relative isolate min-h-[calc(100svh-var(--infobar-h))] touch-pan-y bg-hero text-hero-on"
     >
       <style>{`@media (min-width:80rem) and (prefers-reduced-motion:no-preference){html:not([data-landed]) [data-corner-logo],html:not([data-landed]) [data-side-nav]{opacity:0;visibility:hidden}}`}</style>

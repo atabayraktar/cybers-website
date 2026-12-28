@@ -3,7 +3,7 @@
  * (see inline-script.ts), so it must not reference imports or outer variables.
  */
 export type ThemeEntry = { bg: string; on: string };
-export type SurfaceEntry = ThemeEntry & { logo: string };
+export type SurfaceEntry = ThemeEntry & { logo: string; corner: string };
 
 export function computeTheme(
   seed: number,
@@ -55,6 +55,7 @@ export function computeTheme(
   vars["--c-infobar-on"] = "var(--c-0-on)";
   vars["--c-hero"] = surfaces[hero].bg;
   vars["--c-hero-on"] = surfaces[hero].logo;
+  vars["--c-hero-corner"] = surfaces[hero].corner;
 
   shuffle(cards, "#f2ead3").forEach((p, n) => {
     vars["--p-" + n] = cards[p].bg;

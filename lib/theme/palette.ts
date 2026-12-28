@@ -1,4 +1,4 @@
-import { onColor } from "./contrast";
+import { contrastRatio, onColor } from "./contrast";
 
 /** Product cards only (client, 2026-12-28). */
 const BGS = [
@@ -53,7 +53,13 @@ const PAIRS = [
   ["#593E31", "#EA6ECE"],
   ["#03557E", "#C2FE22"],
 ] as const;
-export const SURFACES = PAIRS.map(([bg, logo]) => ({ bg, logo, on: onColor(bg) }));
+export const SURFACES = PAIRS.map(([bg, logo]) => ({
+  bg,
+  logo,
+  on: onColor(bg),
+  /** The small corner logo: ink, but white where ink would sink into the ground. */
+  corner: contrastRatio(bg, "#111") < 3 ? "#fff" : "#111",
+}));
 export const POOL_SIZE = SURFACES.length;
 
 export const BRAND_BLUE = "#0001FC";

@@ -21,6 +21,10 @@ describe("contrast", () => {
 });
 
 describe("palette mix", () => {
+  it("makes the corner logo white on the five darkest heroes only", () => {
+    const white = SURFACES.filter((s) => s.corner === "#fff").map((s) => s.bg);
+    expect(white).toEqual(["#41452F", "#194018", "#212121", "#593E31", "#03557E"]);
+  });
   it("has 16 distinct colors, the removed ones are gone", () => {
     expect(PASTELS).toHaveLength(16);
     expect(new Set(PASTELS.map((p) => p.bg)).size).toBe(16);
@@ -53,6 +57,7 @@ describe("shuffle", () => {
       const v = theme(seed * 7919);
       const pair = SURFACES.find((s) => s.bg === v["--c-hero"])!;
       expect(v["--c-hero-on"]).toBe(pair.logo);
+      expect(v["--c-hero-corner"]).toBe(pair.corner);
       expect(v["--c-0"]).not.toBe(pair.bg);
       seen.add(pair.bg);
     }

@@ -161,6 +161,7 @@ export function About({
     <section
       id="hakkimizda"
       data-section="hakkimizda"
+      data-corner-color="#fff"
       className="relative h-[calc(max(120svh,300vw,76rem)-5.5rem)] overflow-x-clip bg-brand text-white sm:h-[max(125svh,160vw,80rem)] lg:h-[max(200svh,115vw,82rem)]"
     >
       <Parallax>

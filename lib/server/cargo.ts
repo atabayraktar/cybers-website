@@ -8,6 +8,8 @@ import { readOrder, updateOrder } from "./orders";
 
 /** Basit Kargo, the broker all carriers are booked through. Docs: https://basitkargo.com/api */
 const API = "https://basitkargo.com/api";
+/** "Cybers Studio" under Markalarım there: the name buyers see. Without it the account's default is used. */
+const BRAND_ID = "2c9fa1dda2ab487801a2bdd7afca7ead";
 type Cargo = Services & Pick<Env, "BASITKARGO_TOKEN">;
 
 export const cargoEnabled = (env: Pick<Env, "BASITKARGO_TOKEN">) => !!env.BASITKARGO_TOKEN;
@@ -135,6 +137,7 @@ export async function createCargo(env: Cargo, b: Record<string, unknown>) {
     body: {
       handlerCode: b.carrier,
       type: "OUTGOING",
+      brandId: BRAND_ID,
       content: {
         name: o.items
           .map((i) => i.name)

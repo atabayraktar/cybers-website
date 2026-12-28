@@ -9,7 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 /**
  * Big centered logo (the page h1). On lg+ it flies into the corner-logo slot while scrolling (scrub),
  * measured First (centered) to Last (corner svg), then hands over to the real corner logo and nav.
- * On the way its colour goes from the hero's logo colour to ink, the corner logo's colour.
+ * On the way its colour goes from the hero's logo colour to the corner logo's.
  * CSS vars --logo-x/y/w on the hero also drive the negative mask in MouseTrail.
  */
 export function HeroLogoFlip() {
@@ -39,7 +39,7 @@ export function HeroLogoFlip() {
         hero.style.setProperty("--logo-x", px(lerp(first.x, c.left - h.left)));
         hero.style.setProperty("--logo-y", px(lerp(first.y, c.top - h.top)));
         hero.style.setProperty("--logo-w", px(lerp(first.w, c.width)));
-        el.style.color = `color-mix(in srgb, var(--ink) ${(p * 100).toFixed(1)}%, var(--c-hero-on))`;
+        el.style.color = `color-mix(in srgb, var(--c-hero-corner) ${(p * 100).toFixed(1)}%, var(--c-hero-on))`;
         const landed = p > 0.995;
         if (landed !== (root.dataset.landed === "1")) {
           if (landed) root.dataset.landed = "1";

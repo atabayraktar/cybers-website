@@ -19,13 +19,12 @@ Basit Kargo canlıda (`lib/server/cargo.ts`): panelde siparişten fiyat, kargo k
 
 Teslim edilen siparişte "iade kodu oluştur" Sürat Kargo kodu alır ve müşteriye mail atar. Anahtar Cloudflare'de (`BASITKARGO_TOKEN`).
 
-Takip linki yola çıktı mailinde ve hesabım sayfasında (`lib/shipping.ts`): HepsiJET, Sürat, Yurtiçi, Aras, Kolay Gelsin. PTT'nin numarayla açılan sayfası yok, orada sadece numara yazar. Basit Kargo da paket yola çıkınca müşteriye WhatsApp'tan takip linki atıyor (SMS değil).
+Takip linki yola çıktı mailinde ve hesabım sayfasında (`lib/shipping.ts`): HepsiJET, Sürat, Yurtiçi, Aras, Kolay Gelsin. PTT'nin numarayla açılan sayfası yok, orada sadece numara yazar. Basit Kargo da paket yola çıkınca müşteriye WhatsApp'tan takip linki atıyor (SMS değil). Siparişler orada "Cybers Studio" markasıyla açılır (`BRAND_ID`, `lib/server/cargo.ts`); marka silinirse kod alınamaz.
 
 Siteden ilk sipariş gelince:
 
 - [ ] (Ata) Basit Kargo'ya bakiye yükle, kod üretince ücret oradan düşer
 - [ ] (Claude) İlk gerçek gönderiyi izle: fiyat listesi, etiket, takip no, takip linki gerçek numarayla açılıyor mu
-- [ ] (Ata) İstersen Basit Kargo > Markalarım'a logo yükle, marka adını "cyber's studio" yaptır: müşteriye giden WhatsApp mesajında ve takip sayfasında o ad çıkıyor, şu an şahıs adı yazıyor
 
 ## iyzico
 
@@ -45,6 +44,11 @@ Claude:
 Birlikte:
 
 - [ ] Küçük tutarlı gerçek bir alışveriş ve iade yap
+
+## İsim
+
+- [ ] (Ata) Instagram, TikTok, Gmail ve Shopier adreslerindeki "atelier" değişince haber ver
+- [ ] (Claude) O zaman linkleri panelden ve koddan güncelle
 
 ## Shopier
 

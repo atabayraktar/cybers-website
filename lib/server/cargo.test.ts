@@ -79,6 +79,7 @@ it("books a parcel once and keeps its code", async () => {
   await book();
   expect(calls[0].body).toMatchObject({
     handlerCode: "HEPSIJET",
+    brandId: expect.stringMatching(/^\w{32}$/),
     client: { phone: "5551234567", city: "İstanbul", town: "Kadıköy" },
     orderPaymentStatus: "PAID",
   });

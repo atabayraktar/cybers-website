@@ -92,6 +92,7 @@
   --c-infobar-on: var(--c-0-on);
   --c-hero: #0565fd;
   --c-hero-on: #eec6d6;
+  --c-hero-corner: var(--ink);
   /* colour lives in the info bar, hero and about; every other surface is one fixed cream (client, 2026-12-09) */
   --c-showcase: var(--page-bg);
   --c-showcase-on: var(--ink);
