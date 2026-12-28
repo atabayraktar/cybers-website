@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ShopView } from "@/components/shop/ShopView";
 import { categoryPath, categoryText, ldJson, listLd, share } from "@/lib/seo";
-import { categoryPicture, getShop, sorted } from "@/lib/server/shop";
+import { getShop, sorted } from "@/lib/server/shop";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -24,7 +24,7 @@ export async function generateMetadata(props: Params): Promise<Metadata> {
     title,
     description: `${description} Çanakkale'de, cyber's studio'da üretildi.`,
     alternates: { canonical: url },
-    openGraph: share(url, { title, description, image: categoryPicture(c.slug) }),
+    openGraph: share(url, { title, description }),
   };
 }
 

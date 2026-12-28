@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/shop" },
-  openGraph: share("/shop", { title: TITLE, description: DESCRIPTION, image: "/og/site-shop.jpg" }),
+  openGraph: share("/shop", { title: TITLE, description: DESCRIPTION }),
 };
 
 export default async function Page() {

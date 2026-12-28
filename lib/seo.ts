@@ -80,13 +80,15 @@ export function productDescription(p: Product, c?: Category) {
     .concat(".");
 }
 
+export const SHARE_IMAGE = "/og/logo.jpg";
 /**
- * Link preview for WhatsApp, LinkedIn, Instagram, X. The pictures come from scripts/share-images.mjs and
- * exist in the static build only. Pages set the whole object: Next does not merge it with the layout's.
+ * Link preview for WhatsApp, LinkedIn, Instagram, X. Products show their own
+ * photo (scripts/build-images.mjs), every other page only the logo, small enough to survive a square crop. Chat apps cache it by address, so give the file a
+ * new name when it changes. Pages set the whole object: Next does not merge it with the layout's.
  */
 export const share = (
   url: string,
-  { title = HOME_TITLE, description = HOME_DESCRIPTION, image = "/og/site-home.jpg" } = {},
+  { title = HOME_TITLE, description = HOME_DESCRIPTION, image = SHARE_IMAGE } = {},
 ) => ({
   type: "website" as const,
   siteName: BRAND,
@@ -113,7 +115,7 @@ export const homeLd = (events: EventItem[], site: SiteData) => ({
       alternateName: ["cybers studio", "cybers atelier", "<cyber's>", "ceramic.exe"],
       url: SITE_URL,
       logo: abs("/apple-icon.png"),
-      image: abs("/og/site-home.jpg"),
+      image: abs(SHARE_IMAGE),
       description: site.about.text,
       email: site.seller.email,
       address: place,
