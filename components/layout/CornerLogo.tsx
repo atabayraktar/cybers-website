@@ -21,8 +21,9 @@ export function CornerLogo() {
     el.style.color = "";
     const update = () => {
       raf = 0;
-      const r = el.getBoundingClientRect();
-      const y = r.top + r.height / 2;
+      // where the logo rests, not where it is now: on phones the header slides off the screen and back,
+      // and a colour read up there belongs to the section before (white logo on cream)
+      const y = el.closest("header")!.offsetTop + el.offsetTop + el.offsetHeight / 2;
       let color = "";
       for (const s of document.querySelectorAll<HTMLElement>("[data-corner-color]")) {
         const b = s.getBoundingClientRect();
@@ -34,10 +35,14 @@ export function CornerLogo() {
       raf ||= requestAnimationFrame(update);
     };
     update();
+    // it also appears (phones, past the hero) and shrinks without a scroll
+    const size = new ResizeObserver(queue);
+    size.observe(el);
     addEventListener("scroll", queue, { passive: true });
     addEventListener("resize", queue);
     return () => {
       cancelAnimationFrame(raf);
+      size.disconnect();
       removeEventListener("scroll", queue);
       removeEventListener("resize", queue);
     };

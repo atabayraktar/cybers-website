@@ -17,8 +17,10 @@ import { titleColor } from "@/lib/theme/ground";
 
 type Params = { params: Promise<{ slug: string }> };
 
-export async function generateStaticParams() {
-  return (await getShop()).products.map((p) => ({ slug: p.slug }));
+// Each product page is made at its first visit and then kept. Making all of them at build time meant
+// uploading 180 MB on every deploy, which took most of its 14 minutes.
+export function generateStaticParams(): { slug: string }[] {
+  return [];
 }
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
