@@ -24,7 +24,9 @@ if (!day) {
   const dir = mkdtempSync(join(tmpdir(), "cybers-"));
   try {
     const file = join(dir, "backup.sql");
-    writeFileSync(file, run("kv", "key", "get", `${day}.sql`, ...store, "--text"));
+    // copies from before this table existed do not empty it; the next check then goes by Shopier's stock
+    const sql = run("kv", "key", "get", `${day}.sql`, ...store, "--text");
+    writeFileSync(file, `DELETE FROM shopier;\n${sql}`);
     run("d1", "execute", "DB", where, "--yes", "--file", file);
     console.log(`${day} restored (${where.slice(2)})`);
   } finally {

@@ -1,7 +1,7 @@
 import type { D1Database, KVNamespace } from "@cloudflare/workers-types";
 
 /** Parents first. Sign-in sessions, mailed codes and cache marks are left out: they are worthless later. */
-const TABLES = ["users", "addresses", "products", "orders", "order_items", "content"];
+const TABLES = ["users", "addresses", "products", "orders", "order_items", "content", "shopier"];
 const DAYS = 60;
 
 const value = (v: unknown) =>

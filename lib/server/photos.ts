@@ -1,4 +1,5 @@
 import type { ReadableStream } from "@cloudflare/workers-types";
+import { backdrop } from "@/lib/admin/backdrop";
 import widths from "@/lib/imageWidths.json";
 import { Problem } from "./account";
 import { newId } from "./crypto";
@@ -24,6 +25,16 @@ export async function prepare(env: Services, from: ArrayBuffer) {
     console.error("photo", e);
     throw unreadable();
   });
+}
+
+/** The photo's own studio backdrop, as the panel reads it from the photos added there. */
+export async function backdropOf(env: Services, from: ArrayBuffer) {
+  const size = 200;
+  const out = await env.IMAGES.input(stream(from))
+    .transform({ width: size, height: size, fit: "squeeze" })
+    .output({ format: "rgba" });
+  const raw = new Uint8Array(await (out.response() as unknown as Response).arrayBuffer());
+  return raw.length === size * size * 4 ? backdrop(raw, size, size) : undefined;
 }
 
 /** Stores the photo in every width the site asks for (lib/imageLoader.ts), and one for link previews. */

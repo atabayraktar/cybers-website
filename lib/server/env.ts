@@ -16,6 +16,7 @@ export type Env = {
   PHOTOS: KVNamespace;
   /** Secret: who may enter the panel, separated by commas. */ ADMIN_EMAILS?: string;
   /** Secret: the shop's key at Basit Kargo. */ BASITKARGO_TOKEN?: string;
+  /** Secret: the owners' key at Shopier. Without it nothing is compared. */ SHOPIER_TOKEN?: string;
 };
 
 export const cloudflare = async () => {

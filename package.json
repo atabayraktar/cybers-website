@@ -10,7 +10,6 @@
     "preview": "npm run cf:build && npm run cf -- preview",
     "content:pull": "node scripts/pull-content.mjs",
     "deploy": "npm run content:pull && npm run cf:build && node scripts/warm-files.mjs .open-next && npm run cf -- deploy && node scripts/refresh-pages.mjs",
-    "shopier:fill": "node --env-file-if-exists=.env.local scripts/shopier-fill.mjs",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
