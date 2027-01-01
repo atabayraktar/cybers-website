@@ -1,11 +1,386 @@
 [
   {
+    "id": "s54885801",
+    "slug": "turunc-charm-2",
+    "name": "\"Turunç\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/turunc-charm-2-95cxukfh.webp",
+        "alt": "Turunç Charm, el yapımı",
+        "transparent": false,
+        "bg": "#9b151e"
+      },
+      {
+        "src": "/foto/turunc-charm-2-trljqv2f.webp",
+        "alt": "Turunç Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#9b151e"
+      }
+    ],
+    "createdAt": "2026-12-31T14:04:06.000Z"
+  },
+  {
+    "id": "s54885765",
+    "slug": "pinky-charm-4",
+    "name": "\"Pinky\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 11.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/pinky-charm-4-0qhmy3t8.webp",
+        "alt": "Pinky Charm, el yapımı",
+        "transparent": false,
+        "bg": "#0f326a"
+      },
+      {
+        "src": "/foto/pinky-charm-4-hespmcnf.webp",
+        "alt": "Pinky Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#0f326a"
+      }
+    ],
+    "createdAt": "2026-12-31T14:02:35.000Z"
+  },
+  {
+    "id": "s54885748",
+    "slug": "kahve-buton-charm",
+    "name": "\"Kahve Buton\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 10.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/kahve-buton-charm-pajtm5hs.webp",
+        "alt": "Kahve Buton Charm, el yapımı",
+        "transparent": false,
+        "bg": "#445f96"
+      },
+      {
+        "src": "/foto/kahve-buton-charm-5lvhvayc.webp",
+        "alt": "Kahve Buton Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#445f96"
+      }
+    ],
+    "createdAt": "2026-12-31T14:01:46.000Z"
+  },
+  {
+    "id": "s54885728",
+    "slug": "olive-green-flow-charm",
+    "name": "\"Olive Green Flow\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 13.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/olive-green-flow-charm-lxdkfp8g.webp",
+        "alt": "Olive Green Flow Charm, el yapımı",
+        "transparent": false,
+        "bg": "#744a7c"
+      },
+      {
+        "src": "/foto/olive-green-flow-charm-4elzybzc.webp",
+        "alt": "Olive Green Flow Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#744a7c"
+      }
+    ],
+    "createdAt": "2026-12-31T14:00:46.000Z"
+  },
+  {
+    "id": "s54885716",
+    "slug": "soft-blue-charm-7",
+    "name": "\"Soft Blue\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 14 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/soft-blue-charm-7-9oof0pqv.webp",
+        "alt": "Soft Blue Charm, el yapımı",
+        "transparent": false,
+        "bg": "#c68694"
+      },
+      {
+        "src": "/foto/soft-blue-charm-7-idixb8zp.webp",
+        "alt": "Soft Blue Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#c68694"
+      }
+    ],
+    "createdAt": "2026-12-31T13:59:58.000Z"
+  },
+  {
+    "id": "s54885697",
+    "slug": "purple-flow-charm-2",
+    "name": "\"Purple Flow\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 13.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/purple-flow-charm-2-1esjcl9z.webp",
+        "alt": "Purple Flow Charm, el yapımı",
+        "transparent": false,
+        "bg": "#7e9d5a"
+      },
+      {
+        "src": "/foto/purple-flow-charm-2-p5tm8fjo.webp",
+        "alt": "Purple Flow Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#7e9d5a"
+      }
+    ],
+    "createdAt": "2026-12-31T13:59:18.000Z"
+  },
+  {
+    "id": "s54885685",
+    "slug": "chocolate-charm",
+    "name": "\"Chocolate\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 14cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/chocolate-charm-78uy83hr.webp",
+        "alt": "Chocolate Charm, el yapımı",
+        "transparent": false,
+        "bg": "#4d333e"
+      },
+      {
+        "src": "/foto/chocolate-charm-ptuj8zct.webp",
+        "alt": "Chocolate Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#4d333e"
+      }
+    ],
+    "createdAt": "2026-12-31T13:58:39.000Z"
+  },
+  {
+    "id": "s54885672",
+    "slug": "soft-turunc-charm",
+    "name": "\"Soft Turunç\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 9.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/soft-turunc-charm-qb22nyhe.webp",
+        "alt": "Soft Turunç Charm, el yapımı",
+        "transparent": false,
+        "bg": "#4d7c5a"
+      },
+      {
+        "src": "/foto/soft-turunc-charm-toadqhoe.webp",
+        "alt": "Soft Turunç Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#4d7c5a"
+      }
+    ],
+    "createdAt": "2026-12-31T13:57:44.000Z"
+  },
+  {
+    "id": "s54884213",
+    "slug": "black-n-yellow-charm",
+    "name": "\"Black n Yellow\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 12.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/black-n-yellow-charm-x7djtbu7.webp",
+        "alt": "Black n Yellow Charm, el yapımı",
+        "transparent": false,
+        "bg": "#669d35"
+      },
+      {
+        "src": "/foto/black-n-yellow-charm-qxdoc6aw.webp",
+        "alt": "Black n Yellow Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#669d35"
+      }
+    ],
+    "createdAt": "2026-12-31T12:47:57.000Z"
+  },
+  {
+    "id": "s54884158",
+    "slug": "purple-dots-charm",
+    "name": "\"Purple Dots\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 8.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/purple-dots-charm-4on1ffmp.webp",
+        "alt": "Purple Dots Charm, el yapımı",
+        "transparent": false,
+        "bg": "#c9232f"
+      },
+      {
+        "src": "/foto/purple-dots-charm-vulgta6p.webp",
+        "alt": "Purple Dots Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#c9232f"
+      }
+    ],
+    "createdAt": "2026-12-31T12:44:40.000Z"
+  },
+  {
+    "id": "s54884149",
+    "slug": "dark-blue-charm",
+    "name": "\"Dark Blue\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/dark-blue-charm-58hxam0c.webp",
+        "alt": "Dark Blue Charm, el yapımı",
+        "transparent": false,
+        "bg": "#f18500"
+      },
+      {
+        "src": "/foto/dark-blue-charm-fwcyf0wi.webp",
+        "alt": "Dark Blue Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#f18500"
+      }
+    ],
+    "createdAt": "2026-12-31T12:44:05.000Z"
+  },
+  {
+    "id": "s54884136",
+    "slug": "black-n-white-charm",
+    "name": "\"Black n White\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 12.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/black-n-white-charm-8jffvyba.webp",
+        "alt": "Black n White Charm, el yapımı",
+        "transparent": false,
+        "bg": "#7e6e3b"
+      },
+      {
+        "src": "/foto/black-n-white-charm-k49f7dbz.webp",
+        "alt": "Black n White Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#7e6e3b"
+      }
+    ],
+    "createdAt": "2026-12-31T12:43:25.000Z"
+  },
+  {
+    "id": "s54884111",
+    "slug": "blue-dream-charm-2",
+    "name": "\"Blue Dream\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 12.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/blue-dream-charm-2-d105kpqc.webp",
+        "alt": "Blue Dream Charm, el yapımı",
+        "transparent": false,
+        "bg": "#422430"
+      },
+      {
+        "src": "/foto/blue-dream-charm-2-7vk8w4gv.webp",
+        "alt": "Blue Dream Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#422430"
+      }
+    ],
+    "createdAt": "2026-12-31T12:42:17.000Z"
+  },
+  {
+    "id": "s54884094",
+    "slug": "ocean-charm",
+    "name": "\"Ocean\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 14.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/ocean-charm-kfkaebld.webp",
+        "alt": "Ocean Charm, el yapımı",
+        "transparent": false,
+        "bg": "#4c302f"
+      },
+      {
+        "src": "/foto/ocean-charm-qxbsui2l.webp",
+        "alt": "Ocean Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#4c302f"
+      }
+    ],
+    "createdAt": "2026-12-31T12:41:19.000Z"
+  },
+  {
+    "id": "s54884076",
+    "slug": "dark-yellow-charm",
+    "name": "\"Dark Yellow\" Charm",
+    "price": 250,
+    "sizeText": "İp dahil uzunluk: 12 cm",
+    "description": "Polimer kilden yapılmıştır.",
+    "categoryId": "charm",
+    "stock": 1,
+    "images": [
+      {
+        "src": "/foto/dark-yellow-charm-dcubrb7j.webp",
+        "alt": "Dark Yellow Charm, el yapımı",
+        "transparent": false,
+        "bg": "#35577d"
+      },
+      {
+        "src": "/foto/dark-yellow-charm-eu53sld0.webp",
+        "alt": "Dark Yellow Charm, 2. görsel",
+        "transparent": false,
+        "bg": "#35577d"
+      }
+    ],
+    "createdAt": "2026-12-31T12:40:34.000Z"
+  },
+  {
     "id": "s54664980",
     "slug": "red-flow-charm",
     "name": "\"Red Flow\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 15.5 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -80,7 +455,7 @@
     "name": "\"Soft Blue Yellow\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 10 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -155,7 +530,7 @@
     "name": "\"Turunç Siyah\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 13.5 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -180,8 +555,8 @@
     "name": "\"Blackie\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
-    "sizeText": "İp dahil uzunluk: 12.5 cm",
+    "stock": 0,
+    "sizeText": "İp dahil uzunluk: 12.5cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
@@ -230,7 +605,7 @@
     "name": "\"Mini Juice\" Juice Box",
     "categoryId": "sus",
     "price": 350,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Uzunluk: 5 cm x 3.5 cm x 2.5 cm",
     "description": "",
     "images": [
@@ -267,7 +642,7 @@
     "name": "\"Orange\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 15 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -317,7 +692,7 @@
     "name": "\"Lilac Flow\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 16 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -342,7 +717,7 @@
     "name": "\"Red Flow\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 14 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -392,7 +767,7 @@
     "name": "\"Morlu\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 13 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -417,7 +792,7 @@
     "name": "\"Marin\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 12 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -492,7 +867,7 @@
     "name": "\"Mocha\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 13 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -567,7 +942,7 @@
     "name": "\"Blue Star\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 13 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -592,7 +967,7 @@
     "name": "\"Red Flow\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 12 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -717,7 +1092,7 @@
     "name": "\"Greeny\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 12.5 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -817,7 +1192,7 @@
     "name": "\"Blue\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 10 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -842,7 +1217,7 @@
     "name": "\"Orange\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 13 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -867,7 +1242,7 @@
     "name": "\"Pastel Orange\" Charm",
     "categoryId": "charm",
     "price": 200,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "İp dahil uzunluk: 8.5 cm",
     "description": "Polimer kilden yapılmıştır.",
     "images": [
@@ -892,7 +1267,7 @@
     "name": "\"Sarı\" Mini Mug Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
@@ -911,7 +1286,7 @@
     "name": "\"Lilac\" Mini Mug Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
@@ -930,7 +1305,7 @@
     "name": "\"Turunç\" Mini Mug Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
@@ -949,7 +1324,7 @@
     "name": "\"Laci\" Mini Mug Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
@@ -968,7 +1343,7 @@
     "name": "\"Orange Key\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Uzunluk: 9 cm",
     "description": "Arka tarafı sırsızdır. (ikinci görsel)",
     "images": [
@@ -993,7 +1368,7 @@
     "name": "\"Green Key\" Charm",
     "categoryId": "charm",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Uzunluk: 9.5 cm",
     "description": "Arka tarafı sırsızdır. (ikinci görsel)",
     "images": [
@@ -1210,7 +1585,7 @@
     "name": "\"Sushiii\" Bardak",
     "categoryId": "bardak",
     "price": 550,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
@@ -1341,8 +1716,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 14.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/rainbow-charm/foto-1.webp",
@@ -1360,8 +1735,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 13.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/pink-orange-charm/foto-1.webp",
@@ -1379,8 +1754,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/avril-charm/foto-1.webp",
@@ -1398,8 +1773,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 12.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/soft-blue-charm/foto-1.webp",
@@ -1417,8 +1792,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 14 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/redd-charm/foto-1.webp",
@@ -1436,8 +1811,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 14.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/pink-charm/foto-1.webp",
@@ -1455,8 +1830,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/orange-charm/foto-1.webp",
@@ -1474,8 +1849,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/purpy-charm/foto-1.webp",
@@ -1493,7 +1868,7 @@
     "categoryId": "sus",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm x 4.5 cm x 4 cm",
     "description": "",
     "images": [
       {
@@ -1512,7 +1887,7 @@
     "categoryId": "sus",
     "price": 400,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm x 4.5 cm x 3.5 cm",
     "description": "",
     "images": [
       {
@@ -1531,7 +1906,7 @@
     "categoryId": "sus",
     "price": 400,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm x 4 cm x 4 cm",
     "description": "",
     "images": [
       {
@@ -1550,7 +1925,7 @@
     "categoryId": "sus",
     "price": 400,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm x 4 cm x 3.5 cm",
     "description": "",
     "images": [
       {
@@ -1607,8 +1982,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/soft-orange-charm/foto-1.webp",
@@ -1626,8 +2001,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/brownie-charm/foto-1.webp",
@@ -1645,8 +2020,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/soft-blue-charm-2/foto-1.webp",
@@ -1664,8 +2039,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/dark-purple-charm/foto-1.webp",
@@ -1683,8 +2058,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 12 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/soft-blue-charm-3/foto-1.webp",
@@ -1702,8 +2077,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 10 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/beige-charm/foto-1.webp",
@@ -1721,8 +2096,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/soft-blue-charm-4/foto-1.webp",
@@ -1740,8 +2115,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 12 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/olive-green-charm/foto-1.webp",
@@ -1759,8 +2134,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 12 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/green-flow-charm/foto-1.webp",
@@ -1778,8 +2153,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/kahve-charm/foto-1.webp",
@@ -1797,8 +2172,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 12 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/rainbow-charm-2/foto-1.webp",
@@ -1816,8 +2191,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 10.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/laci-charm-2/foto-1.webp",
@@ -1835,8 +2210,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/lilac-flow-charm-2/foto-1.webp",
@@ -1854,8 +2229,8 @@
     "categoryId": "charm",
     "price": 300,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 21 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/long-pink-charm/foto-1.webp",
@@ -1873,8 +2248,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/sutlu-charm/foto-1.webp",
@@ -1892,8 +2267,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 12.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/greeen-charm/foto-1.webp",
@@ -1911,8 +2286,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 10 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/pinky-charm-2/foto-1.webp",
@@ -1930,8 +2305,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/blackie-charm-2/foto-1.webp",
@@ -1949,8 +2324,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/soft-blue-charm-5/foto-1.webp",
@@ -1968,8 +2343,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 11.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/orange-star-charm/foto-1.webp",
@@ -1987,8 +2362,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 15 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/blue-dream-charm/foto-1.webp",
@@ -2006,8 +2381,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 10.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/cybers-charm/foto-1.webp",
@@ -2025,8 +2400,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/sarisin-charm/foto-1.webp",
@@ -2044,8 +2419,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 10 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/mavi-charm/foto-1.webp",
@@ -2063,8 +2438,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/purple-flow-charm/foto-1.webp",
@@ -2082,8 +2457,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 9 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/yesilli-charm/foto-1.webp",
@@ -2101,8 +2476,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 13 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/bonjuklu-charm/foto-1.webp",
@@ -2120,8 +2495,8 @@
     "categoryId": "charm",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 11 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/turkuaz-charm/foto-1.webp",
@@ -2139,8 +2514,8 @@
     "categoryId": "charm",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 10.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/blue-grey-charm/foto-1.webp",
@@ -2158,8 +2533,8 @@
     "categoryId": "charm",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 8 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/pinky-charm-3/foto-1.webp",
@@ -2177,8 +2552,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 9.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/blue-flow-charm/foto-1.webp",
@@ -2196,8 +2571,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 11.5 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/beige-charm-2/foto-1.webp",
@@ -2215,8 +2590,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 9 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/beige-charm-3/foto-1.webp",
@@ -2234,8 +2609,8 @@
     "categoryId": "charm",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "İp dahil uzunluk: 9 cm",
+    "description": "Polimer kilden yapılmıştır.",
     "images": [
       {
         "src": "/products/beige-charm-4/foto-1.webp",
@@ -2253,7 +2628,7 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -2272,7 +2647,7 @@
     "categoryId": "sus",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -2291,7 +2666,7 @@
     "categoryId": "sus",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -2310,7 +2685,7 @@
     "categoryId": "sus",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -2329,7 +2704,7 @@
     "categoryId": "sus",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -2348,7 +2723,7 @@
     "categoryId": "sus",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -2367,7 +2742,7 @@
     "categoryId": "sus",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
       {
@@ -2386,7 +2761,7 @@
     "categoryId": "sus",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 5.5 cm",
     "description": "",
     "images": [
       {
@@ -2405,7 +2780,7 @@
     "categoryId": "sus",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -2424,8 +2799,8 @@
     "categoryId": "charm",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "Uzunluk: 7.5 cm",
+    "description": "Arka tarafı sırsızdır. (ikinci görsel)",
     "images": [
       {
         "src": "/products/red-key-charm/foto-1.webp",
@@ -2443,7 +2818,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -2523,7 +2898,7 @@
     "name": "\"Ayna\" Bardak",
     "categoryId": "bardak",
     "price": 550,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Yükseklik: 7 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
@@ -2883,7 +3258,7 @@
     "name": "\"Party People\" Bardak",
     "categoryId": "bardak",
     "price": 550,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
@@ -3168,7 +3543,7 @@
     "name": "\"Carrots\" Bardak",
     "categoryId": "bardak",
     "price": 550,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
@@ -3534,7 +3909,7 @@
     "name": "\"Antique Eyes\" Kupa",
     "categoryId": "kupa",
     "price": 450,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Yükseklik: 5 cm · Çap: 7 cm",
     "description": "",
     "images": [
@@ -3597,7 +3972,7 @@
     "categoryId": "bardak",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 7 cm",
     "description": "",
     "images": [
       {
@@ -3746,7 +4121,7 @@
     "categoryId": "bardak",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5 cm · Çap: 6.5 cm",
     "description": "",
     "images": [
       {
@@ -4044,7 +4419,7 @@
     "categoryId": "kupa",
     "price": 400,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 4 cm · Çap: 6.5 cm",
     "description": "",
     "images": [
       {
@@ -4279,7 +4654,7 @@
     "name": "\"Purple Wrinkled\" Bardak",
     "categoryId": "bardak",
     "price": 500,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Yükseklik: 8 cm · Çap: 7 cm",
     "description": "",
     "images": [
@@ -4398,7 +4773,7 @@
     "categoryId": "kupa",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5 cm · Çap: 6.5 cm",
     "description": "",
     "images": [
       {
@@ -4417,7 +4792,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -4466,7 +4841,7 @@
     "name": "Slug",
     "categoryId": "slugs",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Uzunluk: 7.5 cm",
     "description": "",
     "images": [
@@ -4683,7 +5058,7 @@
     "name": "\"Spiral\" Kupa",
     "categoryId": "kupa",
     "price": 500,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Yükseklik: 5.5 cm · Çap: 8 cm",
     "description": "",
     "images": [
@@ -4714,7 +5089,7 @@
     "name": "\"Vişne\" Kupa",
     "categoryId": "kupa",
     "price": 550,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Yükseklik: 6 cm · Çap: 8 cm",
     "description": "",
     "images": [
@@ -4746,7 +5121,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -4765,7 +5140,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -4784,7 +5159,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -4884,7 +5259,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -4902,7 +5277,7 @@
     "name": "\"Slug\"",
     "categoryId": "slugs",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
@@ -4933,7 +5308,7 @@
     "name": "\"Slug\"",
     "categoryId": "slugs",
     "price": 250,
-    "stock": 1,
+    "stock": 0,
     "sizeText": "Uzunluk: 7.5 cm",
     "description": "",
     "images": [
@@ -4996,7 +5371,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -5046,7 +5421,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 10.5 cm",
     "description": "",
     "images": [
       {
@@ -5096,7 +5471,7 @@
     "categoryId": "sus",
     "price": 1200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 15.5 cm · Ağız Çap: 5 cm · Çap: 10 cm",
     "description": "",
     "images": [
       {
@@ -5115,7 +5490,7 @@
     "categoryId": "sus",
     "price": 1200,
     "stock": 1,
-    "sizeText": "Yükseklik: 15 cm · Çap: 10 cm · Ağız Çap: 7 cm",
+    "sizeText": "Yükseklik: 15 cm · Ağız Çap: 7 cm · Çap: 10 cm",
     "description": "",
     "images": [
       {
@@ -5171,7 +5546,7 @@
     "categoryId": "kulluk",
     "price": 350,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 1 cm · Çap: 6 cm",
     "description": "",
     "images": [
       {
@@ -5215,7 +5590,7 @@
     "categoryId": "kupa",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -5234,7 +5609,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -5253,7 +5628,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -5272,7 +5647,7 @@
     "categoryId": "kupa",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -5291,7 +5666,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 10 cm",
     "description": "",
     "images": [
       {
@@ -5310,7 +5685,7 @@
     "categoryId": "kupa",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -5329,7 +5704,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -5348,7 +5723,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -5367,7 +5742,7 @@
     "categoryId": "bardak",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -5417,7 +5792,7 @@
     "categoryId": "bardak",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -5498,7 +5873,7 @@
     "categoryId": "kupa",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -5517,7 +5892,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -5536,7 +5911,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -5586,7 +5961,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -5816,7 +6191,7 @@
     "categoryId": "kupa",
     "price": 460,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -5835,7 +6210,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -5854,7 +6229,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -5910,7 +6285,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -5960,7 +6335,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
       {
@@ -5979,7 +6354,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
       {
@@ -5998,7 +6373,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -6017,7 +6392,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -6036,7 +6411,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
       {
@@ -6055,7 +6430,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -6099,7 +6474,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -6118,7 +6493,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -6137,7 +6512,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6.5 cm",
     "description": "",
     "images": [
       {
@@ -6156,7 +6531,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
       {
@@ -6175,7 +6550,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -6194,7 +6569,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -6213,7 +6588,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -6232,7 +6607,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 10 cm",
     "description": "",
     "images": [
       {
@@ -6251,7 +6626,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -6270,7 +6645,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -6289,7 +6664,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -6308,7 +6683,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -6327,7 +6702,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
       {
@@ -6346,7 +6721,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -6365,7 +6740,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -6384,7 +6759,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -6403,7 +6778,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
       {
@@ -6422,7 +6797,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -6441,7 +6816,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -6460,7 +6835,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -6479,7 +6854,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -6523,7 +6898,7 @@
     "categoryId": "kulluk",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 2.5 cm · Çap: 11.5 cm",
     "description": "",
     "images": [
       {
@@ -6542,7 +6917,7 @@
     "categoryId": "kupa",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -6561,7 +6936,7 @@
     "categoryId": "kase",
     "price": 800,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5 cm · Çap: 16.5 cm",
     "description": "",
     "images": [
       {
@@ -6642,7 +7017,7 @@
     "categoryId": "bardak",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -6661,7 +7036,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 12 cm",
     "description": "",
     "images": [
       {
@@ -6680,7 +7055,7 @@
     "categoryId": "bardak",
     "price": 400,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 4.5 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -6699,7 +7074,7 @@
     "categoryId": "bardak",
     "price": 650,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -6718,7 +7093,7 @@
     "categoryId": "bardak",
     "price": 650,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -6737,7 +7112,7 @@
     "categoryId": "bardak",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -6756,7 +7131,7 @@
     "categoryId": "bardak",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -6775,7 +7150,7 @@
     "categoryId": "bardak",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -6887,7 +7262,7 @@
     "categoryId": "bardak",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -6906,7 +7281,7 @@
     "categoryId": "bardak",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -6962,7 +7337,7 @@
     "categoryId": "bardak",
     "price": 350,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -6981,7 +7356,7 @@
     "categoryId": "kulluk",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 2 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -7000,7 +7375,7 @@
     "categoryId": "kulluk",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 2.5 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -7161,7 +7536,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
       {
@@ -7180,7 +7555,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 12 cm",
     "description": "",
     "images": [
       {
@@ -7199,7 +7574,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -7218,7 +7593,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 10.5 cm",
     "description": "",
     "images": [
       {
@@ -7237,7 +7612,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -7256,7 +7631,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 10 cm",
     "description": "",
     "images": [
       {
@@ -7275,7 +7650,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 10 cm",
     "description": "",
     "images": [
       {
@@ -7294,7 +7669,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -7313,7 +7688,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -7332,7 +7707,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -7351,7 +7726,7 @@
     "categoryId": "bardak",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 6 cm",
     "description": "",
     "images": [
       {
@@ -7370,7 +7745,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 9 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -7389,7 +7764,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 9 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -7408,7 +7783,7 @@
     "categoryId": "bardak",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 6 cm",
     "description": "",
     "images": [
       {
@@ -7427,7 +7802,7 @@
     "categoryId": "kase",
     "price": 700,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 14 cm",
     "description": "",
     "images": [
       {
@@ -7446,7 +7821,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 11 cm",
     "description": "",
     "images": [
       {
@@ -7465,7 +7840,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -7484,7 +7859,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -7503,7 +7878,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -7522,7 +7897,7 @@
     "categoryId": "sus",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 9.5 cm · Çap: 5.5 cm",
     "description": "",
     "images": [
       {
@@ -7541,7 +7916,7 @@
     "categoryId": "sus",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "ürün boyutları: 19x14x2 cm",
     "description": "",
     "images": [
       {
@@ -7560,7 +7935,7 @@
     "categoryId": "kulluk",
     "price": 350,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 3 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -7579,7 +7954,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 5 cm",
     "description": "",
     "images": [
       {
@@ -7598,7 +7973,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -7617,7 +7992,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -7636,7 +8011,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -7655,7 +8030,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -7674,7 +8049,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -7693,7 +8068,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -7712,7 +8087,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -7731,7 +8106,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
       {
@@ -7750,7 +8125,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -7769,7 +8144,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6 cm",
     "description": "",
     "images": [
       {
@@ -7788,7 +8163,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -7807,7 +8182,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -7826,7 +8201,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 7 cm",
     "description": "",
     "images": [
       {
@@ -7845,7 +8220,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -7864,7 +8239,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -7883,7 +8258,7 @@
     "categoryId": "slugs",
     "price": 400,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 10.5 cm",
     "description": "",
     "images": [
       {
@@ -7902,7 +8277,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -7921,7 +8296,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -7940,7 +8315,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -7959,7 +8334,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -7978,7 +8353,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -7997,7 +8372,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -8016,7 +8391,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -8035,7 +8410,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8 cm",
     "description": "",
     "images": [
       {
@@ -8054,7 +8429,7 @@
     "categoryId": "slugs",
     "price": 250,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 10.5 cm",
     "description": "",
     "images": [
       {
@@ -8073,7 +8448,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -8123,7 +8498,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 10.5 cm",
     "description": "",
     "images": [
       {
@@ -8142,7 +8517,7 @@
     "categoryId": "kase",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 4 cm · Çap: 12 cm",
     "description": "",
     "images": [
       {
@@ -8161,7 +8536,7 @@
     "categoryId": "sus",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Ürün Boyutları: 12x7x2 cm",
     "description": "",
     "images": [
       {
@@ -8248,7 +8623,7 @@
     "categoryId": "bardak",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -8298,7 +8673,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -8317,7 +8692,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -8336,7 +8711,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -8355,7 +8730,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 6.5 cm",
     "description": "",
     "images": [
       {
@@ -8374,7 +8749,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -8393,7 +8768,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -8412,7 +8787,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -8431,7 +8806,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -8450,7 +8825,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 5 cm",
     "description": "",
     "images": [
       {
@@ -8469,7 +8844,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -8488,7 +8863,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -8507,7 +8882,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -8526,7 +8901,7 @@
     "categoryId": "kupa",
     "price": 370,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 4 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -8545,7 +8920,7 @@
     "categoryId": "kupa",
     "price": 650,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 4 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -8564,7 +8939,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -8583,7 +8958,7 @@
     "categoryId": "bardak",
     "price": 580,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 11 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -8639,7 +9014,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -8658,7 +9033,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -8677,7 +9052,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 10 cm",
     "description": "",
     "images": [
       {
@@ -8696,7 +9071,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -8715,7 +9090,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 9 cm",
     "description": "",
     "images": [
       {
@@ -8734,7 +9109,7 @@
     "categoryId": "slugs",
     "price": 200,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Uzunluk: 10 cm",
     "description": "",
     "images": [
       {
@@ -8753,7 +9128,7 @@
     "categoryId": "kupa",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -8772,7 +9147,7 @@
     "categoryId": "kupa",
     "price": 540,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -8791,7 +9166,7 @@
     "categoryId": "kupa",
     "price": 570,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -8810,7 +9185,7 @@
     "categoryId": "bardak",
     "price": 530,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -8829,7 +9204,7 @@
     "categoryId": "kupa",
     "price": 540,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 10 cm",
     "description": "",
     "images": [
       {
@@ -8879,7 +9254,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -8898,7 +9273,7 @@
     "categoryId": "kupa",
     "price": 480,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -8917,7 +9292,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 11 cm",
     "description": "",
     "images": [
       {
@@ -8936,7 +9311,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 11 cm",
     "description": "",
     "images": [
       {
@@ -8955,7 +9330,7 @@
     "categoryId": "kupa",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 4 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -8974,7 +9349,7 @@
     "categoryId": "kupa",
     "price": 520,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -8993,7 +9368,7 @@
     "categoryId": "kupa",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9012,7 +9387,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9031,7 +9406,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9050,7 +9425,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9069,7 +9444,7 @@
     "categoryId": "bardak",
     "price": 540,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9131,7 +9506,7 @@
     "categoryId": "bardak",
     "price": 540,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9150,7 +9525,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9169,7 +9544,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9188,7 +9563,7 @@
     "categoryId": "kase",
     "price": 340,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 2.5 cm · Çap: 17.5 cm",
     "description": "",
     "images": [
       {
@@ -9207,7 +9582,7 @@
     "categoryId": "sus",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Ölçüler: 16cm x 17cm x 1cm",
     "description": "",
     "images": [
       {
@@ -9226,7 +9601,7 @@
     "categoryId": "sus",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Ölçüler: 19cm x 17cm x 1cm",
     "description": "",
     "images": [
       {
@@ -9245,7 +9620,7 @@
     "categoryId": "sus",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Ölçüler: 19cm x 14cm x 1cm",
     "description": "",
     "images": [
       {
@@ -9264,7 +9639,7 @@
     "categoryId": "sus",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Ölçüler: 16cm x 14cm x 1cm",
     "description": "",
     "images": [
       {
@@ -9283,7 +9658,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 11 cm",
     "description": "",
     "images": [
       {
@@ -9321,7 +9696,7 @@
     "categoryId": "kase",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 4 cm · Çap: 15 cm",
     "description": "",
     "images": [
       {
@@ -9340,7 +9715,7 @@
     "categoryId": "kase",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 4 cm · Çap: 13.5 cm",
     "description": "",
     "images": [
       {
@@ -9359,7 +9734,7 @@
     "categoryId": "kase",
     "price": 700,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 15 cm",
     "description": "",
     "images": [
       {
@@ -9378,7 +9753,7 @@
     "categoryId": "bardak",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -9397,7 +9772,7 @@
     "categoryId": "bardak",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9416,7 +9791,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 11 cm",
     "description": "",
     "images": [
       {
@@ -9435,7 +9810,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9454,7 +9829,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9473,7 +9848,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9492,7 +9867,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9511,7 +9886,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9530,7 +9905,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9549,7 +9924,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9568,7 +9943,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9587,7 +9962,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9606,7 +9981,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9625,7 +10000,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9644,7 +10019,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9663,7 +10038,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9682,7 +10057,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9701,7 +10076,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9720,7 +10095,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9739,7 +10114,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9758,7 +10133,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9777,7 +10152,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9796,7 +10171,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9815,7 +10190,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 11 cm",
     "description": "",
     "images": [
       {
@@ -9834,7 +10209,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 11 cm",
     "description": "",
     "images": [
       {
@@ -9853,7 +10228,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -9872,7 +10247,7 @@
     "categoryId": "kupa",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -9891,7 +10266,7 @@
     "categoryId": "kupa",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 6.5 cm",
     "description": "",
     "images": [
       {
@@ -9929,7 +10304,7 @@
     "categoryId": "bardak",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9948,7 +10323,7 @@
     "categoryId": "kase",
     "price": 390,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 2 cm · Çap: 16 cm",
     "description": "",
     "images": [
       {
@@ -9967,7 +10342,7 @@
     "categoryId": "bardak",
     "price": 430,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -9986,7 +10361,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 11 cm",
     "description": "",
     "images": [
       {
@@ -10005,7 +10380,7 @@
     "categoryId": "kupa",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -10024,7 +10399,7 @@
     "categoryId": "kupa",
     "price": 450,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 7.5 cm",
     "description": "",
     "images": [
       {
@@ -10043,7 +10418,7 @@
     "categoryId": "bardak",
     "price": 500,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -10081,7 +10456,7 @@
     "categoryId": "bardak",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6 cm · Çap: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -10100,7 +10475,7 @@
     "categoryId": "bardak",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 9.5 cm",
     "description": "",
     "images": [
       {
@@ -10119,7 +10494,7 @@
     "categoryId": "bardak",
     "price": 340,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 6.5 cm",
     "description": "",
     "images": [
       {
@@ -10138,8 +10513,8 @@
     "categoryId": "kupa",
     "price": 400,
     "stock": 0,
-    "sizeText": "",
-    "description": "",
+    "sizeText": "Yükseklik: 5.5 cm · Çap: 6 cm",
+    "description": "200 ml",
     "images": [
       {
         "src": "/products/blue-heart-kupa/foto-1.webp",
@@ -10157,7 +10532,7 @@
     "categoryId": "kase",
     "price": 850,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 5 cm · Çap: 21 cm",
     "description": "",
     "images": [
       {
@@ -10176,7 +10551,7 @@
     "categoryId": "bardak",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -10195,7 +10570,7 @@
     "categoryId": "bardak",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 6.5 cm · Çap: 8 cm",
     "description": "",
     "images": [
       {
@@ -10214,7 +10589,7 @@
     "categoryId": "kase",
     "price": 400,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 4 cm · Çap: 10.5 cm",
     "description": "",
     "images": [
       {
@@ -10233,7 +10608,7 @@
     "categoryId": "kase",
     "price": 600,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 4 cm · Çap: 15 cm",
     "description": "",
     "images": [
       {
@@ -10320,7 +10695,7 @@
     "categoryId": "kupa",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7 cm · Çap: 6.5 cm",
     "description": "",
     "images": [
       {
@@ -10339,7 +10714,7 @@
     "categoryId": "bardak",
     "price": 400,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -10358,7 +10733,7 @@
     "categoryId": "kase",
     "price": 650,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 3.5 cm · Çap: 12 cm",
     "description": "",
     "images": [
       {
@@ -10377,7 +10752,7 @@
     "categoryId": "bardak",
     "price": 400,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 8.5 cm",
     "description": "",
     "images": [
       {
@@ -10396,7 +10771,7 @@
     "categoryId": "bardak",
     "price": 560,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -10415,7 +10790,7 @@
     "categoryId": "bardak",
     "price": 550,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 8 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
@@ -10434,7 +10809,7 @@
     "categoryId": "kupa",
     "price": 540,
     "stock": 0,
-    "sizeText": "",
+    "sizeText": "Yükseklik: 7.5 cm · Çap: 9 cm",
     "description": "",
     "images": [
       {
