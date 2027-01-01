@@ -29,6 +29,7 @@ iyzico canlı anahtarlarla bağlanınca yapılır, ETBİS'i beklemez. Kargo ger�
 ## 3. Cevap beklenenler
 
 - [ ] (Ata) ETBİS: muhasebeciye sor, basit usulde kayıt gerekiyor mu? Gerekiyorsa e-Devlet'ten kaydol
+- [ ] (Ata) Panelden ilk yeni ürünü ekleyince 1-2 dakika sonra Shopier'de görünüyor mu, bak (canlıda henüz denenmedi)
 - [ ] (Ata) Instagram, TikTok, Gmail ve Shopier adreslerindeki "atelier" değişince haber ver, Claude linkleri güncellesin
 
 ## Bilmek gerekenler
