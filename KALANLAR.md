@@ -42,5 +42,5 @@ iyzico canlı anahtarlarla bağlanınca yapılır, ETBİS'i beklemez. Kargo ger�
 - Yedek her pazartesi 06:00, 60 gün saklanır; geri yükleme `npm run db:restore`
 - DNS'teki google-site-verification kaydı silinmemeli
 - Kargo (`lib/server/cargo.ts`): gönderim HepsiJET, iade Sürat, kutu 30x20x20. Durum yarım saatte bir sorulur, webhook imzasız olduğu için kullanılmıyor. Basit Kargo'daki "Cybers Studio" markası silinirse kod alınamaz
-- Shopier (`lib/server/shopier.ts`): 5 dakikada bir bakılır, stok iki yönlü eşitlenir, yeni ürün siteye gelir. Fiyat, ad, ölçü ve açıklama da iki yönlü; panelde eklenen ürün en geç 5 dakikada Shopier'e gider. Fotoğraf ve kategori sonradan eşitlenmez, panelden silinen ürün Shopier'de kalır. Shopier'den silinen parça sitede bir kez tükendi olur, panelden geri açılabilir. Panelden silinen ürün geri gelmez
+- Shopier (`lib/server/shopier.ts`): dakikada bir bakılır, iki mağaza aynı tutulur: stok, fiyat, ad, ölçü, açıklama, fotoğraf, kategori, eklenen ve silinen ürün. İki sınır: Shopier'in API'si fotoğraf sildirmiyor (panelden çıkarılan fotoğraf orada kalır), panelde açılan yeni kategori Shopier'de de elle açılmalı. Shopier mağazası kapatılacaksa önce Cloudflare'deki `SHOPIER_TOKEN` silinmeli, yoksa ürünler siteden de silinebilir
 - Takip linki (`lib/shipping.ts`): PTT hariç. Basit Kargo da alıcıya WhatsApp mesajı atar

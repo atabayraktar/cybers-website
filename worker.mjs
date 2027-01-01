@@ -7,7 +7,7 @@ import { syncShopier } from "./lib/server/shopier.ts";
 
 // the same words as in wrangler.jsonc
 const BACKUP = "0 3 * * MON";
-const SHOPIER = "*/5 * * * *";
+const SHOPIER = "* * * * *";
 
 const worker = {
   fetch: site.fetch,

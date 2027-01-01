@@ -1,6 +1,7 @@
 import type { ReadableStream } from "@cloudflare/workers-types";
 import { backdrop } from "@/lib/admin/backdrop";
 import widths from "@/lib/imageWidths.json";
+import { SITE_URL } from "@/lib/site";
 import { Problem } from "./account";
 import { newId } from "./crypto";
 import type { Env } from "./env";
@@ -38,9 +39,21 @@ export async function backdropOf(env: Services, from: ArrayBuffer) {
 }
 
 /** Shopier takes no webp: a stored photo as a jpg, kept next to it. Answers with its path. */
-export async function jpegOf(env: Services, src: string) {
-  const file = /^\/foto\/([a-z0-9-]+)\.webp$/.exec(src)?.[1];
-  const from = file && (await env.PHOTOS.get(`${file}.webp`, { type: "arrayBuffer" }));
+export async function jpegOf(env: Services & Pick<Env, "ASSETS">, src: string) {
+  const stored = /^\/foto\/([a-z0-9-]+)\.webp$/.exec(src)?.[1];
+  // the first products' photos are files of the project
+  const file =
+    stored ??
+    src
+      .replace(/\.\w+$/, "")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-/, "");
+  let from: ArrayBuffer | null = null;
+  if (stored) from = await env.PHOTOS.get(`${stored}.webp`, { type: "arrayBuffer" });
+  else if (src.startsWith("/")) {
+    const r = await env.ASSETS.fetch(SITE_URL + src);
+    if (r.ok) from = await r.arrayBuffer();
+  }
   if (!from) throw new Error(`no stored photo: ${src}`);
   const out = await env.IMAGES.input(stream(from)).output({ format: "image/jpeg", quality: 90 });
   const jpeg = await (out.response() as unknown as Response).arrayBuffer();

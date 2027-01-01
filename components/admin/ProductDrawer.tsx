@@ -190,7 +190,9 @@ function Editor({ p, onClose }: { p: Product; onClose: () => void }) {
       <div className="flex flex-wrap items-center gap-2 border-t-2 border-ink pt-5">
         {sure ? (
           <>
-            <p className="w-full font-mono text-sm">bu ürün listeden silinsin mi?</p>
+            <p className="w-full font-mono text-sm">
+              bu ürün silinsin mi? kaydedince Shopier&apos;den de silinir.
+            </p>
             <Button
               type="button"
               label="evet, sil"

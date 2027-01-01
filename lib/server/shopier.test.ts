@@ -12,6 +12,7 @@ let puts: string[];
 let texts: Map<string, Record<string, unknown>>;
 let posts: Record<string, unknown>[];
 let lost: boolean;
+let sent: Record<string, unknown>[];
 let down: boolean;
 
 const item = (id: string) => ({
@@ -32,7 +33,11 @@ const stock = async (id: string) =>
   }>())!.stock;
 const product = (id: string, n: number) =>
   env.DB.prepare("INSERT INTO products VALUES (?1, ?1, 500, ?2, 1, '2026-01-01', ?3)")
-    .bind(id, n, JSON.stringify({ id, name: id, sizeText: "", description: "", images: [] }))
+    .bind(
+      id,
+      n,
+      JSON.stringify({ id, slug: id, name: id, sizeText: "", description: "", images: [] }),
+    )
     .run();
 const order = () =>
   placeOrder(env, null, {
@@ -58,6 +63,7 @@ beforeEach(async () => {
   env = Object.assign(fakeEnv().env, {
     SHOPIER_TOKEN: "test",
     IMAGES: { input: () => image },
+    ASSETS: { fetch: async () => new Response("photo") },
     PHOTOS: { put: async () => {}, get: async () => new ArrayBuffer(1) },
   }) as unknown as Env;
   store = new Map([["1", 1]]);
@@ -65,12 +71,17 @@ beforeEach(async () => {
   texts = new Map();
   posts = [];
   lost = false;
+  sent = [];
   down = false;
   vi.spyOn(console, "error").mockImplementation(() => {});
   vi.stubGlobal("fetch", async (url: string, init: RequestInit) => {
     if (url.startsWith("https://cdn.")) return new Response("photo");
     if (down) return new Response(null, { status: 500 });
-    if (url.includes("/categories")) return Response.json([{ id: "k", title: "Bardak" }]);
+    if (url.includes("/categories"))
+      return Response.json([
+        { id: "k", title: "Bardak" },
+        { id: "Charm", title: "Charm" },
+      ]);
     if (init.method === "POST") {
       const b = JSON.parse(init.body as string);
       posts.push(b);
@@ -84,8 +95,20 @@ beforeEach(async () => {
         headers: { "shopier-pagination-total-pages": "1" },
       });
     if (!store.has(id)) return new Response(null, { status: 404 });
+    if (init.method === "DELETE") {
+      store.delete(id);
+      return new Response(null);
+    }
     if (init.method === "PUT") {
       const { stockQuantity: n, ...rest } = JSON.parse(init.body as string);
+      // Shopier keeps a copy under its own address, and names the category
+      if (rest.media)
+        rest.media = rest.media.map((m: { placement: number }) => ({
+          url: `https://cdn.shopier.app/new-${m.placement}.jpg`,
+          placement: m.placement,
+        }));
+      if (rest.categories) rest.categories = [{ title: rest.categories[0].categoryId }];
+      sent.push(rest);
       if (n !== undefined) {
         puts.push(`${id}=${n}`);
         store.set(id, n);
@@ -159,14 +182,49 @@ it("changes nothing when Shopier is down, and catches up later", async () => {
   expect(store.get("1")).toBe(0);
 });
 
-it("sells out what was taken off Shopier once; the owner may put it back", async () => {
+it("deletes here what was deleted on Shopier", async () => {
   await syncShopier(env);
   store.delete("1");
+  expect(await syncShopier(env)).toMatchObject({ deleted: 1 });
+  expect(await env.DB.prepare("SELECT id FROM products").first()).toBeNull();
+});
+
+it("deletes on Shopier what was deleted in the panel", async () => {
+  await syncShopier(env);
+  await env.DB.prepare("DELETE FROM products").run();
+  expect(await syncShopier(env)).toMatchObject({ deleted: 1, added: 0 });
+  expect(store.has("1")).toBe(false);
+  expect(await syncShopier(env)).toMatchObject({ deleted: 0, added: 0 });
+});
+
+it("does not empty the store when the database here is empty", async () => {
+  for (let i = 100; i < 131; i++) {
+    store.set(String(i), 1);
+    await product(`s${i}`, 1);
+  }
+  await syncShopier(env);
+  await env.DB.prepare("DELETE FROM products").run();
+  await expect(syncShopier(env)).rejects.toThrow("nothing was deleted");
+  expect(store.size).toBe(32);
+});
+
+it("only sells out a piece that was gone before the first comparison", async () => {
+  store.delete("1");
+  await syncShopier(env);
   await syncShopier(env);
   expect(await stock("s1")).toBe(0);
-  await env.DB.prepare("UPDATE products SET stock = 1").run();
+});
+
+it("lets one full comparison run at a time", async () => {
+  store.set("1", 0);
+  await env.DB.prepare("INSERT INTO locks VALUES ('shopier', ?)")
+    .bind(Date.now() + 1e5)
+    .run();
   await syncShopier(env);
   expect(await stock("s1")).toBe(1);
+  await env.DB.prepare("UPDATE locks SET until = 1").run();
+  await syncShopier(env);
+  expect(await stock("s1")).toBe(0);
 });
 
 it("touches nothing when half the store is missing", async () => {
@@ -226,8 +284,39 @@ it("carries name, price and texts over, whichever side changed them", async () =
   await syncShopier(env);
   expect(await data("s1")).toMatchObject({ name: "Yeni Ad", price: 300 });
   const before = JSON.stringify([...texts]);
-  expect(await syncShopier(env)).toEqual({ changed: 0, added: 0, sent: 0, failed: 0 });
+  expect(await syncShopier(env)).toEqual({ changed: 0, added: 0, sent: 0, deleted: 0, failed: 0 });
   expect(JSON.stringify([...texts])).toBe(before);
+});
+
+it("carries photos and category over, whichever side changed them", async () => {
+  await edit("s1", {
+    categoryId: "kupa",
+    images: [{ src: "/products/ada/foto-1.webp", alt: "", transparent: false }],
+  });
+  await syncShopier(env);
+  expect(sent).toEqual([]);
+
+  const images = [{ src: "/foto/yeni-1.webp", alt: "", transparent: false }];
+  await edit("s1", { images, categoryId: "charm" });
+  await syncShopier(env, ["s1"]);
+  expect(sent).toHaveLength(1);
+  expect(sent[0]).toMatchObject({ categories: [{ title: "Charm" }], media: [{ placement: 1 }] });
+  await syncShopier(env);
+  expect(sent).toHaveLength(1);
+  expect(await data("s1")).toMatchObject({ images, categoryId: "charm" });
+
+  texts.set("1", {
+    ...texts.get("1"),
+    categories: [{ title: "Bardak" }],
+    media: [1, 2].map((n) => ({ url: `https://cdn.shopier.app/b${n}.jpg`, placement: n })),
+  });
+  await syncShopier(env);
+  const now = await data("s1");
+  expect(now.categoryId).toBe("kupa");
+  expect(now.images).toHaveLength(2);
+  expect(now.images[0].src).toMatch(/^\/foto\/s1-/);
+  await syncShopier(env);
+  expect(sent).toHaveLength(1);
 });
 
 const fromPanel = async () => {
