@@ -14,9 +14,7 @@ export const GET = panel(async (_, { env }) => json({ data: await readAll(env), 
 export const POST = panel(async (req, { env, ctx }) => {
   const changes = (await req.json()) as Changes;
   const data = await saveChanges(env, changes);
-  const ids = (changes.products ?? [])
-    .filter((x) => x.product.stock !== x.wasStock)
-    .map((x) => x.product.id);
+  const ids = (changes.products ?? []).map((x) => x.product.id);
   if (ids.length)
     ctx.waitUntil(syncShopier(env, ids).catch((e) => console.error("shopier after save", e)));
   revalidatePath("/", "layout");

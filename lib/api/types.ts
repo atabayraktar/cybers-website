@@ -18,6 +18,8 @@ export type Product = {
   description: string;
   images: ProductImage[];
   createdAt: string;
+  /** Its number on Shopier, when it was added in the panel and sent there. */
+  shopierId?: string;
 };
 export type Category = { id: string; slug: string; name: string; order: number };
 export type EventItem = {

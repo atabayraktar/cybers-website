@@ -37,6 +37,17 @@ export async function backdropOf(env: Services, from: ArrayBuffer) {
   return raw.length === size * size * 4 ? backdrop(raw, size, size) : undefined;
 }
 
+/** Shopier takes no webp: a stored photo as a jpg, kept next to it. Answers with its path. */
+export async function jpegOf(env: Services, src: string) {
+  const file = /^\/foto\/([a-z0-9-]+)\.webp$/.exec(src)?.[1];
+  const from = file && (await env.PHOTOS.get(`${file}.webp`, { type: "arrayBuffer" }));
+  if (!from) throw new Error(`no stored photo: ${src}`);
+  const out = await env.IMAGES.input(stream(from)).output({ format: "image/jpeg", quality: 90 });
+  const jpeg = await (out.response() as unknown as Response).arrayBuffer();
+  await env.PHOTOS.put(`${file}-tam.jpg`, jpeg);
+  return `/foto/${file}-tam.jpg`;
+}
+
 /** Stores the photo in every width the site asks for (lib/imageLoader.ts), and one for link previews. */
 export async function savePhoto(env: Services, name: string, from: ArrayBuffer) {
   if (!from.byteLength || from.byteLength > MAX_BYTES) throw unreadable();

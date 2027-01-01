@@ -51,7 +51,7 @@ export function ShopierHandoff() {
             </div>
             <Button
               label="Shopier'de al"
-              href={shopierUrl(p.id, shopier)}
+              href={shopierUrl(p, shopier)}
               pastel={i + 2}
               className="max-sm:w-full"
             />
